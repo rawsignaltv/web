@@ -1,0 +1,35 @@
+{
+  "protocol": "agentic-html",
+  "version": "0.2-experimental",
+  "site": {
+    "name": "RAW SIGNAL",
+    "owner": "RAW SIGNAL",
+    "language": "es",
+    "url": "https://rawsignaltv.github.io/web/",
+    "mode": "static-editorial-site",
+    "purpose": "Actualidad, geopolítica y poder explicados con contexto, antecedentes y fuentes públicas."
+  },
+  "files": {
+    "map": "/agentic-map.json",
+    "skills": "/agentic-skills.md",
+    "llms": "/llms.txt"
+  },
+  "policy": {
+    "requiresHumanConfirmation": true,
+    "allowAutonomousNavigation": true,
+    "allowAutonomousSubmission": false,
+    "allowSensitiveDataCollection": false,
+    "externalLinks": "requires-human-confirmation"
+  },
+  "assistant": {
+    "enabled": true,
+    "entry": "/assets/assistant/assistant.bundle.js",
+    "styles": "/assets/assistant/assistant.css",
+    "data": "/assets/assistant/content-index.json",
+    "provider": "openrouter",
+    "defaultModel": "openrouter/free",
+    "credentials": "visitor-local",
+    "execution": "local",
+    "protocols": ["AHP v0.2-experimental", "SOP Engine 1.0.0-rc.6"]
+  }
+}
