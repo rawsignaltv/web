@@ -23,7 +23,7 @@
     "Ciberseguridad",
     "Infraestructura crítica"
    ],
-   "url": "/episodios/2026-12-25-oleada-ciberataques.html",
+   "url": "episodios/2026-12-25-oleada-ciberataques.html",
    "summary": "Un episodio de Neweekers Podcast que contrasta avisos oficiales, balances de incidentes y cortes de servicio para medir qué riesgo muestran los datos y qué no se puede concluir de ellos.",
    "sources": 18
   },
@@ -36,7 +36,7 @@
     "Internacional",
     "Ucrania"
    ],
-   "url": "/episodios/2026-12-26-kiev-despues-de-la-tregua.html",
+   "url": "episodios/2026-12-26-kiev-despues-de-la-tregua.html",
    "summary": "Qué se detuvo durante la tregua navideña, qué ocurrió cuando expiró y por qué los cortes de agua importan en pleno invierno.",
    "sources": 11
   },
@@ -50,7 +50,7 @@
     "España",
     "Política"
    ],
-   "url": "/episodios/2026-12-27-la-investidura-que-espera-bruselas.html",
+   "url": "episodios/2026-12-27-la-investidura-que-espera-bruselas.html",
    "summary": "Felipe VI abre este lunes la ronda de consultas con los grupos parlamentarios mientras el PP y Vox siguen sin cerrar su acuerdo de investidura. El PP trabaja para que el debate se celebre los días 11 y 12 de enero, según El País, y para que Alberto Núñez Feijóo llegue investido al Consejo Europeo del 21. Vox evita poner fecha. Y ese calendario ya no solo afecta a España: los líderes de la UE retoman ese día el presupuesto comunitario 2028-2034, que cierra 2026 sin acuerdo.",
    "sources": 7
   },
@@ -64,7 +64,7 @@
     "Fronteras",
     "España · Marruecos"
    ],
-   "url": "/episodios/ceuta-migracion-arma-geopolitica.html",
+   "url": "episodios/ceuta-migracion-arma-geopolitica.html",
    "summary": "Una investigación sobre la crisis de Ceuta y las decisiones jurídicas, antecedentes históricos y tensiones diplomáticas que ayudan a comprenderla.",
    "sources": 12
   },
@@ -72,14 +72,14 @@
    "id": "page.inicio",
    "type": "page",
    "name": "Inicio",
-   "url": "/index.html",
+   "url": "index.html",
    "summary": "Portada de RAW SIGNAL: último episodio, qué es RAW SIGNAL y cómo se trabaja cada investigación."
   },
   {
    "id": "page.investigaciones",
    "type": "page",
    "name": "Investigaciones",
-   "url": "/investigaciones.html",
+   "url": "investigaciones.html",
    "summary": "Archivo completo de investigaciones, con contexto y referencias."
   }
  ],
