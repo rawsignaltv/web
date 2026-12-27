@@ -16,10 +16,10 @@ RAW SIGNAL es un sitio de investigación periodística en español: actualidad, 
 
 ## Documentos
 
-- `/agentic.json` — entrada del protocolo.
-- `/agentic-map.json` — entidades, acciones y flujos.
-- `/agentic-skills.md` — instrucciones y límites para agentes.
-- `/assets/assistant/content-index.json` — índice de las investigaciones publicadas.
+- `agentic.json` — entrada del protocolo.
+- `agentic-map.json` — entidades, acciones y flujos.
+- `agentic-skills.md` — instrucciones y límites para agentes.
+- `../assets/assistant/content-index.json` — índice de las investigaciones publicadas.
 
 ## Nota
 
