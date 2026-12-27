@@ -1,0 +1,26 @@
+# RAW SIGNAL
+
+RAW SIGNAL es un sitio de investigación periodística en español: actualidad, geopolítica y poder explicados con contexto, antecedentes y fuentes públicas. Menos ruido. Más contexto.
+
+## Qué publica
+
+- Investigaciones con contexto, antecedentes y referencias verificadas antes de publicar.
+- Cada investigación tiene un episodio en audio alojado en iVoox.
+- El archivo crece con nuevas investigaciones; la portada muestra la última.
+
+## Cómo está hecho el sitio
+
+- HTML, CSS y JavaScript estáticos, sin framework ni backend.
+- Las acciones de la interfaz se declaran con Agentic HTML Protocol (AHP v0.2-experimental): atributos `agentic-*` en el HTML y los archivos `agentic.json`, `agentic-map.json`, `agentic-skills.md`.
+- El asistente del sitio usa SOP Engine para ejecutar cada paso en el navegador del visitante, con la clave de OpenRouter que aporta esa persona.
+
+## Documentos
+
+- `/agentic.json` — entrada del protocolo.
+- `/agentic-map.json` — entidades, acciones y flujos.
+- `/agentic-skills.md` — instrucciones y límites para agentes.
+- `/assets/assistant/content-index.json` — índice de las investigaciones publicadas.
+
+## Nota
+
+Los textos de las investigaciones son debates generados con inteligencia artificial a partir de fuentes públicas; cada página lo indica y enlaza sus referencias.
