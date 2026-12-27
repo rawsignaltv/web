@@ -14,20 +14,21 @@
     .archive-card-investidura .art::after { content: "27.12.26"; }
     @media (max-width: 420px) { .page-hero h1 { font-size: clamp(30px, 9.5vw, 40px); } }
   </style>
+  <link rel="stylesheet" href="assets/assistant/assistant.css">
 </head>
 <body>
 <header class="site-header"><div class="container nav">
-  <a class="brand" href="index.html"><img src="assets/logo-negative-horizontal.png" alt="RAW SIGNAL"></a>
-  <nav class="nav-links"><a href="investigaciones.html">Investigaciones</a><a href="https://go.ivoox.com/sq/3216935" target="_blank" rel="noopener">iVoox</a><a class="nav-cta" href="index.html">Inicio</a></nav>
+  <a class="brand" href="index.html" agentic-action="navigate" agentic-policy="public" agentic-entity="page.inicio"><img src="assets/logo-negative-horizontal.png" alt="RAW SIGNAL"></a>
+  <nav class="nav-links"><a href="investigaciones.html" agentic-action="navigate" agentic-policy="public" agentic-entity="page.investigaciones">Investigaciones</a><a href="https://go.ivoox.com/sq/3216935" target="_blank" rel="noopener" agentic-action="listen-external" agentic-policy="requires-human-confirmation" agentic-context="episode-audio">iVoox</a><a class="nav-cta" href="index.html" agentic-action="navigate" agentic-policy="public" agentic-entity="page.inicio">Inicio</a></nav>
 </div></header>
 <main>
-<section class="page-hero"><div class="container">
+<section class="page-hero" agentic-role="hero" agentic-purpose="archive-header"><div class="container">
   <div class="kicker">Archivo</div>
   <h1>Investigaciones.</h1>
   <p class="lead">Episodios, contexto y referencias. Un archivo en crecimiento para ir más allá del titular.</p>
 </div></section>
-<section class="section"><div class="container archive-grid">
-  <a class="archive-card archive-card-investidura" href="episodios/2026-12-27-la-investidura-que-espera-bruselas.html">
+<section class="section" agentic-role="section" agentic-purpose="site-content"><div class="container archive-grid">
+  <a class="archive-card archive-card-investidura" href="episodios/2026-12-27-la-investidura-que-espera-bruselas.html" agentic-action="open-investigation" agentic-policy="public" agentic-entity="investigation.2026-12-27-la-investidura-que-espera-bruselas">
     <div class="art" aria-hidden="true"></div>
     <div class="body">
       <div class="meta"><span class="tag">RAW SIGNAL</span><span class="tag">España</span><span class="tag">27 dic 2026</span></div>
@@ -36,7 +37,7 @@
       <div class="arrow">Ver investigación →</div>
     </div>
   </a>
-  <a class="archive-card archive-card-kiev" href="episodios/2026-12-26-kiev-despues-de-la-tregua.html">
+  <a class="archive-card archive-card-kiev" href="episodios/2026-12-26-kiev-despues-de-la-tregua.html" agentic-action="open-investigation" agentic-policy="public" agentic-entity="investigation.2026-12-26-kiev-despues-de-la-tregua">
     <div class="art" aria-hidden="true"></div>
     <div class="body">
       <div class="meta"><span class="tag">Neweekers Podcast</span><span class="tag">Internacional</span><span class="tag">26 dic 2026</span></div>
@@ -45,7 +46,7 @@
       <div class="arrow">Ver investigación →</div>
     </div>
   </a>
-  <a class="archive-card archive-card-neweekers" href="episodios/2026-12-25-oleada-ciberataques.html">
+  <a class="archive-card archive-card-neweekers" href="episodios/2026-12-25-oleada-ciberataques.html" agentic-action="open-investigation" agentic-policy="public" agentic-entity="investigation.2026-12-25-oleada-ciberataques">
     <div class="art"></div>
     <div class="body">
       <div class="meta"><span class="tag">Neweekers Podcast</span><span class="tag">Ciberseguridad</span><span class="tag">25 dic 2026</span></div>
@@ -54,7 +55,7 @@
       <div class="arrow">Ver investigación →</div>
     </div>
   </a>
-  <a class="archive-card" href="episodios/ceuta-migracion-arma-geopolitica.html">
+  <a class="archive-card" href="episodios/ceuta-migracion-arma-geopolitica.html" agentic-action="open-investigation" agentic-policy="public" agentic-entity="investigation.ceuta-migracion-arma-geopolitica">
     <div class="art"></div>
     <div class="body">
       <div class="meta"><span class="tag">#001</span><span class="tag">Geopolítica</span><span class="tag">2026</span></div>
@@ -65,6 +66,8 @@
   </a>
 </div></section>
 </main>
-<footer class="footer"><div class="container footer-inner"><div class="footer-logo"><img src="assets/logo-negative-horizontal.png" alt="RAW SIGNAL"><p>LESS NOISE. MORE SIGNAL.</p></div><div class="footer-links"><a href="index.html">Inicio</a><a href="https://go.ivoox.com/sq/3216935" target="_blank" rel="noopener">iVoox</a></div></div></footer>
+<footer class="footer"><div class="container footer-inner"><div class="footer-logo"><img src="assets/logo-negative-horizontal.png" alt="RAW SIGNAL"><p>LESS NOISE. MORE SIGNAL.</p></div><div class="footer-links"><a href="index.html" agentic-action="navigate" agentic-policy="public" agentic-entity="page.inicio">Inicio</a><a href="https://go.ivoox.com/sq/3216935" target="_blank" rel="noopener" agentic-action="listen-external" agentic-policy="requires-human-confirmation" agentic-context="episode-audio">iVoox</a></div></div></footer>
 <script src="script.js" defer></script>
+  <script src="assets/assistant/site-data.js"></script>
+  <script type="module" src="assets/assistant/assistant.bundle.js"></script>
 </body></html>
