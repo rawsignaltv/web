@@ -1,0 +1,192 @@
+/* RAW SIGNAL · Asistente (AHP + SOP Engine) — estilos del widget */
+:root{
+  --rsa-bg:#0b0b0b;
+  --rsa-surface:#101010;
+  --rsa-surface-2:#151515;
+  --rsa-line:#262626;
+  --rsa-line-strong:#3a3a3a;
+  --rsa-text:#f5f5f3;
+  --rsa-muted:#9e9e9a;
+  --rsa-signal:#ed1c24;
+}
+.rsa-launcher{
+  position:fixed;right:22px;bottom:22px;z-index:900;
+  display:inline-flex;align-items:center;gap:10px;
+  height:52px;padding:0 18px 0 15px;border-radius:26px;
+  background:var(--rsa-signal);color:#fff;border:1px solid rgba(255,255,255,.14);
+  font:760 11px/1 Inter,ui-sans-serif,system-ui,sans-serif;letter-spacing:.11em;text-transform:uppercase;
+  cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.45);
+  transition:transform .18s ease,filter .18s ease;
+}
+.rsa-launcher:hover{transform:translateY(-1px);filter:brightness(1.06)}
+.rsa-launcher:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.rsa-launcher svg{width:18px;height:18px;flex:none}
+.rsa-launcher[hidden]{display:none}
+
+.rsa-panel{
+  position:fixed;right:22px;bottom:86px;z-index:901;
+  width:min(400px,calc(100vw - 32px));
+  height:min(640px,calc(100vh - 120px));
+  display:flex;flex-direction:column;overflow:hidden;
+  background:var(--rsa-bg);border:1px solid var(--rsa-line);border-radius:8px;
+  box-shadow:0 24px 60px rgba(0,0,0,.55);
+  color:var(--rsa-text);
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  font-size:14px;line-height:1.5;
+}
+.rsa-panel[hidden]{display:none}
+.rsa-grab{display:none}
+.rsa-panel.is-wide{width:min(760px,calc(100vw - 32px))}
+
+.rsa-head{
+  display:flex;align-items:center;gap:10px;
+  padding:12px 12px 12px 14px;border-bottom:1px solid var(--rsa-line);
+  background:var(--rsa-surface);flex:none;
+}
+.rsa-brand{display:flex;align-items:center;gap:9px;min-width:0}
+.rsa-dot{width:7px;height:7px;background:var(--rsa-signal);flex:none}
+.rsa-brand-name{font-weight:800;letter-spacing:.12em;font-size:10.5px;text-transform:uppercase}
+.rsa-brand-sub{font-size:10.5px;color:var(--rsa-muted);letter-spacing:.06em}
+.rsa-head-actions{margin-left:auto;display:flex;align-items:center;gap:6px}
+.rsa-chip{
+  max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  border:1px solid var(--rsa-line-strong);background:transparent;color:#cfcfca;
+  font:600 10px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.03em;
+  padding:6px 8px;border-radius:3px;cursor:pointer;
+}
+.rsa-chip:hover{border-color:#6a6a6a;color:#fff}
+.rsa-icon-btn{
+  width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;
+  background:transparent;border:1px solid transparent;border-radius:4px;color:#b9b9b4;cursor:pointer;
+}
+.rsa-icon-btn:hover{background:#1b1b1b;color:#fff}
+.rsa-icon-btn svg{width:15px;height:15px}
+
+.rsa-body{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:16px 14px 8px}
+.rsa-body::-webkit-scrollbar{width:8px}
+.rsa-body::-webkit-scrollbar-thumb{background:#2c2c2c;border-radius:4px}
+
+/* mensajes */
+.rsa-msg{margin:0 0 16px;display:flex;flex-direction:column;gap:8px}
+.rsa-msg-user{align-items:flex-end}
+.rsa-msg-user .rsa-bubble{
+  background:var(--rsa-surface-2);border:1px solid #2a2a2a;border-radius:6px;
+  padding:9px 12px;max-width:88%;white-space:pre-wrap;word-wrap:break-word;
+}
+.rsa-msg-bot .rsa-bubble{max-width:100%;color:#e8e8e4}
+.rsa-msg-bot .rsa-bubble p{margin:0 0 9px}
+.rsa-msg-bot .rsa-bubble p:last-child{margin-bottom:0}
+.rsa-role{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#7d7d78;font-weight:700}
+.rsa-typing{display:inline-flex;gap:4px;align-items:center;padding:4px 0}
+.rsa-typing i{width:5px;height:5px;border-radius:50%;background:#8a8a85;animation:rsa-pulse 1.1s infinite}
+.rsa-typing i:nth-child(2){animation-delay:.15s}
+.rsa-typing i:nth-child(3){animation-delay:.3s}
+@keyframes rsa-pulse{0%,80%,100%{opacity:.25}40%{opacity:1}}
+
+/* tarjetas */
+.rsa-card{border:1px solid var(--rsa-line);background:var(--rsa-surface);border-radius:5px;overflow:hidden}
+.rsa-card + .rsa-card{margin-top:8px}
+.rsa-card-head{padding:9px 12px;border-bottom:1px solid #202020;font:700 9.5px/1.2 Inter,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:#8f8f89;display:flex;justify-content:space-between;gap:10px}
+.rsa-item{padding:11px 12px;border-top:1px solid #1c1c1c}
+.rsa-item:first-child{border-top:0}
+.rsa-item h4{margin:0 0 4px;font-size:13.5px;line-height:1.32;font-weight:700;letter-spacing:-.01em}
+.rsa-item .rsa-meta{font-size:10px;letter-spacing:.09em;text-transform:uppercase;color:#8a8a85;margin:0 0 6px}
+.rsa-item p{margin:0;color:#a9a9a4;font-size:12.5px;line-height:1.55}
+.rsa-item-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+.rsa-btn{
+  display:inline-flex;align-items:center;gap:6px;
+  border:1px solid #343434;background:#121212;color:#e9e9e5;
+  font:700 10px/1 Inter,sans-serif;letter-spacing:.09em;text-transform:uppercase;
+  padding:8px 10px;border-radius:3px;cursor:pointer;text-decoration:none;
+}
+.rsa-btn:hover{border-color:#6d6d6d;background:#191919}
+.rsa-btn-primary{background:var(--rsa-signal);border-color:var(--rsa-signal);color:#fff}
+.rsa-btn-primary:hover{filter:brightness(1.08);background:var(--rsa-signal)}
+.rsa-note{font-size:11px;color:#84847f;padding:0 12px 10px;margin:0}
+.rsa-steps{margin-top:2px}
+.rsa-steps summary{cursor:pointer;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#75756f;list-style:none}
+.rsa-steps summary::-webkit-details-marker{display:none}
+.rsa-steps summary:hover{color:#a5a5a0}
+.rsa-steps ol{margin:8px 0 0;padding-left:16px;color:#8d8d87;font-size:11.5px}
+.rsa-steps li{margin-bottom:3px}
+.rsa-steps code{font:11px ui-monospace,SFMono-Regular,Menlo,monospace;color:#c7c7c2}
+
+/* sugerencias */
+.rsa-suggest{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 16px}
+.rsa-suggest button{
+  border:1px solid #2e2e2e;background:#0f0f0f;color:#b9b9b4;border-radius:20px;
+  padding:7px 11px;font-size:11.5px;cursor:pointer;text-align:left;
+}
+.rsa-suggest button:hover{border-color:#5c5c5c;color:#fff}
+
+/* compositor */
+.rsa-compose{flex:none;border-top:1px solid var(--rsa-line);background:var(--rsa-surface);padding:10px 12px 9px}
+.rsa-input-row{display:flex;gap:8px;align-items:flex-end}
+.rsa-input{
+  flex:1;resize:none;min-height:38px;max-height:120px;
+  background:#0c0c0c;border:1px solid #2c2c2c;border-radius:5px;color:var(--rsa-text);
+  padding:10px 11px;font:400 13.5px/1.45 Inter,sans-serif;outline:none;
+}
+.rsa-input:focus{border-color:#5b5b5b}
+.rsa-send{
+  width:38px;height:38px;flex:none;border-radius:5px;border:1px solid var(--rsa-signal);
+  background:var(--rsa-signal);color:#fff;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;
+}
+.rsa-send:disabled{opacity:.45;cursor:not-allowed}
+.rsa-send svg{width:15px;height:15px}
+.rsa-foot{display:flex;justify-content:space-between;gap:10px;margin-top:7px;font-size:9.5px;letter-spacing:.07em;color:#6f6f6a;text-transform:uppercase}
+.rsa-foot b{color:#9a9a94;font-weight:700}
+
+/* vistas */
+.rsa-view{display:none;flex-direction:column;flex:1;min-height:0;overflow:hidden}
+.rsa-view.is-active{display:flex}
+#rsa-view-setup,#rsa-view-settings{overflow-y:auto}
+.rsa-form{padding:18px 16px;display:flex;flex-direction:column;gap:12px}
+.rsa-form h3{margin:0;font-size:15.5px;letter-spacing:-.01em}
+.rsa-form p{margin:0;color:#a5a5a0;font-size:12.5px;line-height:1.55}
+.rsa-label{font:700 9.5px/1 Inter,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:#8b8b85;margin-bottom:5px;display:block}
+.rsa-field{
+  width:100%;background:#0c0c0c;border:1px solid #2c2c2c;border-radius:4px;color:var(--rsa-text);
+  padding:10px 11px;font:400 13px/1.4 Inter,sans-serif;outline:none;
+}
+.rsa-field:focus{border-color:#5b5b5b}
+select.rsa-field{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#8a8a85 50%),linear-gradient(135deg,#8a8a85 50%,transparent 50%);background-position:calc(100% - 16px) 50%,calc(100% - 11px) 50%;background-size:5px 5px,5px 5px;background-repeat:no-repeat;padding-right:32px}
+.rsa-link{color:#d8d8d4;text-decoration:underline;text-underline-offset:.18em;font-size:12px}
+.rsa-link:hover{color:#fff}
+.rsa-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.rsa-hint{font-size:11px;color:#7f7f7a;line-height:1.5;margin:0}
+.rsa-err{color:#ff8f8f;font-size:12px;margin:0}
+.rsa-ok{color:#9ad7a2;font-size:12px;margin:0}
+.rsa-divider{height:1px;background:#202020;margin:4px 0}
+
+/* lector */
+.rsa-reader{flex:1;min-height:0;overflow-y:auto;padding:16px}
+.rsa-reader-top{display:flex;align-items:center;gap:8px;margin-bottom:14px}
+.rsa-reader h2{margin:0 0 8px;font-size:20px;line-height:1.18;letter-spacing:-.02em}
+.rsa-reader .rsa-meta{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#8a8a85;margin:0 0 14px}
+.rsa-reader p{font-size:13.5px;line-height:1.68;color:#c3c3be;margin:0 0 12px}
+.rsa-reader h3{font-size:14.5px;margin:22px 0 8px;letter-spacing:-.01em}
+.rsa-reader li{font-size:13.5px;line-height:1.6;color:#c3c3be;margin-bottom:6px}
+.rsa-reader-foot{display:flex;gap:8px;flex-wrap:wrap;padding-top:14px;border-top:1px solid #202020;margin-top:8px}
+
+@media (max-width:640px){
+  .rsa-launcher{right:14px;bottom:14px;height:48px;padding:0 15px 0 13px}
+  body.rsa-open .rsa-launcher{display:none}
+  .rsa-panel{
+    right:0;left:0;bottom:0;width:100%;
+    height:46vh;height:46dvh;min-height:280px;max-height:82vh;max-height:82dvh;
+    border-radius:12px 12px 0 0;border-bottom:0;
+  }
+  .rsa-panel.is-wide{width:100%}
+  .rsa-panel.is-tall{height:82vh;height:82dvh}
+  .rsa-grab{display:flex;justify-content:center;align-items:center;width:100%;height:16px;padding:0;border:0;background:transparent;cursor:pointer}
+  .rsa-grab::before{content:"";width:40px;height:4px;border-radius:2px;background:#3d3d3d}
+  .rsa-grab:hover::before{background:#5c5c5c}
+  .rsa-head{padding:8px 10px 9px 12px}
+  .rsa-chip{max-width:118px}
+  .rsa-body{padding:12px 12px 6px}
+  .rsa-compose{padding:8px 10px 8px}
+}
+@media (prefers-reduced-motion: reduce){
+  .rsa-launcher,.rsa-panel *{transition:none!important;animation:none!important}
+}
