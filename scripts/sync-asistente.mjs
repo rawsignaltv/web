@@ -8,6 +8,7 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { createHash } from 'node:crypto';
 
 const SITE = process.cwd();
 const EP_DIR = path.join(SITE, 'episodios');
@@ -203,7 +204,18 @@ function classifyAnchor(tag){
   return null;
 }
 
-function inject(file){
+// Versión de los assets: cambia con el bundle, el CSS o el índice, y viaja en la URL
+// para que el navegador no reutilice una copia vieja (GitHub Pages cachea 10 minutos).
+function assetVersion(){
+  const h = createHash('sha1');
+  for (const f of ['assets/assistant/assistant.bundle.js', 'assets/assistant/assistant.css', 'assets/assistant/site-data.js']){
+    const file = path.join(SITE, f);
+    if (fs.existsSync(file)) h.update(fs.readFileSync(file));
+  }
+  return h.digest('hex').slice(0, 10);
+}
+
+function inject(file, version){
   const rel = path.relative(SITE, file).split(path.sep).join('/');
   const prefix = rel.startsWith('episodios/') ? '../' : '';
   const slug = path.basename(rel, '.html');
@@ -211,9 +223,12 @@ function inject(file){
   const before = html;
 
   if (!html.includes('assets/assistant/assistant.css'))
-    html = html.replace('</head>', `  <link rel="stylesheet" href="${prefix}assets/assistant/assistant.css">\n</head>`);
+    html = html.replace('</head>', `  <link rel="stylesheet" href="${prefix}assets/assistant/assistant.css?v=${version}">\n</head>`);
   if (!html.includes('assets/assistant/site-data.js'))
-    html = html.replace('</body>', `  <script src="${prefix}assets/assistant/site-data.js"></script>\n  <script type="module" src="${prefix}assets/assistant/assistant.bundle.js"></script>\n</body>`);
+    html = html.replace('</body>', `  <script src="${prefix}assets/assistant/site-data.js?v=${version}"></script>\n  <script type="module" src="${prefix}assets/assistant/assistant.bundle.js?v=${version}"></script>\n</body>`);
+
+  // normaliza la versión de las etiquetas ya presentes
+  html = html.replace(/(assets\/assistant\/(?:assistant\.css|assistant\.bundle\.js|site-data\.js))(?:\?v=[^"']*)?/g, `$1?v=${version}`);
 
   html = html.replace(/<a\b[^>]*>/g, (tag) => { const attrs = classifyAnchor(tag); return attrs ? addAttrs(tag, attrs) : tag; });
   html = html.replace(/<article class="article">/g, (t) => addAttrs(t, { 'agentic-role': 'article', 'agentic-entity': 'investigation.' + slug, 'agentic-purpose': 'investigation-content' }));
@@ -231,7 +246,7 @@ function inject(file){
 
 const index = buildIndex();
 fs.mkdirSync(OUT, { recursive: true });
-fs.writeFileSync(path.join(OUT, 'content-index.json'), JSON.stringify(index, null, 1));
+fs.writeFileSync(path.join(OUT, 'content-index.json'), JSON.stringify(index, null, 1) + '\n');
 fs.writeFileSync(path.join(OUT, 'site-data.js'),
   `/* Datos locales del asistente: indice del sitio. Generado por scripts/sync-asistente.mjs */\nwindow.RS_DATA = ${JSON.stringify({ index }, null, 1)};\n`);
 
@@ -250,7 +265,8 @@ for (const f of ['agentic.json', 'agentic-skills.md', 'llms.txt']){
 
 const pages = ['index.html', 'investigaciones.html',
   ...fs.readdirSync(EP_DIR).filter(f => f.endsWith('.html')).map(f => 'episodios/' + f)];
-const touched = pages.filter(p => inject(path.join(SITE, p)));
+const version = assetVersion();
+const touched = pages.filter(p => inject(path.join(SITE, p), version));
 
 console.log(`índice: ${index.episodes.length} investigaciones · mapa: ${map.entities.length} entidades`);
-console.log(`páginas actualizadas: ${touched.length} de ${pages.length}`);
+console.log(`páginas actualizadas: ${touched.length} de ${pages.length} · versión ${version}`);
