@@ -7,14 +7,15 @@
   <meta name="description" content="Actualidad, geopolítica, poder y contexto. Historias que merecen más que un titular.">
   <link rel="icon" href="assets/logo-short-negative.png">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="assets/assistant/assistant.css">
 </head>
 <body>
 <header class="site-header">
   <div class="container nav">
-    <a class="brand" href="index.html"><img src="assets/logo-negative-horizontal.png" alt="RAW SIGNAL"></a>
+    <a class="brand" href="index.html" agentic-action="navigate" agentic-policy="public" agentic-entity="page.inicio"><img src="assets/logo-negative-horizontal.png" alt="RAW SIGNAL"></a>
     <nav class="nav-links">
-      <a href="investigaciones.html">Investigaciones</a>
-      <a href="https://go.ivoox.com/sq/3216935" target="_blank" rel="noopener">iVoox</a>
+      <a href="investigaciones.html" agentic-action="navigate" agentic-policy="public" agentic-entity="page.investigaciones">Investigaciones</a>
+      <a href="https://go.ivoox.com/sq/3216935" target="_blank" rel="noopener" agentic-action="listen-external" agentic-policy="requires-human-confirmation" agentic-context="episode-audio">iVoox</a>
       <a class="nav-cta" href="#latest">Último episodio</a>
     </nav>
   </div>
@@ -27,8 +28,8 @@
     <img class="hero-logo" src="assets/logo-negative-stacked.png" alt="RAW SIGNAL">
     <p class="hero-copy"><strong>Historias que merecen más de 30 segundos.</strong> Actualidad, geopolítica y poder explicados con el contexto que los titulares dejan fuera.</p>
     <div class="actions">
-      <a class="btn primary" href="https://go.ivoox.com/sq/3216935" target="_blank" rel="noopener">Escuchar en iVoox</a>
-      <a class="btn secondary" href="investigaciones.html">Explorar investigaciones</a>
+      <a class="btn primary" href="https://go.ivoox.com/sq/3216935" target="_blank" rel="noopener" agentic-action="listen-external" agentic-policy="requires-human-confirmation" agentic-context="episode-audio">Escuchar en iVoox</a>
+      <a class="btn secondary" href="investigaciones.html" agentic-action="navigate" agentic-policy="public" agentic-entity="page.investigaciones">Explorar investigaciones</a>
     </div>
     <div class="signal-strip">
       <span>Geopolítica</span><span>Poder</span><span>Tecnología</span><span>Sociedad</span><span>Historia</span>
@@ -55,15 +56,15 @@
         <h3>La investidura que espera Bruselas</h3>
         <p>Qué se decide en la ronda de consultas, qué negocian PP y Vox y por qué el Consejo Europeo del 21 de enero marca el calendario.</p>
         <div class="actions">
-          <a class="btn primary" href="episodios/2026-12-27-la-investidura-que-espera-bruselas.html">Ver investigación</a>
-          <a class="btn secondary" href="episodios/2026-12-27-la-investidura-que-espera-bruselas.html#escuchar">Escuchar</a>
+          <a class="btn primary" href="episodios/2026-12-27-la-investidura-que-espera-bruselas.html" agentic-action="open-investigation" agentic-policy="public" agentic-entity="investigation.2026-12-27-la-investidura-que-espera-bruselas">Ver investigación</a>
+          <a class="btn secondary" href="episodios/2026-12-27-la-investidura-que-espera-bruselas.html#escuchar" agentic-action="open-investigation" agentic-policy="public" agentic-entity="investigation.2026-12-27-la-investidura-que-espera-bruselas">Escuchar</a>
         </div>
       </div>
     </article>
   </div>
 </section>
 
-<section class="section">
+<section class="section" agentic-role="section" agentic-purpose="site-content">
   <div class="container manifesto">
     <div><div class="kicker">Qué es RAW SIGNAL</div></div>
     <div>
@@ -73,7 +74,7 @@
   </div>
 </section>
 
-<section class="section">
+<section class="section" agentic-role="section" agentic-purpose="site-content">
   <div class="container">
     <div class="section-head">
       <div>
@@ -83,13 +84,13 @@
       </div>
     </div>
     <div class="cards">
-      <a class="card" href="episodios/2026-12-27-la-investidura-que-espera-bruselas.html#escuchar">
+      <a class="card" href="episodios/2026-12-27-la-investidura-que-espera-bruselas.html#escuchar" agentic-action="open-investigation" agentic-policy="public" agentic-entity="investigation.2026-12-27-la-investidura-que-espera-bruselas">
         <div><div class="card-num">01 / EPISODIO</div><h3>Escucha</h3><p>Accede al episodio completo y a sus plataformas de publicación.</p></div><div class="arrow">→</div>
       </a>
-      <a class="card" href="episodios/2026-12-27-la-investidura-que-espera-bruselas.html#contexto">
+      <a class="card" href="episodios/2026-12-27-la-investidura-que-espera-bruselas.html#contexto" agentic-action="open-investigation" agentic-policy="public" agentic-entity="investigation.2026-12-27-la-investidura-que-espera-bruselas">
         <div><div class="card-num">02 / CONTEXTO</div><h3>Entiende</h3><p>Lee el artículo completo, los antecedentes y las claves de la investigación.</p></div><div class="arrow">→</div>
       </a>
-      <a class="card" href="episodios/2026-12-27-la-investidura-que-espera-bruselas.html#fuentes">
+      <a class="card" href="episodios/2026-12-27-la-investidura-que-espera-bruselas.html#fuentes" agentic-action="open-investigation" agentic-policy="public" agentic-entity="investigation.2026-12-27-la-investidura-que-espera-bruselas">
         <div><div class="card-num">03 / REFERENCIAS</div><h3>Comprueba</h3><p>Ve directamente a documentos oficiales, organismos, análisis y medios utilizados.</p></div><div class="arrow">→</div>
       </a>
     </div>
@@ -100,9 +101,11 @@
 <footer class="footer">
   <div class="container footer-inner">
     <div class="footer-logo"><img src="assets/logo-negative-horizontal.png" alt="RAW SIGNAL"><p>LESS NOISE. MORE SIGNAL.</p></div>
-    <div class="footer-links"><a href="investigaciones.html">Investigaciones</a><a href="https://go.ivoox.com/sq/3216935" target="_blank" rel="noopener">iVoox</a></div>
+    <div class="footer-links"><a href="investigaciones.html" agentic-action="navigate" agentic-policy="public" agentic-entity="page.investigaciones">Investigaciones</a><a href="https://go.ivoox.com/sq/3216935" target="_blank" rel="noopener" agentic-action="listen-external" agentic-policy="requires-human-confirmation" agentic-context="episode-audio">iVoox</a></div>
   </div>
 </footer>
 <script src="script.js" defer></script>
+  <script src="assets/assistant/site-data.js"></script>
+  <script type="module" src="assets/assistant/assistant.bundle.js"></script>
 </body>
 </html>
