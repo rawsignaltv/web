@@ -1,0 +1,155 @@
+{
+ "version": "0.2-experimental",
+ "site": "RAW SIGNAL",
+ "entities": [
+  {
+   "id": "site.raw-signal",
+   "type": "site",
+   "name": "RAW SIGNAL",
+   "description": "Sitio de investigacion periodistica en espanol."
+  },
+  {
+   "id": "service.assistant",
+   "type": "assistant",
+   "name": "Asistente RAW SIGNAL",
+   "description": "Asistente que busca, abre y ejecuta acciones del sitio en el navegador del visitante."
+  },
+  {
+   "id": "investigation.2026-12-25-oleada-ciberataques",
+   "type": "investigation",
+   "name": "La oleada de ciberataques: ¿lo cerca que estamos del colapso, con datos?",
+   "date": "2026-12-25",
+   "topics": [
+    "Ciberseguridad",
+    "Infraestructura crítica"
+   ],
+   "url": "/episodios/2026-12-25-oleada-ciberataques.html",
+   "summary": "Un episodio de Neweekers Podcast que contrasta avisos oficiales, balances de incidentes y cortes de servicio para medir qué riesgo muestran los datos y qué no se puede concluir de ellos.",
+   "sources": 18
+  },
+  {
+   "id": "investigation.2026-12-26-kiev-despues-de-la-tregua",
+   "type": "investigation",
+   "name": "Kiev, una hora después de la tregua: qué dejaron las 48 horas de Navidad",
+   "date": "2026-12-26",
+   "topics": [
+    "Internacional",
+    "Ucrania"
+   ],
+   "url": "/episodios/2026-12-26-kiev-despues-de-la-tregua.html",
+   "summary": "Qué se detuvo durante la tregua navideña, qué ocurrió cuando expiró y por qué los cortes de agua importan en pleno invierno.",
+   "sources": 11
+  },
+  {
+   "id": "investigation.2026-12-27-la-investidura-que-espera-bruselas",
+   "type": "investigation",
+   "name": "La investidura que espera Bruselas",
+   "date": "2026-12-27",
+   "topics": [
+    "RAW SIGNAL",
+    "España",
+    "Política"
+   ],
+   "url": "/episodios/2026-12-27-la-investidura-que-espera-bruselas.html",
+   "summary": "Felipe VI abre este lunes la ronda de consultas con los grupos parlamentarios mientras el PP y Vox siguen sin cerrar su acuerdo de investidura. El PP trabaja para que el debate se celebre los días 11 y 12 de enero, según El País, y para que Alberto Núñez Feijóo llegue investido al Consejo Europeo del 21. Vox evita poner fecha. Y ese calendario ya no solo afecta a España: los líderes de la UE retoman ese día el presupuesto comunitario 2028-2034, que cierra 2026 sin acuerdo.",
+   "sources": 7
+  },
+  {
+   "id": "investigation.ceuta-migracion-arma-geopolitica",
+   "type": "investigation",
+   "name": "Ceuta: ¿Migración o arma geopolítica?",
+   "date": "",
+   "topics": [
+    "Geopolítica",
+    "Fronteras",
+    "España · Marruecos"
+   ],
+   "url": "/episodios/ceuta-migracion-arma-geopolitica.html",
+   "summary": "Una investigación sobre la crisis de Ceuta y las decisiones jurídicas, antecedentes históricos y tensiones diplomáticas que ayudan a comprenderla.",
+   "sources": 12
+  },
+  {
+   "id": "page.inicio",
+   "type": "page",
+   "name": "Inicio",
+   "url": "/index.html",
+   "summary": "Portada de RAW SIGNAL: último episodio, qué es RAW SIGNAL y cómo se trabaja cada investigación."
+  },
+  {
+   "id": "page.investigaciones",
+   "type": "page",
+   "name": "Investigaciones",
+   "url": "/investigaciones.html",
+   "summary": "Archivo completo de investigaciones, con contexto y referencias."
+  }
+ ],
+ "actions": [
+  {
+   "id": "navigate",
+   "type": "navigation",
+   "requiresHumanConfirmation": false,
+   "description": "Moverse entre las paginas del sitio."
+  },
+  {
+   "id": "open-investigation",
+   "type": "read",
+   "requiresHumanConfirmation": false,
+   "description": "Abrir una investigacion o un episodio."
+  },
+  {
+   "id": "scroll-to",
+   "type": "navigation",
+   "requiresHumanConfirmation": false,
+   "description": "Saltar a una seccion de la pagina actual."
+  },
+  {
+   "id": "search-content",
+   "type": "read",
+   "requiresHumanConfirmation": false,
+   "description": "Buscar en las investigaciones publicadas desde el asistente."
+  },
+  {
+   "id": "open-assistant",
+   "type": "navigation",
+   "requiresHumanConfirmation": false,
+   "description": "Abrir el asistente del sitio."
+  },
+  {
+   "id": "listen-external",
+   "type": "external-link",
+   "requiresHumanConfirmation": true,
+   "description": "Abrir el episodio en iVoox, fuera del sitio."
+  },
+  {
+   "id": "open-source",
+   "type": "external-link",
+   "requiresHumanConfirmation": true,
+   "description": "Abrir una referencia o fuente externa."
+  }
+ ],
+ "flows": [
+  {
+   "id": "investigar-un-tema",
+   "goal": "Encontrar y leer la investigacion publicada sobre un tema, con sus fuentes.",
+   "steps": [
+    "open-assistant",
+    "search-content",
+    "open-investigation",
+    "open-source"
+   ]
+  },
+  {
+   "id": "escuchar-un-episodio",
+   "goal": "Llegar al audio de un episodio concreto.",
+   "steps": [
+    "open-investigation",
+    "listen-external"
+   ]
+  }
+ ],
+ "restrictions": [
+  "No inventar investigaciones, cifras ni fuentes.",
+  "Las acciones con requiresHumanConfirmation se ejecutan solo tras un clic de la persona.",
+  "El asistente no recoge datos personales ni envia formularios."
+ ]
+}
