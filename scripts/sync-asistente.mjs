@@ -147,36 +147,55 @@ function buildIndex(){
   };
 }
 
+// Secciones de la portada (las declara el HTML) y de cada investigacion (sus h2 con id).
+function sectionsFor(index){
+  return [
+    { id: 'portada', page: 'index.html', label: 'Portada', anchor: '', description: 'Qué es RAW SIGNAL y cómo trabaja.' },
+    { id: 'ultima-senal', page: 'index.html', label: 'Última señal', anchor: 'latest', description: 'El episodio más reciente, con su enlace.' },
+    { id: 'que-es-raw-signal', page: 'index.html', label: 'Qué es RAW SIGNAL', anchor: '', description: 'Menos ruido, más contexto: el método del sitio.' },
+    { id: 'el-archivo', page: 'index.html', label: 'El archivo', anchor: '', description: 'Cómo se lee cada investigación: episodio, contexto y referencias.' },
+    ...index.episodes.flatMap(e => (e.blocks || [])
+      .filter(b => b.t === 'h2' && b.id)
+      .map(b => ({ id: e.id + '.' + b.id, page: e.url, label: b.v, anchor: b.id, description: 'Sección de la investigación «' + e.title + '».' })))
+  ];
+}
+
 function buildMap(index, prefix = ''){
   return {
     version: '0.2-experimental',
     site: 'RAW SIGNAL',
     entities: [
-      { id: 'site.raw-signal', type: 'site', name: 'RAW SIGNAL', description: 'Sitio de investigacion periodistica en espanol.' },
+      { id: 'site.raw-signal', type: 'site', name: 'RAW SIGNAL', description: 'Sitio de investigación periodística en español.' },
       { id: 'service.assistant', type: 'assistant', name: 'Asistente RAW SIGNAL', description: 'Asistente que busca, abre y ejecuta acciones del sitio en el navegador del visitante.' },
       ...index.episodes.map(e => ({
         id: 'investigation.' + e.id, type: 'investigation', name: e.title, date: e.dateIso,
         topics: e.kicker, url: prefix + e.url, summary: e.summary, sources: e.sources.length
       })),
-      ...index.pages.map(p => ({ id: 'page.' + p.id, type: 'page', name: p.title, url: prefix + p.url, summary: p.summary }))
+      ...index.pages.map(p => ({ id: 'page.' + p.id, type: 'page', name: p.title, url: prefix + p.url, summary: p.summary })),
+      ...sectionsFor(index).map(sec => ({
+        id: 'section.' + sec.id, type: 'section', name: sec.label,
+        page: prefix + sec.page, anchor: sec.anchor ? '#' + sec.anchor : '',
+        description: sec.description
+      }))
     ],
     actions: [
-      { id: 'navigate', type: 'navigation', requiresHumanConfirmation: false, description: 'Moverse entre las paginas del sitio.' },
-      { id: 'open-investigation', type: 'read', requiresHumanConfirmation: false, description: 'Abrir una investigacion o un episodio.' },
-      { id: 'scroll-to', type: 'navigation', requiresHumanConfirmation: false, description: 'Saltar a una seccion de la pagina actual.' },
-      { id: 'search-content', type: 'read', requiresHumanConfirmation: false, description: 'Buscar en las investigaciones publicadas desde el asistente.' },
-      { id: 'open-assistant', type: 'navigation', requiresHumanConfirmation: false, description: 'Abrir el asistente del sitio.' },
-      { id: 'listen-external', type: 'external-link', requiresHumanConfirmation: true, description: 'Abrir el episodio en iVoox, fuera del sitio.' },
-      { id: 'open-source', type: 'external-link', requiresHumanConfirmation: true, description: 'Abrir una referencia o fuente externa.' }
+      { id: 'navigate', label: 'Moverse por el sitio', type: 'navigation', requiresHumanConfirmation: false, description: 'Moverse entre las páginas del sitio.' },
+      { id: 'open-investigation', label: 'Abrir una investigación', type: 'read', requiresHumanConfirmation: false, description: 'Abrir una investigación o un episodio.' },
+      { id: 'scroll-to', label: 'Saltar a una sección', type: 'navigation', requiresHumanConfirmation: false, description: 'Saltar a una sección de la página actual.' },
+      { id: 'highlight-entity', label: 'Señalar una parte de la página', type: 'navigation', requiresHumanConfirmation: false, description: 'Señalar en la página la parte de la que se habla: la desplaza y la marca unos segundos.' },
+      { id: 'search-content', label: 'Buscar en las investigaciones', type: 'read', requiresHumanConfirmation: false, description: 'Buscar en las investigaciones publicadas desde el asistente.' },
+      { id: 'open-assistant', label: 'Abrir el asistente', type: 'navigation', requiresHumanConfirmation: false, description: 'Abrir el asistente del sitio.' },
+      { id: 'listen-external', label: 'Escuchar en iVoox', type: 'external-link', requiresHumanConfirmation: true, description: 'Abrir el episodio en iVoox, fuera del sitio.' },
+      { id: 'open-source', label: 'Abrir una fuente', type: 'external-link', requiresHumanConfirmation: true, description: 'Abrir una referencia o fuente externa.' }
     ],
     flows: [
-      { id: 'investigar-un-tema', goal: 'Encontrar y leer la investigacion publicada sobre un tema, con sus fuentes.', steps: ['open-assistant', 'search-content', 'open-investigation', 'open-source'] },
+      { id: 'investigar-un-tema', goal: 'Encontrar y leer la investigación publicada sobre un tema, con sus fuentes.', steps: ['open-assistant', 'search-content', 'open-investigation', 'open-source'] },
       { id: 'escuchar-un-episodio', goal: 'Llegar al audio de un episodio concreto.', steps: ['open-investigation', 'listen-external'] }
     ],
     restrictions: [
       'No inventar investigaciones, cifras ni fuentes.',
       'Las acciones con requiresHumanConfirmation se ejecutan solo tras un clic de la persona.',
-      'El asistente no recoge datos personales ni envia formularios.'
+      'El asistente no recoge datos personales ni envía formularios.'
     ]
   };
 }
@@ -238,6 +257,26 @@ function inject(file, version){
   html = html.replace(/<section class="section">/g, (t) => addAttrs(t, { 'agentic-role': 'section', 'agentic-purpose': 'site-content' }));
   html = html.replace(/<h2 id="([^"]+)">/g, (t, id) => addAttrs(t, { 'agentic-action': 'scroll-to', 'agentic-entity': 'section.' + id, 'agentic-policy': 'public' }));
 
+  if (rel === 'index.html'){
+    html = html.replace(/<section class="hero">/g, (t) => addAttrs(t, { 'agentic-role': 'hero', 'agentic-entity': 'section.portada', 'agentic-purpose': 'site-introduction' }));
+    html = html.replace(/<section class="section" id="latest">/g, (t) => addAttrs(t, { 'agentic-role': 'section', 'agentic-entity': 'section.ultima-senal', 'agentic-purpose': 'latest-episode' }));
+    html = html.replace(/<footer class="footer">/g, (t) => addAttrs(t, { 'agentic-role': 'footer', 'agentic-entity': 'section.pie', 'agentic-purpose': 'site-navigation' }));
+    for (const [marker, entity, purpose] of [
+      ['class="container manifesto"', 'section.que-es-raw-signal', 'site-explanation'],
+      ['kicker">El archivo', 'section.el-archivo', 'archive-explainer']
+    ]){
+      const at = html.indexOf(marker);
+      if (at < 0) continue;
+      const open = html.lastIndexOf('<section', at);
+      const close = html.indexOf('>', open);
+      if (open < 0 || close < 0) continue;
+      const tag = html.slice(open, close + 1);
+      if (/agentic-entity/.test(tag)) continue;
+      const patched = tag.replace(/>$/, ` agentic-entity="${entity}" agentic-purpose="${purpose}">`);
+      html = html.slice(0, open) + patched + html.slice(close + 1);
+    }
+  }
+
   if (html !== before){ fs.writeFileSync(file, html); return true; }
   return false;
 }
@@ -247,10 +286,10 @@ function inject(file, version){
 const index = buildIndex();
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(path.join(OUT, 'content-index.json'), JSON.stringify(index, null, 1) + '\n');
-fs.writeFileSync(path.join(OUT, 'site-data.js'),
-  `/* Datos locales del asistente: indice del sitio. Generado por scripts/sync-asistente.mjs */\nwindow.RS_DATA = ${JSON.stringify({ index }, null, 1)};\n`);
-
 const map = buildMap(index);
+
+fs.writeFileSync(path.join(OUT, 'site-data.js'),
+  `/* Datos locales del asistente: indice y mapa del sitio. Generado por scripts/sync-asistente.mjs */\nwindow.RS_DATA = ${JSON.stringify({ index, ahp: map }, null, 1)};\n`);
 const mapWellKnown = buildMap(index, '../');
 fs.mkdirSync(path.join(SITE, '.well-known'), { recursive: true });
 fs.writeFileSync(path.join(SITE, 'agentic-map.json'), JSON.stringify(map, null, 1) + '\n');
@@ -263,10 +302,20 @@ for (const f of ['agentic.json', 'agentic-skills.md', 'llms.txt']){
   fs.writeFileSync(path.join(SITE, '.well-known', f), body);
 }
 
+function embedMap(map){
+  const file = path.join(SITE, 'index.html');
+  let html = fs.readFileSync(file, 'utf8');
+  html = html.replace(/[ \t]*<script type="application\/agentic\+json" id="agentic-map">[\s\S]*?<\/script>\n?/g, '');
+  const block = '<script type="application/agentic+json" id="agentic-map">' + JSON.stringify(map) + '</script>\n';
+  html = html.replace('</head>', () => block + '</head>');
+  fs.writeFileSync(file, html);
+}
+
 const pages = ['index.html', 'investigaciones.html',
   ...fs.readdirSync(EP_DIR).filter(f => f.endsWith('.html')).map(f => 'episodios/' + f)];
 const version = assetVersion();
 const touched = pages.filter(p => inject(path.join(SITE, p), version));
+embedMap(map);
 
 console.log(`índice: ${index.episodes.length} investigaciones · mapa: ${map.entities.length} entidades`);
 console.log(`páginas actualizadas: ${touched.length} de ${pages.length} · versión ${version}`);
