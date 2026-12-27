@@ -10,9 +10,9 @@
     "purpose": "Actualidad, geopolítica y poder explicados con contexto, antecedentes y fuentes públicas."
   },
   "files": {
-    "map": "/agentic-map.json",
-    "skills": "/agentic-skills.md",
-    "llms": "/llms.txt"
+    "map": "agentic-map.json",
+    "skills": "agentic-skills.md",
+    "llms": "llms.txt"
   },
   "policy": {
     "requiresHumanConfirmation": true,
@@ -23,9 +23,9 @@
   },
   "assistant": {
     "enabled": true,
-    "entry": "/assets/assistant/assistant.bundle.js",
-    "styles": "/assets/assistant/assistant.css",
-    "data": "/assets/assistant/content-index.json",
+    "entry": "../assets/assistant/assistant.bundle.js",
+    "styles": "../assets/assistant/assistant.css",
+    "data": "../assets/assistant/content-index.json",
     "provider": "openrouter",
     "defaultModel": "openrouter/free",
     "credentials": "visitor-local",
