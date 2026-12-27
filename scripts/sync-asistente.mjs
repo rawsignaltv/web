@@ -146,7 +146,7 @@ function buildIndex(){
   };
 }
 
-function buildMap(index){
+function buildMap(index, prefix = ''){
   return {
     version: '0.2-experimental',
     site: 'RAW SIGNAL',
@@ -155,9 +155,9 @@ function buildMap(index){
       { id: 'service.assistant', type: 'assistant', name: 'Asistente RAW SIGNAL', description: 'Asistente que busca, abre y ejecuta acciones del sitio en el navegador del visitante.' },
       ...index.episodes.map(e => ({
         id: 'investigation.' + e.id, type: 'investigation', name: e.title, date: e.dateIso,
-        topics: e.kicker, url: '/' + e.url, summary: e.summary, sources: e.sources.length
+        topics: e.kicker, url: prefix + e.url, summary: e.summary, sources: e.sources.length
       })),
-      ...index.pages.map(p => ({ id: 'page.' + p.id, type: 'page', name: p.title, url: '/' + p.url, summary: p.summary }))
+      ...index.pages.map(p => ({ id: 'page.' + p.id, type: 'page', name: p.title, url: prefix + p.url, summary: p.summary }))
     ],
     actions: [
       { id: 'navigate', type: 'navigation', requiresHumanConfirmation: false, description: 'Moverse entre las paginas del sitio.' },
@@ -236,12 +236,16 @@ fs.writeFileSync(path.join(OUT, 'site-data.js'),
   `/* Datos locales del asistente: indice del sitio. Generado por scripts/sync-asistente.mjs */\nwindow.RS_DATA = ${JSON.stringify({ index }, null, 1)};\n`);
 
 const map = buildMap(index);
+const mapWellKnown = buildMap(index, '../');
 fs.mkdirSync(path.join(SITE, '.well-known'), { recursive: true });
 fs.writeFileSync(path.join(SITE, 'agentic-map.json'), JSON.stringify(map, null, 1) + '\n');
-fs.writeFileSync(path.join(SITE, '.well-known/agentic-map.json'), JSON.stringify(map, null, 1) + '\n');
+fs.writeFileSync(path.join(SITE, '.well-known/agentic-map.json'), JSON.stringify(mapWellKnown, null, 1) + '\n');
 for (const f of ['agentic.json', 'agentic-skills.md', 'llms.txt']){
   const from = path.join(SITE, f);
-  if (fs.existsSync(from)) fs.copyFileSync(from, path.join(SITE, '.well-known', f));
+  if (!fs.existsSync(from)) continue;
+  // Las copias viven en /.well-known/, asi que las rutas a assets suben un nivel.
+  const body = fs.readFileSync(from, 'utf8').replace(/(["`])assets\//g, '$1../assets/');
+  fs.writeFileSync(path.join(SITE, '.well-known', f), body);
 }
 
 const pages = ['index.html', 'investigaciones.html',
