@@ -2,6 +2,76 @@
  "site": "RAW SIGNAL",
  "episodes": [
   {
+   "id": "2026-12-28-cuba-32-bombas-sobre-la-habana",
+   "url": "episodios/2026-12-28-cuba-32-bombas-sobre-la-habana.html",
+   "title": "El bombardeo de La Habana: el expediente que no habla de drones",
+   "kicker": [
+    "Internacional",
+    "Cuba",
+    "Estados Unidos"
+   ],
+   "date": "28 dic 2026",
+   "dateIso": "2026-12-28",
+   "summary": "El documento de la Casa Blanca mezcla la amenaza de drones con el objetivo de cambiar el régimen. La Habana rompe relaciones y la ONU habla de violación del derecho internacional.",
+   "duration": "6 min 17 s",
+   "audio": {
+    "url": "https://go.ivoox.com/rf/185992077"
+   },
+   "blocks": [
+    {
+     "t": "h2",
+     "v": "El documento que justifica el ataque",
+     "id": "contexto"
+    },
+    {
+     "t": "p",
+     "v": "La hoja informativa de la Casa Blanca sostiene que los drones y misiles cubanos amenazaban dos centrales nucleares del centro y el sur de Florida, instalaciones de los comandos Sur, Central y de Operaciones Especiales, refinerías del Golfo y rutas marítimas. El mismo documento incluye un segundo bloque que ya no habla de drones: afirma que Cuba es plataforma de Irán, Rusia y China, con dieciocho instalaciones de señal, y añade que Venezuela aportaba 26.500 barriles diarios y que 32 militares y agentes de inteligencia cubanos murieron en la operación para capturar a Nicolás Maduro."
+    },
+    {
+     "t": "p",
+     "v": "Ese bloque cambia la naturaleza del expediente: el papel que justifica destruir drones sitúa en el mismo texto a Venezuela, Rusia, China e Irán, y suma los muertos de otra guerra. En su comparecencia, Trump dijo que quiere liberar a Cuba de 68 años de comunismo e invocó la Doctrina Monroe, que sus propios documentos llaman la Doctrina Donroe."
+    },
+    {
+     "t": "h2",
+     "v": "Capacidad no es intención"
+    },
+    {
+     "t": "p",
+     "v": "El expediente prueba que Cuba tenía drones. No prueba que fuera a usarlos. La Casa Blanca no ha publicado ninguna prueba de un plan de ataque y las fotografías difundidas por el presidente son toda la evidencia pública. El secretario general de la ONU condenó el ataque como violación del derecho internacional y recordó que la Carta prohíbe el uso de la fuerza contra la integridad territorial de cualquier Estado."
+    },
+    {
+     "t": "h2",
+     "v": "La Habana rompe relaciones"
+    },
+    {
+     "t": "p",
+     "v": "El Gobierno revolucionario reconoce un golpe limitado con un herido, puso a las Fuerzas Armadas en disposición combativa y afirmó que actuó con prudencia para no dar pretextos a una escalada. No hubo respuesta militar: el canciller Bruno Rodríguez anunció el fin de las relaciones diplomáticas con Estados Unidos, once años después de que se restablecieran en 2015."
+    },
+    {
+     "t": "h2",
+     "v": "Quién firma"
+    },
+    {
+     "t": "p",
+     "v": "Trump pone la orden y el relato; Rubio pone la política y la negociación, y el informe anual de personal de la Casa Blanca al Congreso lo lista como asesor de seguridad nacional además de secretario de Estado; Hegseth pone la parte militar; el general Caine, antes director asociado de Asuntos Militares en la CIA, pone la ejecución; y el congresista Mario Díaz-Balart aporta la voz política en el comunicado del Pentágono."
+    },
+    {
+     "t": "h2",
+     "v": "Qué observar",
+     "id": "observar"
+    },
+    {
+     "t": "p",
+     "v": "Si hay represalia cubana o un incidente en Guantánamo; qué ocurre en el Consejo de Seguridad, cuya sesión de emergencia han pedido Rusia y China; y si la negociación que Rubio describe existe, cuando La Habana dice que no hay conversaciones. La ONU recuerda además que Cuba lleva un año con el bloqueo de combustible y el 76% de los medicamentos esenciales sin stock."
+    },
+    {
+     "t": "h2",
+     "v": "Fuentes y documentos",
+     "id": "fuentes"
+    }
+   ]
+  },
+  {
    "id": "2026-12-25-oleada-ciberataques",
    "url": "episodios/2026-12-25-oleada-ciberataques.html",
    "title": "La oleada de ciberataques: ¿lo cerca que estamos del colapso, con datos?",
