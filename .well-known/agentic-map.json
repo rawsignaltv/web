@@ -55,6 +55,20 @@
    "sources": 7
   },
   {
+   "id": "investigation.2026-12-28-la-investidura-sin-fecha",
+   "type": "investigation",
+   "name": "Feijóo tiene los votos; le falta la fecha",
+   "date": "2026-12-28",
+   "topics": [
+    "RAW SIGNAL",
+    "España",
+    "Política"
+   ],
+   "url": "../episodios/2026-12-28-la-investidura-sin-fecha.html",
+   "summary": "Felipe VI abre este lunes la ronda de consultas con seis partidos y la cierra mañana con Vox, el PSOE y el PP. Feijóo ya tiene los votos de Vox para ser investido, pero el pacto programático sigue abierto y el debate no tiene fecha: el PP apunta al 11 y 12 de enero.",
+   "sources": 7
+  },
+  {
    "id": "investigation.ceuta-migracion-arma-geopolitica",
    "type": "investigation",
    "name": "Ceuta: ¿Migración o arma geopolítica?",
@@ -193,6 +207,54 @@
    "page": "../episodios/2026-12-27-la-investidura-que-espera-bruselas.html",
    "anchor": "#fuentes",
    "description": "Sección de la investigación «La investidura que espera Bruselas»."
+  },
+  {
+   "id": "section.2026-12-28-la-investidura-sin-fecha.contexto",
+   "type": "section",
+   "name": "Seis hoy, tres mañana",
+   "page": "../episodios/2026-12-28-la-investidura-sin-fecha.html",
+   "anchor": "#contexto",
+   "description": "Sección de la investigación «Feijóo tiene los votos; le falta la fecha»."
+  },
+  {
+   "id": "section.2026-12-28-la-investidura-sin-fecha.ausencias",
+   "type": "section",
+   "name": "Cinco que no van",
+   "page": "../episodios/2026-12-28-la-investidura-sin-fecha.html",
+   "anchor": "#ausencias",
+   "description": "Sección de la investigación «Feijóo tiene los votos; le falta la fecha»."
+  },
+  {
+   "id": "section.2026-12-28-la-investidura-sin-fecha.votos",
+   "type": "section",
+   "name": "Los votos están, el acuerdo no",
+   "page": "../episodios/2026-12-28-la-investidura-sin-fecha.html",
+   "anchor": "#votos",
+   "description": "Sección de la investigación «Feijóo tiene los votos; le falta la fecha»."
+  },
+  {
+   "id": "section.2026-12-28-la-investidura-sin-fecha.europa",
+   "type": "section",
+   "name": "El reloj europeo",
+   "page": "../episodios/2026-12-28-la-investidura-sin-fecha.html",
+   "anchor": "#europa",
+   "description": "Sección de la investigación «Feijóo tiene los votos; le falta la fecha»."
+  },
+  {
+   "id": "section.2026-12-28-la-investidura-sin-fecha.observar",
+   "type": "section",
+   "name": "Qué observar",
+   "page": "../episodios/2026-12-28-la-investidura-sin-fecha.html",
+   "anchor": "#observar",
+   "description": "Sección de la investigación «Feijóo tiene los votos; le falta la fecha»."
+  },
+  {
+   "id": "section.2026-12-28-la-investidura-sin-fecha.fuentes",
+   "type": "section",
+   "name": "Fuentes y documentos",
+   "page": "../episodios/2026-12-28-la-investidura-sin-fecha.html",
+   "anchor": "#fuentes",
+   "description": "Sección de la investigación «Feijóo tiene los votos; le falta la fecha»."
   },
   {
    "id": "section.ceuta-migracion-arma-geopolitica.contexto",
