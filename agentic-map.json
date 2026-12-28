@@ -15,6 +15,44 @@
    "description": "Asistente que busca, abre y ejecuta acciones del sitio en el navegador del visitante."
   },
   {
+   "id": "investigation.2026-12-28-cuba-32-bombas-sobre-la-habana",
+   "type": "investigation",
+   "name": "El bombardeo de La Habana: el expediente que no habla de drones",
+   "date": "2026-12-28",
+   "topics": [
+    "Internacional",
+    "Cuba",
+    "Estados Unidos"
+   ],
+   "url": "episodios/2026-12-28-cuba-32-bombas-sobre-la-habana.html",
+   "summary": "El documento de la Casa Blanca mezcla la amenaza de drones con el objetivo de cambiar el régimen. La Habana rompe relaciones y la ONU habla de violación del derecho internacional.",
+   "sources": 13
+  },
+  {
+   "id": "section.2026-12-28-cuba-32-bombas-sobre-la-habana.contexto",
+   "type": "section",
+   "name": "El documento que justifica el ataque",
+   "page": "episodios/2026-12-28-cuba-32-bombas-sobre-la-habana.html",
+   "anchor": "#contexto",
+   "description": "Sección de la investigación «El bombardeo de La Habana: el expediente que no habla de drones»."
+  },
+  {
+   "id": "section.2026-12-28-cuba-32-bombas-sobre-la-habana.observar",
+   "type": "section",
+   "name": "Qué observar",
+   "page": "episodios/2026-12-28-cuba-32-bombas-sobre-la-habana.html",
+   "anchor": "#observar",
+   "description": "Sección de la investigación «El bombardeo de La Habana: el expediente que no habla de drones»."
+  },
+  {
+   "id": "section.2026-12-28-cuba-32-bombas-sobre-la-habana.fuentes",
+   "type": "section",
+   "name": "Fuentes y documentos",
+   "page": "episodios/2026-12-28-cuba-32-bombas-sobre-la-habana.html",
+   "anchor": "#fuentes",
+   "description": "Sección de la investigación «El bombardeo de La Habana: el expediente que no habla de drones»."
+  },
+  {
    "id": "investigation.2026-12-25-oleada-ciberataques",
    "type": "investigation",
    "name": "La oleada de ciberataques: ¿lo cerca que estamos del colapso, con datos?",
