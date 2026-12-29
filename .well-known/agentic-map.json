@@ -83,6 +83,20 @@
    "sources": 7
   },
   {
+   "id": "investigation.2026-12-29-ciberseguridad-una-semana-despues",
+   "type": "investigation",
+   "name": "La oleada de ciberataques, una semana después",
+   "date": "2026-12-29",
+   "topics": [
+    "Neweekers Podcast",
+    "Ciberseguridad",
+    "España"
+   ],
+   "url": "../episodios/2026-12-29-ciberseguridad-una-semana-despues.html",
+   "summary": "El CNI confirma 62 ataques con filtración de datos en tres semanas, la DGT sigue con la ventanilla electrónica cerrada y la AEPD ha recibido 8.800 notificaciones de brechas en 2026. Continuación del episodio del 25 de diciembre, con lo nuevo y con las mismas fuentes.",
+   "sources": 12
+  },
+  {
    "id": "investigation.2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo",
    "type": "investigation",
    "name": "Sánchez calla y Cuba espera a Feijóo",
@@ -308,6 +322,54 @@
    "page": "../episodios/2026-12-28-la-investidura-sin-fecha.html",
    "anchor": "#fuentes",
    "description": "Sección de la investigación «Feijóo tiene los votos; le falta la fecha»."
+  },
+  {
+   "id": "section.2026-12-29-ciberseguridad-una-semana-despues.cambios",
+   "type": "section",
+   "name": "Lo que ha cambiado esta semana",
+   "page": "../episodios/2026-12-29-ciberseguridad-una-semana-despues.html",
+   "anchor": "#cambios",
+   "description": "Sección de la investigación «La oleada de ciberataques, una semana después»."
+  },
+  {
+   "id": "section.2026-12-29-ciberseguridad-una-semana-despues.dgt",
+   "type": "section",
+   "name": "El Estado con la ventanilla cerrada",
+   "page": "../episodios/2026-12-29-ciberseguridad-una-semana-despues.html",
+   "anchor": "#dgt",
+   "description": "Sección de la investigación «La oleada de ciberataques, una semana después»."
+  },
+  {
+   "id": "section.2026-12-29-ciberseguridad-una-semana-despues.pagos",
+   "type": "section",
+   "name": "Proveedores, interfaces y tarjetas",
+   "page": "../episodios/2026-12-29-ciberseguridad-una-semana-despues.html",
+   "anchor": "#pagos",
+   "description": "Sección de la investigación «La oleada de ciberataques, una semana después»."
+  },
+  {
+   "id": "section.2026-12-29-ciberseguridad-una-semana-despues.exposicion",
+   "type": "section",
+   "name": "La exposición que viene",
+   "page": "../episodios/2026-12-29-ciberseguridad-una-semana-despues.html",
+   "anchor": "#exposicion",
+   "description": "Sección de la investigación «La oleada de ciberataques, una semana después»."
+  },
+  {
+   "id": "section.2026-12-29-ciberseguridad-una-semana-despues.que-hacer",
+   "type": "section",
+   "name": "Qué hacer y qué vigilar",
+   "page": "../episodios/2026-12-29-ciberseguridad-una-semana-despues.html",
+   "anchor": "#que-hacer",
+   "description": "Sección de la investigación «La oleada de ciberataques, una semana después»."
+  },
+  {
+   "id": "section.2026-12-29-ciberseguridad-una-semana-despues.fuentes",
+   "type": "section",
+   "name": "Fuentes y documentos",
+   "page": "../episodios/2026-12-29-ciberseguridad-una-semana-despues.html",
+   "anchor": "#fuentes",
+   "description": "Sección de la investigación «La oleada de ciberataques, una semana después»."
   },
   {
    "id": "section.2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo.quien-habla",
