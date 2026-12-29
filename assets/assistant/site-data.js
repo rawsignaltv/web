@@ -1012,6 +1012,227 @@ window.RS_DATA = {
     "text": "La oleada de ciberataques, una semana después\nEl CNI confirma 62 ataques con filtración de datos en tres semanas, la DGT sigue con la ventanilla electrónica cerrada y la AEPD ha recibido 8.800 notificaciones de brechas en 2026. Continuación del episodio del 25 de diciembre, con lo nuevo y con las mismas fuentes.\nDebate generado con inteligencia artificial.\nEl veinticinco de diciembre este programa cerró un episodio sobre la oleada de ciberataques con una pregunta: hasta qué punto los datos permiten hablar de colapso. Una semana después, la oleada no se ha detenido. El CNI ha confirmado sesenta y dos ataques con filtración de datos en tres semanas, la DGT sigue con la ventanilla electrónica cerrada y a la lista de empresas se han sumado Iberia, Ikea, Fnac y Cajamar.\nEste episodio vuelve al mismo sitio con lo nuevo y con la misma vara de medir: separar lo que ha pasado de lo que podría pasar, y poner fecha y fuente a cada cosa.\nLo que ha cambiado esta semana\nLa Agencia Española de Protección de Datos ha recibido más de 8.800 notificaciones de brechas de datos personales en 2026, frente a las 2.765 de 2025, un 218,6% más. En octubre fueron 1.576 y en noviembre 1.767, casi siete veces más que los mismos meses del año anterior. Una notificación no es un hackeo: es una empresa reconociendo por escrito que ha perdido datos.\nEl patrón de esta semana no está en la puerta principal. Iberia sufrió un acceso no autorizado a su sistema de equipaje extraviado; Ikea, a través de un proveedor externo, con datos de quien hubiera valorado productos; Fnac, por una interfaz de programación; Cajamar, con datos personales pero no bancarios. Y antes, en esta misma oleada, Endesa y Energía XXI, Renfe, Aena, la Agencia Tributaria, LaLiga, Booking, GLS y Redsys.\nEl Estado con la ventanilla cerrada\nUna semana después del ataque, la web de la DGT sigue con el cartel de página sin servicio. La sede electrónica y la aplicación miDGT están fuera y no se puede matricular un coche nuevo, ni hacer una transferencia, ni notificar una venta, ni dar de baja un vehículo, ni pedir un informe, ni pagar una multa por internet. La DGT ha ampliado los plazos de todos sus procedimientos desde el 22 de diciembre hasta que el servicio se restablezca de forma segura, y no da fecha.\nLo que sí funciona: radares, paneles de carretera y exámenes, que se hacen con normalidad y comunican resultados por la vía de antes. La administración no se ha quedado a oscuras; ha perdido la ventanilla. El coste es real y no sale en la foto del ataque: concesionarios que no pueden matricular un coche entregado antes de fin de año, compraventas paradas y agentes con menos datos para consultar.\nProveedores, interfaces y tarjetas\nRedsys, la plataforma que procesa alrededor del 90% de los pagos con tarjeta en España, reconoció un ataque sobre medio millón de tarjetas, ocurrido a finales de noviembre. Los bancos están sustituyendo las tarjetas afectadas. La empresa descartó que el incidente afectara a los pagos en comercio físico, a los datáfonos o a Bizum.\nY la capa que más gente va a notar sin darse cuenta: el fraude con esos datos. Desde el viernes llegan multas de tráfico falsas a móviles y correos, y el CNI sospecha que salen de los datos de la DGT. La Universidad de Sevilla alertó el sábado de correos a alumnos pidiendo una tasa falsa de 350 euros con destino a una cuenta extranjera. El consejo de El País es el correcto y es contraintuitivo: no responder, no pinchar y verificar siempre por el canal oficial.\nLa exposición que viene\nUna investigación de la empresa neerlandesa Modat y del centro nacional de ciberseguridad de Países Bajos localizó 2.766 sistemas asociados a instalaciones solares españolas accesibles desde internet, el 35% de los 7.942 detectados en Europa. No significa que estén comprometidos: significa que están al alcance, y que quien los alcance puede llegar a detener la producción de una planta.\nSobre la autoría, el CNI es explícito: será muy difícil dar con los autores, ocultos en las redes. Sin autor no hay represalia, y sin represalia la respuesta solo puede ser defensa, detección y recuperación. La variable que explica la velocidad es la inteligencia artificial: el CERT-EU avisa de que su uso ofensivo aumenta la capacidad, la velocidad y la escala de los ataques y reduce el tiempo para reaccionar.\nQué hacer y qué vigilar\nPara quien escucha: desconfiar de cualquier mensaje que pida dinero o datos y llegar por su cuenta al canal oficial; revisar los movimientos de las tarjetas; si el banco cambia la tarjeta, cambiar también las suscripciones; y no reenviar el mensaje sospechoso. Para quien gestiona sistemas: revisar qué está expuesto a internet y quién lo mira. La AEPD ha publicado ocho medidas y la primera no es técnica, es corregir las vulnerabilidades que ya se conocen.\nLo que hay que vigilar: cuándo vuelve la DGT y si vuelve por partes; si el CNI publica un balance oficial de los 62 casos; si aparecen más proveedores con brechas; y si el arranque de año trae alguna respuesta normativa.\nEpisodio anterior: La oleada de ciberataques: ¿lo cerca que estamos del colapso, con datos?\nFuentes y documentos\nDoce referencias comprobadas antes de la publicación. Las citas y los datos del texto remiten a ellas."
    },
    {
+    "id": "2026-12-29-el-dron-de-163-dolares",
+    "url": "episodios/2026-12-29-el-dron-de-163-dolares.html",
+    "title": "El dron de 163 dólares",
+    "kicker": [
+     "Neweekers Podcast",
+     "Cuba",
+     "Defensa"
+    ],
+    "date": "29 dic 2026",
+    "dateIso": "2026-12-29",
+    "summary": "El aparato que Estados Unidos mostró como prueba de la amenaza cubana es, según varios especialistas, un ala fija de hobby que se compra por internet y que con su ficha de fábrica no llega a Florida. Qué está confirmado, qué no, y por qué Guantánamo no es Florida.",
+    "duration": "10 min",
+    "audio": {
+     "url": "https://go.ivoox.com/rf/186022536"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "v": "Debate generado con inteligencia artificial."
+     },
+     {
+      "t": "p",
+      "v": "El 28 de diciembre Estados Unidos bombardeó el puerto de La Habana y justificó el ataque con un programa cubano de drones y misiles que, según la Casa Blanca, amenazaba el territorio estadounidense. Las fotos que la administración difundió como prueba muestran, según varios especialistas independientes, un ala fija de hobby que se compra por internet: un Skywalker X8."
+     },
+     {
+      "t": "p",
+      "v": "Este episodio separa lo que está confirmado de lo que solo es peritaje. La tesis es correcta en lo esencial, con tres precisiones que la hacen más fuerte: el Gobierno nunca confirmó el modelo, el aparato fotografiado no muestra armamento y «se puede comprar» no significa «sirve para atacar Estados Unidos»."
+     },
+     {
+      "t": "h2",
+      "v": "Lo que el Gobierno enseñó y lo que dijo",
+      "id": "oficial"
+     },
+     {
+      "t": "p",
+      "v": "La justificación está en una hoja informativa de la Casa Blanca sobre un programa ofensivo de drones y misiles. Trump, en la comparecencia, habló de sistemas «increíblemente sofisticados» y mencionó torpedos. El artículo del Departamento de Guerra cuenta la operación y recoge sus palabras. En ninguno de los dos documentos aparece un modelo, una especificación, un alcance ni una foto con pie."
+     },
+     {
+      "t": "p",
+      "v": "Las imágenes del dron naranja salieron por Truth Social y por X. Las únicas fotos oficiales en una web de Gobierno son las del Departamento de Guerra, con crédito del Comando Sur y sus códigos de identificación. La agencia AP resumió la afirmación central con una palabra que el comunicado no trae: sin pruebas."
+     },
+     {
+      "t": "h2",
+      "v": "Un ala fija de hobby",
+      "id": "aparato"
+     },
+     {
+      "t": "p",
+      "v": "Gary Mortimer, fundador de sUAS News, dijo a Newsweek: «Estoy 100% seguro de que es un Skywalker X8. He volado uno y era horrible». sUAS News publicó el análisis técnico: ala fija de 2,12 metros, fuselaje de espuma EPO y en el morro un módulo GPS u-blox NEO-7M «o un clon». The War Zone confirma la identificación y añade que el modelo lleva al menos una década en el mercado, con precios de 300 a 500 dólares según la versión. WIRED recoge la lectura de Wim Zwijnenburg (PAX): «probablemente un dron comercial chino, como el Skywalker X8 o similar», de menos de 200 dólares."
+     },
+     {
+      "t": "p",
+      "v": "Y la precisión que separa una tesis sólida de un bulo: el Gobierno de Estados Unidos nunca ha confirmado que el aparato sea un X8. La identificación es de especialistas y de prensa. The War Zone añade que no hay prueba de que el aparato fotografiado estuviera armado."
+     },
+     {
+      "t": "h2",
+      "v": "28 kilómetros y un mapa",
+      "id": "alcance"
+     },
+     {
+      "t": "p",
+      "v": "La ficha del fabricante, Skywalker Technology (Guangdong), da 2.120 milímetros de envergadura, un peso en vuelo de 2,5 a 3 kilos, crucero de 65 a 70 kilómetros por hora, 25 minutos de autonomía máxima, techo de 200 metros y despegue a mano o con catapulta. No publica alcance. Con esos números, 25 minutos a 67 por hora son unos 28 kilómetros de ida, sin reserva y sin carga."
+     },
+     {
+      "t": "p",
+      "v": "La Habana y Cayo Hueso están a unos 145 o 150 kilómetros: con su configuración de fábrica, ese aparato no llega a Florida. Pero Guantánamo está en Cuba. Gil Guerra, del Hudson Institute, dijo en Axios que los sistemas son «bastante toscos», pero que «cualquiera de ellos podría alcanzar fácilmente la bahía de Guantánamo» y, si estuvieran cerca de activos del Golfo, refinerías. Jennifer Kavanagh (Defense Priorities), en Los Angeles Times: los aparatos mostrados tienen «un alcance de menos de 50 millas» y no podrían recorrer las 90 millas hasta Cayo Hueso."
+     },
+     {
+      "t": "p",
+      "v": "Wim Zwijnenburg (PAX), en WIRED, describe otra cosa: drones de ataque de fabricación propia, con una ojiva vieja de cohete soviético, que por el peso del motor solo pueden viajar «10-20 km». Su frase: «No es más que una granada de mano que vuela». Stacie Pettyjohn (CNAS), a la BBC, considera «dudosas» las afirmaciones de que pudieran alcanzar Estados Unidos, pero señala que sí podrían amenazar Guantánamo. Sarah Kreps (Cornell), en WIRED: que lo mostrado no sea sofisticado no implica que el programa cubano no supusiera ninguna amenaza."
+     },
+     {
+      "t": "h2",
+      "v": "Cuánto cuesta de verdad",
+      "id": "precio"
+     },
+     {
+      "t": "p",
+      "v": "HobbyKing vendía el X-8 por 275,37 dólares y hoy figura como descatalogado. En AliExpress hay listados activos: uno a 317,69 euros, antes 453,84. Los kits de célula vacía se han visto por 154,75 dólares, y el congresista Ted Lieu citó «163 dólares por el modelo base», recogido por Newsweek. De ahí sale el titular fácil: el dron de 163 dólares."
+     },
+     {
+      "t": "p",
+      "v": "Lo que se compra por ese precio es una célula. Para volar hace falta motor, variador, servos, hélice, batería, radio y, si se quiere navegación autónoma, piloto automático y GPS. El fabricante y los revendedores lo venden como plataforma de fotografía aérea, topografía, mapeo e inspección de infraestructuras, no como arma. Y hay una trampa que circula: algunos revendedores ofrecen una versión de fibra de vidrio que anuncia «160 km y 150 minutos». Es otro fuselaje y otro precio; usar esa cifra para el aparato de la foto sería un error."
+     },
+     {
+      "t": "h2",
+      "v": "Lo que no está probado",
+      "id": "probado"
+     },
+     {
+      "t": "p",
+      "v": "El Gobierno dice que tiene más material sin publicar. No sabemos cuántos drones tiene Cuba, ni dónde están, ni cuándo y dónde se tomaron las fotos, ni si el aparato estaba modificado. La ausencia de pruebas públicas no demuestra que no haya nada; lo que demuestra es que lo enseñado no basta para lo que se afirmó."
+     },
+     {
+      "t": "p",
+      "v": "El propio comunicado cubano niega la premisa: «Cuba no ha adquirido ni desarrollado armamento ofensivo para atacar el territorio estadounidense y no lo hará en el futuro», y advierte de que responderá militarmente a cualquier agresión. Elliott Abrams, exenviado especial para Venezuela e Irán, dijo a AP: «No sé si esto es real. Es difícil de creer; se están muriendo de hambre»."
+     },
+     {
+      "t": "h2",
+      "v": "Qué observar",
+      "id": "observar"
+     },
+     {
+      "t": "p",
+      "v": "Si la administración publica el resto del material y si incluye especificaciones, no solo fotos. Si el Congreso pide explicaciones. Y si la etiqueta de los 163 dólares sobrevive al escrutinio o se queda en lo que es: una célula de espuma que, montada, cuesta bastante más."
+     },
+     {
+      "t": "p",
+      "v": "Episodios relacionados: El bombardeo de La Habana y La oleada de ciberataques, una semana después."
+     },
+     {
+      "t": "h2",
+      "v": "Fuentes y documentos",
+      "id": "fuentes"
+     },
+     {
+      "t": "p",
+      "v": "Dieciséis referencias comprobadas antes de la publicación. Las citas y los datos del texto remiten a ellas."
+     }
+    ],
+    "sources": [
+     {
+      "n": "01",
+      "title": "Casa Blanca",
+      "note": "hoja informativa sobre el programa de drones y misiles cubano",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/"
+     },
+     {
+      "n": "02",
+      "title": "Departamento de Guerra",
+      "note": "la operación y las palabras de Trump, sin modelo ni especificaciones",
+      "url": "https://www.war.gov/News/News-Stories/Article/Article/4686145/trump-precision-strike-successful-against-cuban-drone-threat/"
+     },
+     {
+      "n": "03",
+      "title": "Skywalker Technology",
+      "note": "ficha del fabricante del X8",
+      "url": "http://skywalkermodel.com/en/76.html"
+     },
+     {
+      "n": "04",
+      "title": "sUAS News",
+      "note": "análisis técnico: el X8 y el módulo GPS del morro",
+      "url": "https://www.suasnews.com/2026/12/us-strikes-havana-harbour-over-offensive-drone-programme-rubio-shows-decade-old-skywalker-x8/"
+     },
+     {
+      "n": "05",
+      "title": "The War Zone",
+      "note": "la identificación, el precio y la ausencia de prueba de armamento",
+      "url": "https://www.twz.com/news-features/were-cubas-drones-really-a-threat"
+     },
+     {
+      "n": "06",
+      "title": "WIRED",
+      "note": "Zwijnenburg y Kreps sobre el programa cubano",
+      "url": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/"
+     },
+     {
+      "n": "07",
+      "title": "Newsweek",
+      "note": "Mortimer: «100% seguro»; y los 163 dólares citados por Lieu",
+      "url": "https://www.newsweek.com/trump-photo-cuba-drone-branded-cheap-hobbyists-model-12886509"
+     },
+     {
+      "n": "08",
+      "title": "HobbyKing",
+      "note": "el X-8 a 275,37 dólares, hoy descatalogado",
+      "url": "https://hobbyking.com/en_us/skywalker-x-8-fpv-uav-flying-wing-2120mm.html"
+     },
+     {
+      "n": "09",
+      "title": "AliExpress",
+      "note": "listados activos del X8",
+      "url": "https://www.aliexpress.com/w/wholesale-skywalker-x8.html"
+     },
+     {
+      "n": "10",
+      "title": "Mavdrones",
+      "note": "la versión composite con 160 km y 150 minutos",
+      "url": "https://www.mavdrones.com/product/skywalker-x8-2120mm-fixed-wing-drone/"
+     },
+     {
+      "n": "11",
+      "title": "Los Angeles Times",
+      "note": "Kavanagh: menos de 50 millas de alcance",
+      "url": "https://www.latimes.com/california/story/2026-12-28/drones-cited-in-cuba-attack-pose-little-threat-experts-say-one-can-even-be-purchased-on-ebay"
+     },
+     {
+      "n": "12",
+      "title": "Axios",
+      "note": "Guerra: «bastante toscos», pero alcanzan Guantánamo",
+      "url": "https://www.axios.com/2026/12/28/cuba-drone-program-us-strikes"
+     },
+     {
+      "n": "13",
+      "title": "AP",
+      "note": "Abrams: «No sé si esto es real»",
+      "url": "https://apnews.com/article/cuba-drones-military-pentagon-trump-73cf69a21ae3bad1cfb95375d74a3c40"
+     },
+     {
+      "n": "14",
+      "title": "BBC",
+      "note": "Pettyjohn: afirmaciones «dudosas» sobre alcanzar EE. UU.",
+      "url": "https://www.bbc.com/news/articles/c6d99q3lgje4o"
+     },
+     {
+      "n": "15",
+      "title": "Washington Post",
+      "note": "los drones puede que no supusieran una amenaza inmediata",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/28/cubas-drones-may-not-have-posed-immediate-threat-us-experts-say/"
+     },
+     {
+      "n": "16",
+      "title": "Gobierno de Cuba",
+      "note": "comunicado: niega armamento ofensivo y advierte de respuesta militar",
+      "url": "http://misiones.cubaminrex.cu/es/articulo/cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-movilizarse-en-8"
+     }
+    ],
+    "text": "El dron de 163 dólares\nEl aparato que Estados Unidos mostró como prueba de la amenaza cubana es, según varios especialistas, un ala fija de hobby que se compra por internet y que con su ficha de fábrica no llega a Florida. Qué está confirmado, qué no, y por qué Guantánamo no es Florida.\nDebate generado con inteligencia artificial.\nEl 28 de diciembre Estados Unidos bombardeó el puerto de La Habana y justificó el ataque con un programa cubano de drones y misiles que, según la Casa Blanca, amenazaba el territorio estadounidense. Las fotos que la administración difundió como prueba muestran, según varios especialistas independientes, un ala fija de hobby que se compra por internet: un Skywalker X8.\nEste episodio separa lo que está confirmado de lo que solo es peritaje. La tesis es correcta en lo esencial, con tres precisiones que la hacen más fuerte: el Gobierno nunca confirmó el modelo, el aparato fotografiado no muestra armamento y «se puede comprar» no significa «sirve para atacar Estados Unidos».\nLo que el Gobierno enseñó y lo que dijo\nLa justificación está en una hoja informativa de la Casa Blanca sobre un programa ofensivo de drones y misiles. Trump, en la comparecencia, habló de sistemas «increíblemente sofisticados» y mencionó torpedos. El artículo del Departamento de Guerra cuenta la operación y recoge sus palabras. En ninguno de los dos documentos aparece un modelo, una especificación, un alcance ni una foto con pie.\nLas imágenes del dron naranja salieron por Truth Social y por X. Las únicas fotos oficiales en una web de Gobierno son las del Departamento de Guerra, con crédito del Comando Sur y sus códigos de identificación. La agencia AP resumió la afirmación central con una palabra que el comunicado no trae: sin pruebas.\nUn ala fija de hobby\nGary Mortimer, fundador de sUAS News, dijo a Newsweek: «Estoy 100% seguro de que es un Skywalker X8. He volado uno y era horrible». sUAS News publicó el análisis técnico: ala fija de 2,12 metros, fuselaje de espuma EPO y en el morro un módulo GPS u-blox NEO-7M «o un clon». The War Zone confirma la identificación y añade que el modelo lleva al menos una década en el mercado, con precios de 300 a 500 dólares según la versión. WIRED recoge la lectura de Wim Zwijnenburg (PAX): «probablemente un dron comercial chino, como el Skywalker X8 o similar», de menos de 200 dólares.\nY la precisión que separa una tesis sólida de un bulo: el Gobierno de Estados Unidos nunca ha confirmado que el aparato sea un X8. La identificación es de especialistas y de prensa. The War Zone añade que no hay prueba de que el aparato fotografiado estuviera armado.\n28 kilómetros y un mapa\nLa ficha del fabricante, Skywalker Technology (Guangdong), da 2.120 milímetros de envergadura, un peso en vuelo de 2,5 a 3 kilos, crucero de 65 a 70 kilómetros por hora, 25 minutos de autonomía máxima, techo de 200 metros y despegue a mano o con catapulta. No publica alcance. Con esos números, 25 minutos a 67 por hora son unos 28 kilómetros de ida, sin reserva y sin carga.\nLa Habana y Cayo Hueso están a unos 145 o 150 kilómetros: con su configuración de fábrica, ese aparato no llega a Florida. Pero Guantánamo está en Cuba. Gil Guerra, del Hudson Institute, dijo en Axios que los sistemas son «bastante toscos», pero que «cualquiera de ellos podría alcanzar fácilmente la bahía de Guantánamo» y, si estuvieran cerca de activos del Golfo, refinerías. Jennifer Kavanagh (Defense Priorities), en Los Angeles Times: los aparatos mostrados tienen «un alcance de menos de 50 millas» y no podrían recorrer las 90 millas hasta Cayo Hueso.\nWim Zwijnenburg (PAX), en WIRED, describe otra cosa: drones de ataque de fabricación propia, con una ojiva vieja de cohete soviético, que por el peso del motor solo pueden viajar «10-20 km». Su frase: «No es más que una granada de mano que vuela». Stacie Pettyjohn (CNAS), a la BBC, considera «dudosas» las afirmaciones de que pudieran alcanzar Estados Unidos, pero señala que sí podrían amenazar Guantánamo. Sarah Kreps (Cornell), en WIRED: que lo mostrado no sea sofisticado no implica que el programa cubano no supusiera ninguna amenaza.\nCuánto cuesta de verdad\nHobbyKing vendía el X-8 por 275,37 dólares y hoy figura como descatalogado. En AliExpress hay listados activos: uno a 317,69 euros, antes 453,84. Los kits de célula vacía se han visto por 154,75 dólares, y el congresista Ted Lieu citó «163 dólares por el modelo base», recogido por Newsweek. De ahí sale el titular fácil: el dron de 163 dólares.\nLo que se compra por ese precio es una célula. Para volar hace falta motor, variador, servos, hélice, batería, radio y, si se quiere navegación autónoma, piloto automático y GPS. El fabricante y los revendedores lo venden como plataforma de fotografía aérea, topografía, mapeo e inspección de infraestructuras, no como arma. Y hay una trampa que circula: algunos revendedores ofrecen una versión de fibra de vidrio que anuncia «160 km y 150 minutos». Es otro fuselaje y otro precio; usar esa cifra para el aparato de la foto sería un error.\nLo que no está probado\nEl Gobierno dice que tiene más material sin publicar. No sabemos cuántos drones tiene Cuba, ni dónde están, ni cuándo y dónde se tomaron las fotos, ni si el aparato estaba modificado. La ausencia de pruebas públicas no demuestra que no haya nada; lo que demuestra es que lo enseñado no basta para lo que se afirmó.\nEl propio comunicado cubano niega la premisa: «Cuba no ha adquirido ni desarrollado armamento ofensivo para atacar el territorio estadounidense y no lo hará en el futuro», y advierte de que responderá militarmente a cualquier agresión. Elliott Abrams, exenviado especial para Venezuela e Irán, dijo a AP: «No sé si esto es real. Es difícil de creer; se están muriendo de hambre».\nQué observar\nSi la administración publica el resto del material y si incluye especificaciones, no solo fotos. Si el Congreso pide explicaciones. Y si la etiqueta de los 163 dólares sobrevive al escrutinio o se queda en lo que es: una célula de espuma que, montada, cuesta bastante más.\nEpisodios relacionados: El bombardeo de La Habana y La oleada de ciberataques, una semana después.\nFuentes y documentos\nDieciséis referencias comprobadas antes de la publicación. Las citas y los datos del texto remiten a ellas."
+   },
+   {
     "id": "2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo",
     "url": "episodios/2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo.html",
     "title": "Sánchez calla y Cuba espera a Feijóo",
@@ -1443,6 +1664,20 @@ window.RS_DATA = {
     "sources": 12
    },
    {
+    "id": "investigation.2026-12-29-el-dron-de-163-dolares",
+    "type": "investigation",
+    "name": "El dron de 163 dólares",
+    "date": "2026-12-29",
+    "topics": [
+     "Neweekers Podcast",
+     "Cuba",
+     "Defensa"
+    ],
+    "url": "episodios/2026-12-29-el-dron-de-163-dolares.html",
+    "summary": "El aparato que Estados Unidos mostró como prueba de la amenaza cubana es, según varios especialistas, un ala fija de hobby que se compra por internet y que con su ficha de fábrica no llega a Florida. Qué está confirmado, qué no, y por qué Guantánamo no es Florida.",
+    "sources": 16
+   },
+   {
     "id": "investigation.2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo",
     "type": "investigation",
     "name": "Sánchez calla y Cuba espera a Feijóo",
@@ -1716,6 +1951,62 @@ window.RS_DATA = {
     "page": "episodios/2026-12-29-ciberseguridad-una-semana-despues.html",
     "anchor": "#fuentes",
     "description": "Sección de la investigación «La oleada de ciberataques, una semana después»."
+   },
+   {
+    "id": "section.2026-12-29-el-dron-de-163-dolares.oficial",
+    "type": "section",
+    "name": "Lo que el Gobierno enseñó y lo que dijo",
+    "page": "episodios/2026-12-29-el-dron-de-163-dolares.html",
+    "anchor": "#oficial",
+    "description": "Sección de la investigación «El dron de 163 dólares»."
+   },
+   {
+    "id": "section.2026-12-29-el-dron-de-163-dolares.aparato",
+    "type": "section",
+    "name": "Un ala fija de hobby",
+    "page": "episodios/2026-12-29-el-dron-de-163-dolares.html",
+    "anchor": "#aparato",
+    "description": "Sección de la investigación «El dron de 163 dólares»."
+   },
+   {
+    "id": "section.2026-12-29-el-dron-de-163-dolares.alcance",
+    "type": "section",
+    "name": "28 kilómetros y un mapa",
+    "page": "episodios/2026-12-29-el-dron-de-163-dolares.html",
+    "anchor": "#alcance",
+    "description": "Sección de la investigación «El dron de 163 dólares»."
+   },
+   {
+    "id": "section.2026-12-29-el-dron-de-163-dolares.precio",
+    "type": "section",
+    "name": "Cuánto cuesta de verdad",
+    "page": "episodios/2026-12-29-el-dron-de-163-dolares.html",
+    "anchor": "#precio",
+    "description": "Sección de la investigación «El dron de 163 dólares»."
+   },
+   {
+    "id": "section.2026-12-29-el-dron-de-163-dolares.probado",
+    "type": "section",
+    "name": "Lo que no está probado",
+    "page": "episodios/2026-12-29-el-dron-de-163-dolares.html",
+    "anchor": "#probado",
+    "description": "Sección de la investigación «El dron de 163 dólares»."
+   },
+   {
+    "id": "section.2026-12-29-el-dron-de-163-dolares.observar",
+    "type": "section",
+    "name": "Qué observar",
+    "page": "episodios/2026-12-29-el-dron-de-163-dolares.html",
+    "anchor": "#observar",
+    "description": "Sección de la investigación «El dron de 163 dólares»."
+   },
+   {
+    "id": "section.2026-12-29-el-dron-de-163-dolares.fuentes",
+    "type": "section",
+    "name": "Fuentes y documentos",
+    "page": "episodios/2026-12-29-el-dron-de-163-dolares.html",
+    "anchor": "#fuentes",
+    "description": "Sección de la investigación «El dron de 163 dólares»."
    },
    {
     "id": "section.2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo.quien-habla",
