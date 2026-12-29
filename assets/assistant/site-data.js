@@ -472,6 +472,212 @@ window.RS_DATA = {
     "text": "La investidura que espera Bruselas\nFelipe VI abre este lunes la ronda de consultas con los grupos parlamentarios mientras el PP y Vox siguen sin cerrar su acuerdo de investidura. El PP trabaja para que el debate se celebre los días 11 y 12 de enero, según El País, y para que Alberto Núñez Feijóo llegue investido al Consejo Europeo del 21. Vox evita poner fecha. Y ese calendario ya no solo afecta a España: los líderes de la UE retoman ese día el presupuesto comunitario 2028-2034, que cierra 2026 sin acuerdo.\nDebate generado con inteligencia artificial.\nUn trámite con fecha, sin desenlace\nLa ronda de consultas se celebra el lunes 28 y el martes 29 en el Palacio de la Zarzuela. Es el paso que activa el artículo 99 de la Constitución: el rey escucha a los partidos y después propone un candidato a la presidencia del Gobierno, que debe obtener la confianza del Congreso. No es una votación ni un acuerdo. Es una ronda de audiencias. Será la undécima de Felipe VI en doce años de reinado, según El Mundo.\nSegún la agenda publicada por Casa Real y el detalle de EFE, el lunes pasarán por Zarzuela UPN, Coalición Canaria, Municipalistas Primero Canarias, el PNV, Compromís y Frente Amplio, de menor a mayor representación. El martes será el turno de los tres partidos con más escaños: Santiago Abascal (Vox) a las 10:00, Francina Armengol (PSOE) a las 11:00 y Alberto Núñez Feijóo (PP) a las 12:00, hora peninsular española. ERC, Bildu, BNG y Adelante Andalucía han anunciado que no acudirán.\nDos ritmos en la misma negociación\nEl reparto de las Mesas del Congreso y del Senado quedó resuelto el 23 de diciembre, con Cayetana Álvarez de Toledo y Pedro Rollán en las presidencias y Vox en las vicepresidencias primeras. Lo que falta es lo demás: el programa, la posibilidad de que Vox entre en el Consejo de Ministros y las fechas.\nSegún la información de El País, el PP aspira a celebrar el debate de investidura los días 11 y 12 de enero. Fuentes del núcleo de Abascal responden que «antes de la primera quincena de enero, el acuerdo es prácticamente imposible» y que no señalan fecha porque, dicen, nadie la sabe. El propio Abascal ha deslizado en privado que la investidura podría irse a la semana del 18. En Génova admiten que no saben si Vox entrará en el Gobierno: un dirigente de la cúpula de Vox lo resume, según ese mismo diario, en un cincuenta por ciento de posibilidades a favor y otro cincuenta en contra. El PP pide además un compromiso con los cinco Presupuestos de la legislatura; Vox no quiere entregarlo por adelantado.\nEl reloj europeo\nLa UE cierra 2026 sin un acuerdo de líderes sobre el Marco Financiero Plurianual 2028-2034. António Costa, presidente del Consejo Europeo, convocó una reunión extraordinaria para el 21 de enero, según confirma el calendario oficial de la institución. EFE explica el contexto: la última propuesta de Costa contemplaba un recorte del 10 % respecto a las cuentas de la Comisión y un volumen total de 1,58 billones de euros, y tanto los países «frugales» como los del grupo de Amigos de la Cohesión la rechazaron. La presidenta de la Comisión, Ursula von der Leyen, consideró que las cuatro semanas ganadas son «perfectamente manejable», y fuentes comunitarias auguran que las conversaciones podrían alargarse hasta el domingo 24.\nLa fecha importa por dos motivos. El primero es que el todavía presidente del Gobierno, Pedro Sánchez, comunicó que no podía acordar el marco financiero estando en funciones, lo que llevó a aplazar la decisión. El segundo es el calendario francés: Emmanuel Macron advirtió de que a partir del 31 de diciembre no tendría legitimidad para dar el visto bueno a unas cuentas nuevas, y Francia celebra elecciones presidenciales en primavera. Para Bruselas, el 21 de enero se presenta como la última ocasión antes de entrar en terreno resbaladizo.\nDocumento clave: la agenda de Zarzuela\nLa agenda oficial de Casa Real fija las audiencias del 28 y el 29 de diciembre y confirma el orden por representación parlamentaria. EFE detalla los horarios y añade un dato relevante para leer la semana: cuatro grupos con escaños no participarán en la ronda. El trámite sigue adelante sin ellos, pero su ausencia recuerda que la investidura se decide con votos del Congreso, no con la ronda en sí.\nQué observar\nSi Vox acepta poner una fecha al acuerdo o mantiene la indeterminación.\nLo que diga Feijóo el martes a mediodía: si anuncia un calendario de investidura o si sigue pendiente de su socio.\nSi el pacto incluye un compromiso con los cinco Presupuestos y si aclara la entrada de Vox en el Gobierno.\nLa cita del 21 de enero: el voto español sobre el presupuesto europeo necesita un Gobierno con plenos poderes.\nFuentes y documentos\nSiete referencias comprobadas antes de la publicación. Las citas y los datos del texto remiten a ellas."
    },
    {
+    "id": "2026-12-28-cuba-32-bombas-sobre-la-habana",
+    "url": "episodios/2026-12-28-cuba-32-bombas-sobre-la-habana.html",
+    "title": "El bombardeo de La Habana: el expediente que no habla de drones",
+    "kicker": [
+     "Internacional",
+     "Cuba",
+     "Estados Unidos"
+    ],
+    "date": "28 dic 2026",
+    "dateIso": "2026-12-28",
+    "summary": "El documento de la Casa Blanca mezcla la amenaza de drones con el objetivo de cambiar el régimen. La Habana rompe relaciones y la ONU habla de violación del derecho internacional.",
+    "duration": "6 min 17 s",
+    "audio": {
+     "url": "https://go.ivoox.com/rf/185992077"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "v": "Episodio generado con inteligencia artificial a partir de documentos oficiales."
+     },
+     {
+      "t": "h3",
+      "v": "Documento clave"
+     },
+     {
+      "t": "p",
+      "v": "Rusia y China han pedido una sesión de emergencia del Consejo de Seguridad, según la misión rusa ante la ONU. Es el primer examen multilateral del ataque y la próxima cita de esta investigación."
+     },
+     {
+      "t": "p",
+      "v": "Estados Unidos atacó la instalación militar y el astillero naval del puerto de La Habana poco antes de las dos de la madrugada, hora del Este, del lunes 28 de diciembre. Lo ejecutó el Comando Sur, según el Departamento de Guerra. El general Dan Caine, jefe del Estado Mayor Conjunto, fijó los objetivos: destruir la capacidad de armas no tripuladas de Cuba, defender la base naval de Guantánamo y quedar listos para evacuar la embajada."
+     },
+     {
+      "t": "p",
+      "v": "La Habana reconoce un golpe limitado con un herido y un incendio extinguido por sus bomberos. La Asamblea Nacional sitúa el objetivo en Casablanca, municipio de Regla, «zona densamente poblada». Y niega la premisa del ataque: «Cuba no ha adquirido ni desarrollado armamento ofensivo para atacar el territorio estadounidense y no lo hará en el futuro»."
+     },
+     {
+      "t": "h2",
+      "v": "El documento que justifica el ataque",
+      "id": "contexto"
+     },
+     {
+      "t": "p",
+      "v": "La hoja informativa de la Casa Blanca sostiene que los drones y misiles cubanos amenazaban dos centrales nucleares del centro y el sur de Florida, instalaciones de los comandos Sur, Central y de Operaciones Especiales, refinerías del Golfo y rutas marítimas. Hasta ahí, el argumento es militar."
+     },
+     {
+      "t": "p",
+      "v": "El mismo documento incluye un segundo bloque que ya no habla de drones. Afirma que Cuba es plataforma de Irán, Rusia y China: la mayor instalación de inteligencia rusa fuera de Rusia, dieciocho instalaciones de señal en la isla, tres chinas y dos rusas, y personal de inteligencia extranjero triplicado desde 2023. Añade que Venezuela aportaba a Cuba 26.500 barriles diarios y que 32 militares y agentes de inteligencia cubanos murieron en la operación estadounidense para capturar a Nicolás Maduro."
+     },
+     {
+      "t": "p",
+      "v": "Ese bloque cambia la naturaleza del expediente. El papel que justifica destruir drones sitúa en el mismo texto a Venezuela, Rusia, China e Irán, y suma los muertos de otra guerra. En su comparecencia, Trump lo dijo sin rodeos: quiere liberar a Cuba de 68 años de comunismo, invoca la Doctrina Monroe, que sus propios documentos llaman la Doctrina Donroe, y advirtió de que cualquier acción ofensiva cubana recibirá una respuesta «sustancialmente más poderosa y severa»."
+     },
+     {
+      "t": "h3",
+      "v": "La hoja informativa sin firma"
+     },
+     {
+      "t": "p",
+      "v": "Es el único documento oficial que ofrece las cifras más específicas del caso: las 18 instalaciones de señal, las 3 chinas y 2 rusas, el personal triplicado desde 2023, los 26.500 barriles venezolanos y los 32 cubanos muertos en Venezuela. No cita ninguna fuente de inteligencia ni un solo informe. Leer el documento."
+     },
+     {
+      "t": "h2",
+      "v": "Capacidad no es intención",
+      "id": ""
+     },
+     {
+      "t": "p",
+      "v": "El expediente prueba que Cuba tenía drones. No prueba que fuera a usarlos. La Casa Blanca no ha publicado ninguna prueba de un plan de ataque, y las fotografías difundidas por el presidente son toda la evidencia pública. El expediente no demuestra la inminencia que exige la legítima defensa."
+     },
+     {
+      "t": "p",
+      "v": "La distinción importa porque el derecho internacional exige una amenaza inminente para invocar la legítima defensa. El secretario general de la ONU, António Guterres, fue explícito: condenó el ataque como violación del derecho internacional y recordó que la Carta prohíbe el uso de la fuerza contra la integridad territorial de cualquier Estado."
+     },
+     {
+      "t": "h2",
+      "v": "La Habana rompe relaciones",
+      "id": ""
+     },
+     {
+      "t": "p",
+      "v": "La respuesta cubana fue calculada. El Gobierno revolucionario puso a las Fuerzas Armadas en disposición combativa y activó los consejos de defensa, pero en la misma declaración afirmó que actuó «con prudencia para no dar pretextos a una escalada». No hubo respuesta militar. Lo que hubo fue una ruptura: el canciller Bruno Rodríguez anunció en rueda de prensa el fin de las relaciones diplomáticas con Estados Unidos y fijó un plazo para la salida de la delegación estadounidense."
+     },
+     {
+      "t": "p",
+      "v": "Once años después de que las relaciones se restablecieran en 2015, Cuba vuelve al escenario de 1961. Es el dato más duro del día: el ataque no terminó con una protesta, terminó con el cierre de la vía diplomática."
+     },
+     {
+      "t": "h2",
+      "v": "Quién firma",
+      "id": ""
+     },
+     {
+      "t": "p",
+      "v": "Los documentos no son anónimos. Trump pone la orden y el relato. Rubio pone la política y la negociación: es el único que aparece en las tres capas del día, la justificación, la llamada a los dirigentes cubanos la noche anterior y las llamadas al Congreso. Su doble cargo no es una interpretación periodística: el informe anual de personal de la Casa Blanca al Congreso lo lista como asesor de seguridad nacional además de secretario de Estado, con salario de cero dólares en ese segundo puesto."
+     },
+     {
+      "t": "p",
+      "v": "Hegseth pone la parte militar y el anuncio. El general Caine pone la ejecución; su biografía oficial recuerda que antes de ser jefe del Estado Mayor Conjunto fue director asociado de Asuntos Militares en la CIA. Y el congresista Mario Díaz-Balart aporta la voz política en el propio comunicado del Pentágono, donde habla de Trump como liberador del hemisferio."
+     },
+     {
+      "t": "h2",
+      "v": "Qué observar",
+      "id": "observar"
+     },
+     {
+      "t": "p",
+      "v": "Primero, si hay represalia cubana o un incidente en Guantánamo: es el disparador de la siguiente fase. Segundo, qué ocurre en el Consejo de Seguridad: habrá veto y no habrá resolución, pero el debate fija posiciones. Tercero, si la negociación que Rubio describe existe: La Habana dice que no hay conversaciones."
+     },
+     {
+      "t": "p",
+      "v": "Y un dato que no está en el centro del debate: el país al que le acaban de bombardear el puerto lleva un año con el bloqueo de combustible, con apagones y con el 76% de los medicamentos esenciales sin stock, según la ONU. La crisis humanitaria no es el contexto de esta historia. Es parte del método."
+     },
+     {
+      "t": "h2",
+      "v": "Fuentes y documentos",
+      "id": "fuentes"
+     },
+     {
+      "t": "p",
+      "v": "13 referencias. Todas son documentos oficiales o comunicados institucionales."
+     }
+    ],
+    "sources": [
+     {
+      "n": "01",
+      "title": "Casa Blanca",
+      "note": "hoja informativa con la justificación del ataque",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/"
+     },
+     {
+      "n": "02",
+      "title": "Departamento de Guerra",
+      "note": "cronología, objetivos y citas de Trump, Rubio, Hegseth y Caine",
+      "url": "https://www.war.gov/News/News-Stories/Article/Article/4686145/trump-precision-strike-successful-against-cuban-drone-threat/"
+     },
+     {
+      "n": "03",
+      "title": "Departamento de Estado",
+      "note": "recopilación de declaraciones de la administración",
+      "url": "https://www.state.gov/translations/spanish/declaraciones-de-la-administracion-trump-sobre-la-accion-militar-de-ee-uu-en-cuba/"
+     },
+     {
+      "n": "04",
+      "title": "Gobierno de Cuba",
+      "note": "declaración del Gobierno Revolucionario",
+      "url": "http://misiones.cubaminrex.cu/es/articulo/cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-movilizarse-en-8"
+     },
+     {
+      "n": "05",
+      "title": "Asamblea Nacional de Cuba",
+      "note": "ubicación del objetivo y condena",
+      "url": "http://misiones.cubaminrex.cu/es/articulo/la-patria-convoca-en-esta-hora-crucial-declaracion-de-la-asamblea-nacional-del-poder"
+     },
+     {
+      "n": "06",
+      "title": "ONU",
+      "note": "comparecencia del secretario general sobre Cuba",
+      "url": "https://www.un.org/sg/en/content/sg/press-events/2026-12-28/secretary-generals-press-encounter-cuba"
+     },
+     {
+      "n": "07",
+      "title": "ONU",
+      "note": "situación humanitaria en Cuba, 15 de diciembre",
+      "url": "https://news.un.org/en/story/2026/12/1169010"
+     },
+     {
+      "n": "08",
+      "title": "Cancillería de China",
+      "note": "condena y petición de cese de operaciones y sanciones",
+      "url": "https://www.fmprc.gov.cn/eng/xw/fyrbt/202612/t20261228_12087549.html"
+     },
+     {
+      "n": "09",
+      "title": "Cancillería de Brasil",
+      "note": "nota 400, condena y petición de levantar el bloqueo",
+      "url": "https://www.gov.br/mre/pt-br/canais_atendimento/imprensa/notas-a-imprensa/ataque-dos-estados-unidos-a-cuba"
+     },
+     {
+      "n": "10",
+      "title": "Cancillería de México",
+      "note": "comunicado 276/2026",
+      "url": "https://www.gob.mx/sre/prensa/mexico-rechaza-el-uso-de-la-fuerza-contra-cuba-y-llama-al-cese-inmediato-de-las-acciones-militares"
+     },
+     {
+      "n": "11",
+      "title": "Ministerio de Exteriores de Rusia",
+      "note": "comunicado sobre el uso de la fuerza",
+      "url": "https://interaffairs.ru/news/show/58530"
+     },
+     {
+      "n": "12",
+      "title": "Casa Blanca",
+      "note": "informe de personal: Rubio como asesor de seguridad nacional",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/07/2026-Annual-Report-to-Congress-on-White-House-Staff.pdf"
+     },
+     {
+      "n": "13",
+      "title": "AESA",
+      "note": "aviso de zona en conflicto para el espacio aéreo cubano",
+      "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-10"
+     }
+    ],
+    "text": "El bombardeo de La Habana: el expediente que no habla de drones\nEl documento de la Casa Blanca mezcla la amenaza de drones con el objetivo de cambiar el régimen. La Habana rompe relaciones y la ONU habla de violación del derecho internacional.\nEpisodio generado con inteligencia artificial a partir de documentos oficiales.\nDocumento clave\nRusia y China han pedido una sesión de emergencia del Consejo de Seguridad, según la misión rusa ante la ONU. Es el primer examen multilateral del ataque y la próxima cita de esta investigación.\nEstados Unidos atacó la instalación militar y el astillero naval del puerto de La Habana poco antes de las dos de la madrugada, hora del Este, del lunes 28 de diciembre. Lo ejecutó el Comando Sur, según el Departamento de Guerra. El general Dan Caine, jefe del Estado Mayor Conjunto, fijó los objetivos: destruir la capacidad de armas no tripuladas de Cuba, defender la base naval de Guantánamo y quedar listos para evacuar la embajada.\nLa Habana reconoce un golpe limitado con un herido y un incendio extinguido por sus bomberos. La Asamblea Nacional sitúa el objetivo en Casablanca, municipio de Regla, «zona densamente poblada». Y niega la premisa del ataque: «Cuba no ha adquirido ni desarrollado armamento ofensivo para atacar el territorio estadounidense y no lo hará en el futuro».\nEl documento que justifica el ataque\nLa hoja informativa de la Casa Blanca sostiene que los drones y misiles cubanos amenazaban dos centrales nucleares del centro y el sur de Florida, instalaciones de los comandos Sur, Central y de Operaciones Especiales, refinerías del Golfo y rutas marítimas. Hasta ahí, el argumento es militar.\nEl mismo documento incluye un segundo bloque que ya no habla de drones. Afirma que Cuba es plataforma de Irán, Rusia y China: la mayor instalación de inteligencia rusa fuera de Rusia, dieciocho instalaciones de señal en la isla, tres chinas y dos rusas, y personal de inteligencia extranjero triplicado desde 2023. Añade que Venezuela aportaba a Cuba 26.500 barriles diarios y que 32 militares y agentes de inteligencia cubanos murieron en la operación estadounidense para capturar a Nicolás Maduro.\nEse bloque cambia la naturaleza del expediente. El papel que justifica destruir drones sitúa en el mismo texto a Venezuela, Rusia, China e Irán, y suma los muertos de otra guerra. En su comparecencia, Trump lo dijo sin rodeos: quiere liberar a Cuba de 68 años de comunismo, invoca la Doctrina Monroe, que sus propios documentos llaman la Doctrina Donroe, y advirtió de que cualquier acción ofensiva cubana recibirá una respuesta «sustancialmente más poderosa y severa».\nLa hoja informativa sin firma\nEs el único documento oficial que ofrece las cifras más específicas del caso: las 18 instalaciones de señal, las 3 chinas y 2 rusas, el personal triplicado desde 2023, los 26.500 barriles venezolanos y los 32 cubanos muertos en Venezuela. No cita ninguna fuente de inteligencia ni un solo informe. Leer el documento.\nCapacidad no es intención\nEl expediente prueba que Cuba tenía drones. No prueba que fuera a usarlos. La Casa Blanca no ha publicado ninguna prueba de un plan de ataque, y las fotografías difundidas por el presidente son toda la evidencia pública. El expediente no demuestra la inminencia que exige la legítima defensa.\nLa distinción importa porque el derecho internacional exige una amenaza inminente para invocar la legítima defensa. El secretario general de la ONU, António Guterres, fue explícito: condenó el ataque como violación del derecho internacional y recordó que la Carta prohíbe el uso de la fuerza contra la integridad territorial de cualquier Estado.\nLa Habana rompe relaciones\nLa respuesta cubana fue calculada. El Gobierno revolucionario puso a las Fuerzas Armadas en disposición combativa y activó los consejos de defensa, pero en la misma declaración afirmó que actuó «con prudencia para no dar pretextos a una escalada». No hubo respuesta militar. Lo que hubo fue una ruptura: el canciller Bruno Rodríguez anunció en rueda de prensa el fin de las relaciones diplomáticas con Estados Unidos y fijó un plazo para la salida de la delegación estadounidense.\nOnce años después de que las relaciones se restablecieran en 2015, Cuba vuelve al escenario de 1961. Es el dato más duro del día: el ataque no terminó con una protesta, terminó con el cierre de la vía diplomática.\nQuién firma\nLos documentos no son anónimos. Trump pone la orden y el relato. Rubio pone la política y la negociación: es el único que aparece en las tres capas del día, la justificación, la llamada a los dirigentes cubanos la noche anterior y las llamadas al Congreso. Su doble cargo no es una interpretación periodística: el informe anual de personal de la Casa Blanca al Congreso lo lista como asesor de seguridad nacional además de secretario de Estado, con salario de cero dólares en ese segundo puesto.\nHegseth pone la parte militar y el anuncio. El general Caine pone la ejecución; su biografía oficial recuerda que antes de ser jefe del Estado Mayor Conjunto fue director asociado de Asuntos Militares en la CIA. Y el congresista Mario Díaz-Balart aporta la voz política en el propio comunicado del Pentágono, donde habla de Trump como liberador del hemisferio.\nQué observar\nPrimero, si hay represalia cubana o un incidente en Guantánamo: es el disparador de la siguiente fase. Segundo, qué ocurre en el Consejo de Seguridad: habrá veto y no habrá resolución, pero el debate fija posiciones. Tercero, si la negociación que Rubio describe existe: La Habana dice que no hay conversaciones.\nY un dato que no está en el centro del debate: el país al que le acaban de bombardear el puerto lleva un año con el bloqueo de combustible, con apagones y con el 76% de los medicamentos esenciales sin stock, según la ONU. La crisis humanitaria no es el contexto de esta historia. Es parte del método.\nFuentes y documentos\n13 referencias. Todas son documentos oficiales o comunicados institucionales."
+   },
+   {
     "id": "2026-12-28-la-investidura-sin-fecha",
     "url": "episodios/2026-12-28-la-investidura-sin-fecha.html",
     "title": "Feijóo tiene los votos; le falta la fecha",
@@ -620,6 +826,195 @@ window.RS_DATA = {
      }
     ],
     "text": "Feijóo tiene los votos; le falta la fecha\nFelipe VI abre este lunes la ronda de consultas con seis partidos y la cierra mañana con Vox, el PSOE y el PP. Feijóo ya tiene los votos de Vox para ser investido, pero el pacto programático sigue abierto y el debate no tiene fecha: el PP apunta al 11 y 12 de enero.\nDebate generado con inteligencia artificial.\nSeis hoy, tres mañana\nLa ronda empieza a las diez y media de la mañana en el Palacio de la Zarzuela. Cristina Ibarrola, de UPN, es la primera en entrar. Después pasan Cristina Valido, de Coalición Canaria; Teodoro Sosa, de Municipalistas Primero Canarias; Maribel Vaquero, del PNV; y Águeda Micó, de Compromís. A las cinco y media cierra el día Ada Colau, de Frente Amplio. Mañana, martes 29, llegan los tres grandes: Santiago Abascal a las diez, Francina Armengol a las once y Alberto Núñez Feijóo a las doce.\nNueve reuniones en dos días. De ellas sale la propuesta de candidato que el rey traslada al Congreso, y con ella el reloj de la investidura. El calendario lo fija la agenda de Casa Real; los horarios del martes, El País y ABC. Antes de todo esto hubo dos citas que apenas se vieron: el miércoles, la nueva presidenta del Congreso, Cayetana Álvarez de Toledo, y el presidente del Senado, Pedro Rollán, se reunieron con el rey. Ese fue el arranque formal del reloj.\nCinco que no van\nA la ronda le faltan cinco partidos. ERC, Junts, EH Bildu y el BNG no han acudido nunca a estas citas. A ellos se suma esta vez Adelante Andalucía, que estrena representación y tampoco irá. Feijóo les pidió el domingo que se lo pensaran: «Es compatible la discrepancia ideológica con el respeto», dijo. Y añadió: «No se puede disfrazar de rebeldía lo que es mala educación».\nEl gesto no cambia el resultado. La investidura se decide con los votos que ya están comprometidos, no con los que se sientan en la Zarzuela. Pero deja una foto que el PP va a usar: la del candidato del partido más votado recibiendo a los grupos que sí van y señalando a los que no.\nLos votos están, el acuerdo no\nFeijóo tiene la investidura al alcance. El País da por garantizada su elección con los votos de Vox, y Santiago Abascal lo dijo sin rodeos la semana pasada: «La investidura está hecha». El PP tiene 132 diputados; con Vox, la mayoría absoluta.\nLo que no está cerrado es el acuerdo. Los equipos negociadores mantienen silencio sobre cuánto han avanzado, y sigue sin decidirse lo que más pesa: si Vox entra en el Gobierno. Abascal lo dejó en el aire con una frase que resume su posición: «Donde esté Vox, estaré yo». De esa decisión dependen el reparto de carteras y hasta dónde llegan sus exigencias programáticas, con la llamada «remigración» sobre la mesa desde el primer día.\nEn Génova quieren algo más que una investidura: un compromiso que les apruebe los Presupuestos durante toda la legislatura. El País detalla que el PP busca un horizonte de cinco Presupuestos, dos de ellos el año que viene. Eso es lo que se está negociando de verdad, y por eso el acuerdo no llega. Cada día que pasa, el equipo de Abascal tiene una razón más para pedir.\nEl reloj europeo\nEl PP quiere el debate la segunda semana de enero, en principio el lunes 11 y el martes 12. No está cerrado. La previsión más extendida habla de mediados de enero, y si la negociación con Vox se alarga, la votación podría irse a la semana del 18.\nHay una fecha que aprieta: el 21 de enero. Ese día empieza en Bruselas el Consejo Europeo extraordinario que tiene que cerrar el marco presupuestario de la UE para 2028-2034, el que 2026 termina sin pactar. Feijóo ha dicho a su grupo que piensa viajar como jefe del Ejecutivo. Si llega sin investir, se sentará a negociar el presupuesto europeo sin haber sido investido presidente del Gobierno español.\nQué observar\nSi la propuesta del rey llega con fecha o sin ella.\nSi Vox aclara de una vez si entra en el Gobierno.\nSi el pacto programático se firma antes del 11 de enero o se queda para después de Reyes.\nFuentes y documentos\nSiete referencias comprobadas antes de la publicación. Las citas y los datos del texto remiten a ellas."
+   },
+   {
+    "id": "2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo",
+    "url": "episodios/2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo.html",
+    "title": "Sánchez calla y Cuba espera a Feijóo",
+    "kicker": [
+     "RAW SIGNAL",
+     "España",
+     "Política",
+     "Cuba"
+    ],
+    "date": "29 dic 2026",
+    "dateIso": "2026-12-29",
+    "summary": "Estados Unidos bombardeó el lunes el puerto de La Habana. La UE firmó una nota de 26 países que no condena el ataque. El Gobierno en funciones lo rechaza pero no lo dice en público, y deja que sea Feijóo quien fije la posición de España. Hoy, a mediodía, el rey le encarga la investidura.",
+    "duration": "8 min 25 s",
+    "audio": {
+     "url": "https://go.ivoox.com/rf/186008618"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "v": "Debate generado con inteligencia artificial."
+     },
+     {
+      "t": "p",
+      "v": "Los F-35 despegaron antes del amanecer del lunes y bombardearon el astillero naval y una instalación militar del puerto de La Habana. Donald Trump presentó la operación como un «ataque de precisión» contra un programa de misiles y drones que, dijo, era una amenaza directa para Estados Unidos. La agencia AP lo cuenta con una palabra que el comunicado no trae: sin pruebas. Miguel Díaz-Canel confirmó un herido y daños materiales, calificó el ataque de acto criminal y su Gobierno rompió las relaciones diplomáticas que le quedaban, ordenó salir a los diplomáticos estadounidenses y denunció una violación del derecho internacional. Es la mayor ruptura entre los dos países en décadas."
+     },
+     {
+      "t": "p",
+      "v": "Trump añadió después que no ha terminado con Cuba y que puede haber más ataques si sus dirigentes no aceptan sus exigencias. Rusia, China, Brasil y México condenaron la operación. El petróleo subió al abrir la sesión y cerró en baja, porque Cuba no es un productor relevante y porque el mercado mira estos días a Irán. El Brent terminó en 90,15 dólares, un 0,7% menos."
+     },
+     {
+      "t": "h2",
+      "v": "Quién habla por España",
+      "id": "quien-habla"
+     },
+     {
+      "t": "p",
+      "v": "El Gobierno español rechaza el ataque. Lo dijo el PSOE en una nota de condena que exigía al PP pronunciarse con claridad a favor de la legalidad internacional. Lo que no hizo Pedro Sánchez fue decirlo él. Fuentes del Ejecutivo citadas por El Español explican la razón: su Gobierno está en funciones y quien debe fijar la posición de España es el Gobierno de Feijóo, que según todas las previsiones estará constituido a mediados de enero."
+     },
+     {
+      "t": "p",
+      "v": "Mientras tanto, el Ejecutivo activó la diplomacia y los servicios de inteligencia para proteger a los españoles, las aerolíneas y las empresas que siguen en la isla, y llamó al PP para pasarle información. La respuesta política la canalizó por el partido."
+     },
+     {
+      "t": "p",
+      "v": "Feijóo habló a las 14.14, por redes sociales, con un mensaje medido. Pidió contención y respeto al derecho internacional, en un aviso a Washington sin citarlo, y lo acompañó de una crítica al régimen cubano: «No tiene fuerza moral para invocarlo quien no garantiza los derechos fundamentales de los cubanos». Defendió una transición pacífica en la isla y dijo que estaba en contacto con el Gobierno para tener la máxima información posible. Mostró preocupación por la población civil y por los españoles residentes en el país."
+     },
+     {
+      "t": "p",
+      "v": "Abascal no esperó. Fue uno de los primeros líderes internacionales en respaldar el bombardeo, a primera hora de la tarde: «Debemos apoyar cualquier acción que limite la capacidad ofensiva del régimen contra otras naciones y contra su propio pueblo, y que ayude a devolver a los cubanos la libertad y la prosperidad, poniendo fin a esa dictadura criminal». Feijóo habló casi dos horas después y dijo lo contrario en el tono y en el fondo. El socio de investidura aplaudió lo que el candidato pidió contener."
+     },
+     {
+      "t": "h2",
+      "v": "Europa firma sin condenar",
+      "id": "europa"
+     },
+     {
+      "t": "p",
+      "v": "La UE tardó. Cuando habló, lo hizo con un comunicado de la alta representante Kaja Kallas que suscribieron 26 de los 27 Estados miembro. No había ni una palabra de condena. Había «preocupación por la acción militar contra Cuba», una petición de máxima contención a todas las partes, la exigencia de respetar el derecho internacional y la Carta de las Naciones Unidas, y el recordatorio de siempre sobre los presos políticos cubanos. Eslovaquia no firmó."
+     },
+     {
+      "t": "p",
+      "v": "España sí. Ese es el dato que ordena toda la historia: el mismo país que en Bruselas firma una nota pidiendo contención es el que en Madrid no dice en público qué opina. Von der Leyen añadió el equilibrio de la casa, contención y crítica al régimen cubano en la misma frase. António Costa fue más lejos: «Cada vez que se vulnera el derecho internacional, el mundo se convierte en un lugar más peligroso». Kallas puso la duda donde duele: el uso de la fuerza plantea «serias dudas sobre su fundamento jurídico»."
+     },
+     {
+      "t": "p",
+      "v": "Lo llamativo es quién firmó. El País describe el consenso como inusual, porque incluye a la ultraderecha europea, Le Pen entre ellos. Abascal se alineó con Milei y con De la Espriella, no con sus socios de grupo en Bruselas. Vox es el único partido español que aplaudió el bombardeo, y eso lo deja solo también fuera de casa."
+     },
+     {
+      "t": "h2",
+      "v": "El precio, las empresas y los 180.000",
+      "id": "precio"
+     },
+     {
+      "t": "p",
+      "v": "El canal económico de esta crisis no es el barril. Es la gente y son las empresas. En Cuba hay más de 180.000 españoles inscritos en el registro consular, según los datos de Exteriores que cita Europa Press. La embajada y el consulado suspendieron el lunes todos los trámites y citas y los reanudan este martes, con aviso de que quien tenía cita el lunes no acuda sin una nueva."
+     },
+     {
+      "t": "p",
+      "v": "De las empresas queda poco. El Economista calcula que unas 150 compañías españolas mantienen algún tipo de actividad en la isla, después de que las grandes cadenas hoteleras se hayan replegado en los últimos años. Resisten Air Europa, que llegó a volar cuatro veces por semana y proyectaba un vuelo diario desde abril, y que suspendió sus vuelos el lunes y el martes; y Sabadell, la única gran entidad española con presencia, a través de una oficina de representación en Miramar y una sociedad al 50% con el Banco Internacional de Comercio. Para esas dos, el ataque no es geopolítica: es la pregunta de si mañana pueden operar."
+     },
+     {
+      "t": "h2",
+      "v": "El encargo de hoy",
+      "id": "encargo"
+     },
+     {
+      "t": "p",
+      "v": "A las diez entra Abascal en la Zarzuela. A las once, Francina Armengol, que va como presidenta de la gestora y no como secretaria general. A las doce, Feijóo. Con esa reunión termina la ronda de consultas y el rey recibe a la presidenta del Congreso, Cayetana Álvarez de Toledo, para comunicarle el nombre del candidato. Será Feijóo."
+     },
+     {
+      "t": "p",
+      "v": "La fecha del debate no la fija el rey, ni el Gobierno, ni el candidato. La fija ella, y la Constitución no le pone plazo. El PP trabaja con el 11 y el 12 de enero y quiere llegar investido al Consejo Europeo del 21, donde se negocia el presupuesto de la UE para 2028-2034. Feijóo pidió el lunes contención ante una crisis que, si las cuentas salen, va a gestionar él."
+     },
+     {
+      "t": "h2",
+      "v": "Qué observar",
+      "id": "observar"
+     },
+     {
+      "t": "p",
+      "v": "Si el PP aclara hoy si su socio apoya o no la posición que él defiende. Si el comunicado del rey llega con fecha o sin ella. Y si el primer Gobierno de Feijóo nace con una crisis abierta en el Caribe y una nota europea que no condena. La pregunta de ayer era quién gobierna. La de hoy es quién responde cuando hay que hablar."
+     },
+     {
+      "t": "h2",
+      "v": "Fuentes y documentos",
+      "id": "fuentes"
+     },
+     {
+      "t": "p",
+      "v": "Doce referencias comprobadas antes de la publicación. Las citas y los datos del texto remiten a ellas."
+     }
+    ],
+    "sources": [
+     {
+      "n": "01",
+      "title": "AP",
+      "note": "el ataque, la ruptura diplomática y la amenaza «sin pruebas»",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1"
+     },
+     {
+      "n": "02",
+      "title": "El País",
+      "note": "el consenso europeo que incluye a la ultraderecha de Le Pen",
+      "url": "https://elpais.com/internacional/2026-12-28/europa-exige-el-respeto-al-derecho-internacional-en-un-inusual-consenso-que-incluye-a-la-ultraderecha-de-le-pen.html"
+     },
+     {
+      "n": "03",
+      "title": "Europa Press",
+      "note": "la nota de la UE sin condena y sin la firma de Eslovaquia",
+      "url": "https://www.europapress.es/internacional/noticia-ue-evita-condenar-ataque-eeuu-cuba-comunicado-firma-eslovaquia-20261229013711.html"
+     },
+     {
+      "n": "04",
+      "title": "El Español",
+      "note": "el silencio de Sánchez y el cálculo del Gobierno en funciones",
+      "url": "https://www.elespanol.com/espana/politica/20261229/sanchez-opta-silencio-feijoo-marque-posicion-espanola-crisis-cuba/1003744509475_0.html"
+     },
+     {
+      "n": "05",
+      "title": "El País",
+      "note": "Abascal y sus socios de la ultraderecha europea",
+      "url": "https://elpais.com/espana/2026-12-29/el-apoyo-sin-fisuras-al-ataque-a-cuba-distancia-a-abascal-de-sus-socios-de-la-ultraderecha-europea.html"
+     },
+     {
+      "n": "06",
+      "title": "La Vanguardia",
+      "note": "el PP, sus socios europeos y el aplauso de Vox",
+      "url": "https://www.lavanguardia.com/politica/20261229/11718402/pp-alinea-socios-europeos-crisis-cubana-vox-aplaude-trump.html"
+     },
+     {
+      "n": "07",
+      "title": "CNBC",
+      "note": "el petróleo cierra en baja tras el ataque",
+      "url": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html"
+     },
+     {
+      "n": "08",
+      "title": "El Economista",
+      "note": "las empresas españolas que siguen en Cuba",
+      "url": "https://www.eleconomista.es/actualidad/noticias/14040322/12/26/la-estampida-empresarial-espanola-de-cuba-solo-air-europa-y-sabadell-resisten-entre-los-grandes-grupos.html"
+     },
+     {
+      "n": "09",
+      "title": "Europa Press",
+      "note": "el consulado y la embajada reanudan el servicio",
+      "url": "https://www.europapress.es/nacional/noticia-embajada-consulado-espana-habana-reanudan-martes-servicios-atencion-publico-20261228221836.html"
+     },
+     {
+      "n": "10",
+      "title": "EFE",
+      "note": "el rey cierra la ronda con Abascal, Armengol y Feijóo",
+      "url": "https://efe.com/espana/2026-12-29/rey-cierre-ronda-consultas-investidura/"
+     },
+     {
+      "n": "11",
+      "title": "Onda Cero",
+      "note": "qué pasa después de la ronda y cuándo la investidura",
+      "url": "https://www.ondacero.es/noticias/espana/que-ocurre-despues-ronda-consultas-rey-cuando-podria-celebrarse-investidura_202612296b333e74182d56027dbbc991.html"
+     },
+     {
+      "n": "12",
+      "title": "EFE",
+      "note": "el Plan de Recuperación cierra con cerca de 99.000 millones",
+      "url": "https://efe.com/economia/2026-12-29/plan-recuperacion-cierra-definitivamente-cerca-99-000-millones-recibidos/"
+     }
+    ],
+    "text": "Sánchez calla y Cuba espera a Feijóo\nEstados Unidos bombardeó el lunes el puerto de La Habana. La UE firmó una nota de 26 países que no condena el ataque. El Gobierno en funciones lo rechaza pero no lo dice en público, y deja que sea Feijóo quien fije la posición de España. Hoy, a mediodía, el rey le encarga la investidura.\nDebate generado con inteligencia artificial.\nLos F-35 despegaron antes del amanecer del lunes y bombardearon el astillero naval y una instalación militar del puerto de La Habana. Donald Trump presentó la operación como un «ataque de precisión» contra un programa de misiles y drones que, dijo, era una amenaza directa para Estados Unidos. La agencia AP lo cuenta con una palabra que el comunicado no trae: sin pruebas. Miguel Díaz-Canel confirmó un herido y daños materiales, calificó el ataque de acto criminal y su Gobierno rompió las relaciones diplomáticas que le quedaban, ordenó salir a los diplomáticos estadounidenses y denunció una violación del derecho internacional. Es la mayor ruptura entre los dos países en décadas.\nTrump añadió después que no ha terminado con Cuba y que puede haber más ataques si sus dirigentes no aceptan sus exigencias. Rusia, China, Brasil y México condenaron la operación. El petróleo subió al abrir la sesión y cerró en baja, porque Cuba no es un productor relevante y porque el mercado mira estos días a Irán. El Brent terminó en 90,15 dólares, un 0,7% menos.\nQuién habla por España\nEl Gobierno español rechaza el ataque. Lo dijo el PSOE en una nota de condena que exigía al PP pronunciarse con claridad a favor de la legalidad internacional. Lo que no hizo Pedro Sánchez fue decirlo él. Fuentes del Ejecutivo citadas por El Español explican la razón: su Gobierno está en funciones y quien debe fijar la posición de España es el Gobierno de Feijóo, que según todas las previsiones estará constituido a mediados de enero.\nMientras tanto, el Ejecutivo activó la diplomacia y los servicios de inteligencia para proteger a los españoles, las aerolíneas y las empresas que siguen en la isla, y llamó al PP para pasarle información. La respuesta política la canalizó por el partido.\nFeijóo habló a las 14.14, por redes sociales, con un mensaje medido. Pidió contención y respeto al derecho internacional, en un aviso a Washington sin citarlo, y lo acompañó de una crítica al régimen cubano: «No tiene fuerza moral para invocarlo quien no garantiza los derechos fundamentales de los cubanos». Defendió una transición pacífica en la isla y dijo que estaba en contacto con el Gobierno para tener la máxima información posible. Mostró preocupación por la población civil y por los españoles residentes en el país.\nAbascal no esperó. Fue uno de los primeros líderes internacionales en respaldar el bombardeo, a primera hora de la tarde: «Debemos apoyar cualquier acción que limite la capacidad ofensiva del régimen contra otras naciones y contra su propio pueblo, y que ayude a devolver a los cubanos la libertad y la prosperidad, poniendo fin a esa dictadura criminal». Feijóo habló casi dos horas después y dijo lo contrario en el tono y en el fondo. El socio de investidura aplaudió lo que el candidato pidió contener.\nEuropa firma sin condenar\nLa UE tardó. Cuando habló, lo hizo con un comunicado de la alta representante Kaja Kallas que suscribieron 26 de los 27 Estados miembro. No había ni una palabra de condena. Había «preocupación por la acción militar contra Cuba», una petición de máxima contención a todas las partes, la exigencia de respetar el derecho internacional y la Carta de las Naciones Unidas, y el recordatorio de siempre sobre los presos políticos cubanos. Eslovaquia no firmó.\nEspaña sí. Ese es el dato que ordena toda la historia: el mismo país que en Bruselas firma una nota pidiendo contención es el que en Madrid no dice en público qué opina. Von der Leyen añadió el equilibrio de la casa, contención y crítica al régimen cubano en la misma frase. António Costa fue más lejos: «Cada vez que se vulnera el derecho internacional, el mundo se convierte en un lugar más peligroso». Kallas puso la duda donde duele: el uso de la fuerza plantea «serias dudas sobre su fundamento jurídico».\nLo llamativo es quién firmó. El País describe el consenso como inusual, porque incluye a la ultraderecha europea, Le Pen entre ellos. Abascal se alineó con Milei y con De la Espriella, no con sus socios de grupo en Bruselas. Vox es el único partido español que aplaudió el bombardeo, y eso lo deja solo también fuera de casa.\nEl precio, las empresas y los 180.000\nEl canal económico de esta crisis no es el barril. Es la gente y son las empresas. En Cuba hay más de 180.000 españoles inscritos en el registro consular, según los datos de Exteriores que cita Europa Press. La embajada y el consulado suspendieron el lunes todos los trámites y citas y los reanudan este martes, con aviso de que quien tenía cita el lunes no acuda sin una nueva.\nDe las empresas queda poco. El Economista calcula que unas 150 compañías españolas mantienen algún tipo de actividad en la isla, después de que las grandes cadenas hoteleras se hayan replegado en los últimos años. Resisten Air Europa, que llegó a volar cuatro veces por semana y proyectaba un vuelo diario desde abril, y que suspendió sus vuelos el lunes y el martes; y Sabadell, la única gran entidad española con presencia, a través de una oficina de representación en Miramar y una sociedad al 50% con el Banco Internacional de Comercio. Para esas dos, el ataque no es geopolítica: es la pregunta de si mañana pueden operar.\nEl encargo de hoy\nA las diez entra Abascal en la Zarzuela. A las once, Francina Armengol, que va como presidenta de la gestora y no como secretaria general. A las doce, Feijóo. Con esa reunión termina la ronda de consultas y el rey recibe a la presidenta del Congreso, Cayetana Álvarez de Toledo, para comunicarle el nombre del candidato. Será Feijóo.\nLa fecha del debate no la fija el rey, ni el Gobierno, ni el candidato. La fija ella, y la Constitución no le pone plazo. El PP trabaja con el 11 y el 12 de enero y quiere llegar investido al Consejo Europeo del 21, donde se negocia el presupuesto de la UE para 2028-2034. Feijóo pidió el lunes contención ante una crisis que, si las cuentas salen, va a gestionar él.\nQué observar\nSi el PP aclara hoy si su socio apoya o no la posición que él defiende. Si el comunicado del rey llega con fecha o sin ella. Y si el primer Gobierno de Feijóo nace con una crisis abierta en el Caribe y una nota europea que no condena. La pregunta de ayer era quién gobierna. La de hoy es quién responde cuando hay que hablar.\nFuentes y documentos\nDoce referencias comprobadas antes de la publicación. Las citas y los datos del texto remiten a ellas."
    },
    {
     "id": "ceuta-migracion-arma-geopolitica",
@@ -822,6 +1217,20 @@ window.RS_DATA = {
     "sources": 7
    },
    {
+    "id": "investigation.2026-12-28-cuba-32-bombas-sobre-la-habana",
+    "type": "investigation",
+    "name": "El bombardeo de La Habana: el expediente que no habla de drones",
+    "date": "2026-12-28",
+    "topics": [
+     "Internacional",
+     "Cuba",
+     "Estados Unidos"
+    ],
+    "url": "episodios/2026-12-28-cuba-32-bombas-sobre-la-habana.html",
+    "summary": "El documento de la Casa Blanca mezcla la amenaza de drones con el objetivo de cambiar el régimen. La Habana rompe relaciones y la ONU habla de violación del derecho internacional.",
+    "sources": 13
+   },
+   {
     "id": "investigation.2026-12-28-la-investidura-sin-fecha",
     "type": "investigation",
     "name": "Feijóo tiene los votos; le falta la fecha",
@@ -834,6 +1243,21 @@ window.RS_DATA = {
     "url": "episodios/2026-12-28-la-investidura-sin-fecha.html",
     "summary": "Felipe VI abre este lunes la ronda de consultas con seis partidos y la cierra mañana con Vox, el PSOE y el PP. Feijóo ya tiene los votos de Vox para ser investido, pero el pacto programático sigue abierto y el debate no tiene fecha: el PP apunta al 11 y 12 de enero.",
     "sources": 7
+   },
+   {
+    "id": "investigation.2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo",
+    "type": "investigation",
+    "name": "Sánchez calla y Cuba espera a Feijóo",
+    "date": "2026-12-29",
+    "topics": [
+     "RAW SIGNAL",
+     "España",
+     "Política",
+     "Cuba"
+    ],
+    "url": "episodios/2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo.html",
+    "summary": "Estados Unidos bombardeó el lunes el puerto de La Habana. La UE firmó una nota de 26 países que no condena el ataque. El Gobierno en funciones lo rechaza pero no lo dice en público, y deja que sea Feijóo quien fije la posición de España. Hoy, a mediodía, el rey le encarga la investidura.",
+    "sources": 12
    },
    {
     "id": "investigation.ceuta-migracion-arma-geopolitica",
@@ -976,6 +1400,30 @@ window.RS_DATA = {
     "description": "Sección de la investigación «La investidura que espera Bruselas»."
    },
    {
+    "id": "section.2026-12-28-cuba-32-bombas-sobre-la-habana.contexto",
+    "type": "section",
+    "name": "El documento que justifica el ataque",
+    "page": "episodios/2026-12-28-cuba-32-bombas-sobre-la-habana.html",
+    "anchor": "#contexto",
+    "description": "Sección de la investigación «El bombardeo de La Habana: el expediente que no habla de drones»."
+   },
+   {
+    "id": "section.2026-12-28-cuba-32-bombas-sobre-la-habana.observar",
+    "type": "section",
+    "name": "Qué observar",
+    "page": "episodios/2026-12-28-cuba-32-bombas-sobre-la-habana.html",
+    "anchor": "#observar",
+    "description": "Sección de la investigación «El bombardeo de La Habana: el expediente que no habla de drones»."
+   },
+   {
+    "id": "section.2026-12-28-cuba-32-bombas-sobre-la-habana.fuentes",
+    "type": "section",
+    "name": "Fuentes y documentos",
+    "page": "episodios/2026-12-28-cuba-32-bombas-sobre-la-habana.html",
+    "anchor": "#fuentes",
+    "description": "Sección de la investigación «El bombardeo de La Habana: el expediente que no habla de drones»."
+   },
+   {
     "id": "section.2026-12-28-la-investidura-sin-fecha.contexto",
     "type": "section",
     "name": "Seis hoy, tres mañana",
@@ -1022,6 +1470,54 @@ window.RS_DATA = {
     "page": "episodios/2026-12-28-la-investidura-sin-fecha.html",
     "anchor": "#fuentes",
     "description": "Sección de la investigación «Feijóo tiene los votos; le falta la fecha»."
+   },
+   {
+    "id": "section.2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo.quien-habla",
+    "type": "section",
+    "name": "Quién habla por España",
+    "page": "episodios/2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo.html",
+    "anchor": "#quien-habla",
+    "description": "Sección de la investigación «Sánchez calla y Cuba espera a Feijóo»."
+   },
+   {
+    "id": "section.2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo.europa",
+    "type": "section",
+    "name": "Europa firma sin condenar",
+    "page": "episodios/2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo.html",
+    "anchor": "#europa",
+    "description": "Sección de la investigación «Sánchez calla y Cuba espera a Feijóo»."
+   },
+   {
+    "id": "section.2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo.precio",
+    "type": "section",
+    "name": "El precio, las empresas y los 180.000",
+    "page": "episodios/2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo.html",
+    "anchor": "#precio",
+    "description": "Sección de la investigación «Sánchez calla y Cuba espera a Feijóo»."
+   },
+   {
+    "id": "section.2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo.encargo",
+    "type": "section",
+    "name": "El encargo de hoy",
+    "page": "episodios/2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo.html",
+    "anchor": "#encargo",
+    "description": "Sección de la investigación «Sánchez calla y Cuba espera a Feijóo»."
+   },
+   {
+    "id": "section.2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo.observar",
+    "type": "section",
+    "name": "Qué observar",
+    "page": "episodios/2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo.html",
+    "anchor": "#observar",
+    "description": "Sección de la investigación «Sánchez calla y Cuba espera a Feijóo»."
+   },
+   {
+    "id": "section.2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo.fuentes",
+    "type": "section",
+    "name": "Fuentes y documentos",
+    "page": "episodios/2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo.html",
+    "anchor": "#fuentes",
+    "description": "Sección de la investigación «Sánchez calla y Cuba espera a Feijóo»."
    },
    {
     "id": "section.ceuta-migracion-arma-geopolitica.contexto",
