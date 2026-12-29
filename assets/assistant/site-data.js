@@ -828,6 +828,190 @@ window.RS_DATA = {
     "text": "Feijóo tiene los votos; le falta la fecha\nFelipe VI abre este lunes la ronda de consultas con seis partidos y la cierra mañana con Vox, el PSOE y el PP. Feijóo ya tiene los votos de Vox para ser investido, pero el pacto programático sigue abierto y el debate no tiene fecha: el PP apunta al 11 y 12 de enero.\nDebate generado con inteligencia artificial.\nSeis hoy, tres mañana\nLa ronda empieza a las diez y media de la mañana en el Palacio de la Zarzuela. Cristina Ibarrola, de UPN, es la primera en entrar. Después pasan Cristina Valido, de Coalición Canaria; Teodoro Sosa, de Municipalistas Primero Canarias; Maribel Vaquero, del PNV; y Águeda Micó, de Compromís. A las cinco y media cierra el día Ada Colau, de Frente Amplio. Mañana, martes 29, llegan los tres grandes: Santiago Abascal a las diez, Francina Armengol a las once y Alberto Núñez Feijóo a las doce.\nNueve reuniones en dos días. De ellas sale la propuesta de candidato que el rey traslada al Congreso, y con ella el reloj de la investidura. El calendario lo fija la agenda de Casa Real; los horarios del martes, El País y ABC. Antes de todo esto hubo dos citas que apenas se vieron: el miércoles, la nueva presidenta del Congreso, Cayetana Álvarez de Toledo, y el presidente del Senado, Pedro Rollán, se reunieron con el rey. Ese fue el arranque formal del reloj.\nCinco que no van\nA la ronda le faltan cinco partidos. ERC, Junts, EH Bildu y el BNG no han acudido nunca a estas citas. A ellos se suma esta vez Adelante Andalucía, que estrena representación y tampoco irá. Feijóo les pidió el domingo que se lo pensaran: «Es compatible la discrepancia ideológica con el respeto», dijo. Y añadió: «No se puede disfrazar de rebeldía lo que es mala educación».\nEl gesto no cambia el resultado. La investidura se decide con los votos que ya están comprometidos, no con los que se sientan en la Zarzuela. Pero deja una foto que el PP va a usar: la del candidato del partido más votado recibiendo a los grupos que sí van y señalando a los que no.\nLos votos están, el acuerdo no\nFeijóo tiene la investidura al alcance. El País da por garantizada su elección con los votos de Vox, y Santiago Abascal lo dijo sin rodeos la semana pasada: «La investidura está hecha». El PP tiene 132 diputados; con Vox, la mayoría absoluta.\nLo que no está cerrado es el acuerdo. Los equipos negociadores mantienen silencio sobre cuánto han avanzado, y sigue sin decidirse lo que más pesa: si Vox entra en el Gobierno. Abascal lo dejó en el aire con una frase que resume su posición: «Donde esté Vox, estaré yo». De esa decisión dependen el reparto de carteras y hasta dónde llegan sus exigencias programáticas, con la llamada «remigración» sobre la mesa desde el primer día.\nEn Génova quieren algo más que una investidura: un compromiso que les apruebe los Presupuestos durante toda la legislatura. El País detalla que el PP busca un horizonte de cinco Presupuestos, dos de ellos el año que viene. Eso es lo que se está negociando de verdad, y por eso el acuerdo no llega. Cada día que pasa, el equipo de Abascal tiene una razón más para pedir.\nEl reloj europeo\nEl PP quiere el debate la segunda semana de enero, en principio el lunes 11 y el martes 12. No está cerrado. La previsión más extendida habla de mediados de enero, y si la negociación con Vox se alarga, la votación podría irse a la semana del 18.\nHay una fecha que aprieta: el 21 de enero. Ese día empieza en Bruselas el Consejo Europeo extraordinario que tiene que cerrar el marco presupuestario de la UE para 2028-2034, el que 2026 termina sin pactar. Feijóo ha dicho a su grupo que piensa viajar como jefe del Ejecutivo. Si llega sin investir, se sentará a negociar el presupuesto europeo sin haber sido investido presidente del Gobierno español.\nQué observar\nSi la propuesta del rey llega con fecha o sin ella.\nSi Vox aclara de una vez si entra en el Gobierno.\nSi el pacto programático se firma antes del 11 de enero o se queda para después de Reyes.\nFuentes y documentos\nSiete referencias comprobadas antes de la publicación. Las citas y los datos del texto remiten a ellas."
    },
    {
+    "id": "2026-12-29-ciberseguridad-una-semana-despues",
+    "url": "episodios/2026-12-29-ciberseguridad-una-semana-despues.html",
+    "title": "La oleada de ciberataques, una semana después",
+    "kicker": [
+     "Neweekers Podcast",
+     "Ciberseguridad",
+     "España"
+    ],
+    "date": "29 dic 2026",
+    "dateIso": "2026-12-29",
+    "summary": "El CNI confirma 62 ataques con filtración de datos en tres semanas, la DGT sigue con la ventanilla electrónica cerrada y la AEPD ha recibido 8.800 notificaciones de brechas en 2026. Continuación del episodio del 25 de diciembre, con lo nuevo y con las mismas fuentes.",
+    "duration": "11 min",
+    "audio": {
+     "url": "https://go.ivoox.com/rf/186015639"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "v": "Debate generado con inteligencia artificial."
+     },
+     {
+      "t": "p",
+      "v": "El veinticinco de diciembre este programa cerró un episodio sobre la oleada de ciberataques con una pregunta: hasta qué punto los datos permiten hablar de colapso. Una semana después, la oleada no se ha detenido. El CNI ha confirmado sesenta y dos ataques con filtración de datos en tres semanas, la DGT sigue con la ventanilla electrónica cerrada y a la lista de empresas se han sumado Iberia, Ikea, Fnac y Cajamar."
+     },
+     {
+      "t": "p",
+      "v": "Este episodio vuelve al mismo sitio con lo nuevo y con la misma vara de medir: separar lo que ha pasado de lo que podría pasar, y poner fecha y fuente a cada cosa."
+     },
+     {
+      "t": "h2",
+      "v": "Lo que ha cambiado esta semana",
+      "id": "cambios"
+     },
+     {
+      "t": "p",
+      "v": "La Agencia Española de Protección de Datos ha recibido más de 8.800 notificaciones de brechas de datos personales en 2026, frente a las 2.765 de 2025, un 218,6% más. En octubre fueron 1.576 y en noviembre 1.767, casi siete veces más que los mismos meses del año anterior. Una notificación no es un hackeo: es una empresa reconociendo por escrito que ha perdido datos."
+     },
+     {
+      "t": "p",
+      "v": "El patrón de esta semana no está en la puerta principal. Iberia sufrió un acceso no autorizado a su sistema de equipaje extraviado; Ikea, a través de un proveedor externo, con datos de quien hubiera valorado productos; Fnac, por una interfaz de programación; Cajamar, con datos personales pero no bancarios. Y antes, en esta misma oleada, Endesa y Energía XXI, Renfe, Aena, la Agencia Tributaria, LaLiga, Booking, GLS y Redsys."
+     },
+     {
+      "t": "h2",
+      "v": "El Estado con la ventanilla cerrada",
+      "id": "dgt"
+     },
+     {
+      "t": "p",
+      "v": "Una semana después del ataque, la web de la DGT sigue con el cartel de página sin servicio. La sede electrónica y la aplicación miDGT están fuera y no se puede matricular un coche nuevo, ni hacer una transferencia, ni notificar una venta, ni dar de baja un vehículo, ni pedir un informe, ni pagar una multa por internet. La DGT ha ampliado los plazos de todos sus procedimientos desde el 22 de diciembre hasta que el servicio se restablezca de forma segura, y no da fecha."
+     },
+     {
+      "t": "p",
+      "v": "Lo que sí funciona: radares, paneles de carretera y exámenes, que se hacen con normalidad y comunican resultados por la vía de antes. La administración no se ha quedado a oscuras; ha perdido la ventanilla. El coste es real y no sale en la foto del ataque: concesionarios que no pueden matricular un coche entregado antes de fin de año, compraventas paradas y agentes con menos datos para consultar."
+     },
+     {
+      "t": "h2",
+      "v": "Proveedores, interfaces y tarjetas",
+      "id": "pagos"
+     },
+     {
+      "t": "p",
+      "v": "Redsys, la plataforma que procesa alrededor del 90% de los pagos con tarjeta en España, reconoció un ataque sobre medio millón de tarjetas, ocurrido a finales de noviembre. Los bancos están sustituyendo las tarjetas afectadas. La empresa descartó que el incidente afectara a los pagos en comercio físico, a los datáfonos o a Bizum."
+     },
+     {
+      "t": "p",
+      "v": "Y la capa que más gente va a notar sin darse cuenta: el fraude con esos datos. Desde el viernes llegan multas de tráfico falsas a móviles y correos, y el CNI sospecha que salen de los datos de la DGT. La Universidad de Sevilla alertó el sábado de correos a alumnos pidiendo una tasa falsa de 350 euros con destino a una cuenta extranjera. El consejo de El País es el correcto y es contraintuitivo: no responder, no pinchar y verificar siempre por el canal oficial."
+     },
+     {
+      "t": "h2",
+      "v": "La exposición que viene",
+      "id": "exposicion"
+     },
+     {
+      "t": "p",
+      "v": "Una investigación de la empresa neerlandesa Modat y del centro nacional de ciberseguridad de Países Bajos localizó 2.766 sistemas asociados a instalaciones solares españolas accesibles desde internet, el 35% de los 7.942 detectados en Europa. No significa que estén comprometidos: significa que están al alcance, y que quien los alcance puede llegar a detener la producción de una planta."
+     },
+     {
+      "t": "p",
+      "v": "Sobre la autoría, el CNI es explícito: será muy difícil dar con los autores, ocultos en las redes. Sin autor no hay represalia, y sin represalia la respuesta solo puede ser defensa, detección y recuperación. La variable que explica la velocidad es la inteligencia artificial: el CERT-EU avisa de que su uso ofensivo aumenta la capacidad, la velocidad y la escala de los ataques y reduce el tiempo para reaccionar."
+     },
+     {
+      "t": "h2",
+      "v": "Qué hacer y qué vigilar",
+      "id": "que-hacer"
+     },
+     {
+      "t": "p",
+      "v": "Para quien escucha: desconfiar de cualquier mensaje que pida dinero o datos y llegar por su cuenta al canal oficial; revisar los movimientos de las tarjetas; si el banco cambia la tarjeta, cambiar también las suscripciones; y no reenviar el mensaje sospechoso. Para quien gestiona sistemas: revisar qué está expuesto a internet y quién lo mira. La AEPD ha publicado ocho medidas y la primera no es técnica, es corregir las vulnerabilidades que ya se conocen."
+     },
+     {
+      "t": "p",
+      "v": "Lo que hay que vigilar: cuándo vuelve la DGT y si vuelve por partes; si el CNI publica un balance oficial de los 62 casos; si aparecen más proveedores con brechas; y si el arranque de año trae alguna respuesta normativa."
+     },
+     {
+      "t": "p",
+      "v": "Episodio anterior: La oleada de ciberataques: ¿lo cerca que estamos del colapso, con datos?"
+     },
+     {
+      "t": "h2",
+      "v": "Fuentes y documentos",
+      "id": "fuentes"
+     },
+     {
+      "t": "p",
+      "v": "Doce referencias comprobadas antes de la publicación. Las citas y los datos del texto remiten a ellas."
+     }
+    ],
+    "sources": [
+     {
+      "n": "01",
+      "title": "Canal Sur",
+      "note": "el CNI confirma 62 ciberataques con éxito en 20 días",
+      "url": "https://www.canalsur.es/noticias/espana/cni-confirma-62-ciberataques-exito_1_1464247.html"
+     },
+     {
+      "n": "02",
+      "title": "Europa Press",
+      "note": "la AEPD recibe más de 8.800 notificaciones de brechas en 2026",
+      "url": "https://www.europapress.es/sociedad/noticia-aepd-recibe-mas-8800-notificaciones-brechas-datos-personales-2026-2186-mas-hace-ano-20261221155114.html"
+     },
+     {
+      "n": "03",
+      "title": "El Confidencial",
+      "note": "la DGT amplía plazos y sigue sin fecha de restablecimiento",
+      "url": "https://www.elconfidencial.com/tecnologia/2026-12-29/dgt-amplia-plazos-ciberataque-1tps_4495331/"
+     },
+     {
+      "n": "04",
+      "title": "Cadena SER",
+      "note": "multas, matriculaciones y transferencias paralizadas",
+      "url": "https://cadenaser.com/nacional/2026/12/29/multas-matriculaciones-y-transferencias-los-servicios-de-trafico-paralizados-tras-el-hackeo-a-la-dgt-cadena-ser/"
+     },
+     {
+      "n": "05",
+      "title": "20minutos",
+      "note": "Iberia e Ikea, últimas víctimas en plena Navidad",
+      "url": "https://www.20minutos.es/tecnologia/actualidad/oleada-ciberataques-no-cesa-espana-iberia-ikea-ultimas-victimas-plena-navidad_7077818_0.html"
+     },
+     {
+      "n": "06",
+      "title": "La Razón",
+      "note": "Fnac alerta de una brecha que expone datos de clientes",
+      "url": "https://www.larazon.es/tecnologia-consumo/internet/eres-cliente-fnac-revisa-tu-correo-cadena-alerta-brecha-seguridad-ha-podido-exponer-tus-datos-personales_202612296b338686187d0d4959c308c9.html"
+     },
+     {
+      "n": "07",
+      "title": "Europa Press",
+      "note": "Cajamar sufre un incidente con datos personales, no bancarios",
+      "url": "https://www.europapress.es/economia/finanzas-00340/noticia-cajamar-sufre-incidente-seguridad-afecta-datos-personales-clientes-no-bancarios-20261222202214.html"
+     },
+     {
+      "n": "08",
+      "title": "El País",
+      "note": "Redsys reconoce un ciberataque sobre medio millón de tarjetas",
+      "url": "https://elpais.com/economia/2026-12-14/redsys-reconoce-un-ciberataque-que-habria-comprometido-los-datos-de-hasta-tres-millones-de-tarjetas-bancarias.html"
+     },
+     {
+      "n": "09",
+      "title": "El País",
+      "note": "los robos masivos de datos, materia prima de una industria de estafas",
+      "url": "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html"
+     },
+     {
+      "n": "10",
+      "title": "El País",
+      "note": "Ikea se suma a la oleada de ciberataques",
+      "url": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html"
+     },
+     {
+      "n": "11",
+      "title": "El Periódico",
+      "note": "España concentra el 35% de los sistemas solares expuestos de Europa",
+      "url": "https://www.elperiodico.com/es/economia/20261229/espana-concentra-un-tercio-sistemas-solares-expuestos-ciberataques-europa-137882342"
+     },
+     {
+      "n": "12",
+      "title": "AEPD",
+      "note": "notificaciones de brechas de datos personales",
+      "url": "https://www.aepd.es/derechos-y-deberes/cumple-tus-deberes/medidas-de-cumplimiento/brechas-de-datos-personales-notificacion/notificaciones-de-brechas-de-datos-personales"
+     }
+    ],
+    "text": "La oleada de ciberataques, una semana después\nEl CNI confirma 62 ataques con filtración de datos en tres semanas, la DGT sigue con la ventanilla electrónica cerrada y la AEPD ha recibido 8.800 notificaciones de brechas en 2026. Continuación del episodio del 25 de diciembre, con lo nuevo y con las mismas fuentes.\nDebate generado con inteligencia artificial.\nEl veinticinco de diciembre este programa cerró un episodio sobre la oleada de ciberataques con una pregunta: hasta qué punto los datos permiten hablar de colapso. Una semana después, la oleada no se ha detenido. El CNI ha confirmado sesenta y dos ataques con filtración de datos en tres semanas, la DGT sigue con la ventanilla electrónica cerrada y a la lista de empresas se han sumado Iberia, Ikea, Fnac y Cajamar.\nEste episodio vuelve al mismo sitio con lo nuevo y con la misma vara de medir: separar lo que ha pasado de lo que podría pasar, y poner fecha y fuente a cada cosa.\nLo que ha cambiado esta semana\nLa Agencia Española de Protección de Datos ha recibido más de 8.800 notificaciones de brechas de datos personales en 2026, frente a las 2.765 de 2025, un 218,6% más. En octubre fueron 1.576 y en noviembre 1.767, casi siete veces más que los mismos meses del año anterior. Una notificación no es un hackeo: es una empresa reconociendo por escrito que ha perdido datos.\nEl patrón de esta semana no está en la puerta principal. Iberia sufrió un acceso no autorizado a su sistema de equipaje extraviado; Ikea, a través de un proveedor externo, con datos de quien hubiera valorado productos; Fnac, por una interfaz de programación; Cajamar, con datos personales pero no bancarios. Y antes, en esta misma oleada, Endesa y Energía XXI, Renfe, Aena, la Agencia Tributaria, LaLiga, Booking, GLS y Redsys.\nEl Estado con la ventanilla cerrada\nUna semana después del ataque, la web de la DGT sigue con el cartel de página sin servicio. La sede electrónica y la aplicación miDGT están fuera y no se puede matricular un coche nuevo, ni hacer una transferencia, ni notificar una venta, ni dar de baja un vehículo, ni pedir un informe, ni pagar una multa por internet. La DGT ha ampliado los plazos de todos sus procedimientos desde el 22 de diciembre hasta que el servicio se restablezca de forma segura, y no da fecha.\nLo que sí funciona: radares, paneles de carretera y exámenes, que se hacen con normalidad y comunican resultados por la vía de antes. La administración no se ha quedado a oscuras; ha perdido la ventanilla. El coste es real y no sale en la foto del ataque: concesionarios que no pueden matricular un coche entregado antes de fin de año, compraventas paradas y agentes con menos datos para consultar.\nProveedores, interfaces y tarjetas\nRedsys, la plataforma que procesa alrededor del 90% de los pagos con tarjeta en España, reconoció un ataque sobre medio millón de tarjetas, ocurrido a finales de noviembre. Los bancos están sustituyendo las tarjetas afectadas. La empresa descartó que el incidente afectara a los pagos en comercio físico, a los datáfonos o a Bizum.\nY la capa que más gente va a notar sin darse cuenta: el fraude con esos datos. Desde el viernes llegan multas de tráfico falsas a móviles y correos, y el CNI sospecha que salen de los datos de la DGT. La Universidad de Sevilla alertó el sábado de correos a alumnos pidiendo una tasa falsa de 350 euros con destino a una cuenta extranjera. El consejo de El País es el correcto y es contraintuitivo: no responder, no pinchar y verificar siempre por el canal oficial.\nLa exposición que viene\nUna investigación de la empresa neerlandesa Modat y del centro nacional de ciberseguridad de Países Bajos localizó 2.766 sistemas asociados a instalaciones solares españolas accesibles desde internet, el 35% de los 7.942 detectados en Europa. No significa que estén comprometidos: significa que están al alcance, y que quien los alcance puede llegar a detener la producción de una planta.\nSobre la autoría, el CNI es explícito: será muy difícil dar con los autores, ocultos en las redes. Sin autor no hay represalia, y sin represalia la respuesta solo puede ser defensa, detección y recuperación. La variable que explica la velocidad es la inteligencia artificial: el CERT-EU avisa de que su uso ofensivo aumenta la capacidad, la velocidad y la escala de los ataques y reduce el tiempo para reaccionar.\nQué hacer y qué vigilar\nPara quien escucha: desconfiar de cualquier mensaje que pida dinero o datos y llegar por su cuenta al canal oficial; revisar los movimientos de las tarjetas; si el banco cambia la tarjeta, cambiar también las suscripciones; y no reenviar el mensaje sospechoso. Para quien gestiona sistemas: revisar qué está expuesto a internet y quién lo mira. La AEPD ha publicado ocho medidas y la primera no es técnica, es corregir las vulnerabilidades que ya se conocen.\nLo que hay que vigilar: cuándo vuelve la DGT y si vuelve por partes; si el CNI publica un balance oficial de los 62 casos; si aparecen más proveedores con brechas; y si el arranque de año trae alguna respuesta normativa.\nEpisodio anterior: La oleada de ciberataques: ¿lo cerca que estamos del colapso, con datos?\nFuentes y documentos\nDoce referencias comprobadas antes de la publicación. Las citas y los datos del texto remiten a ellas."
+   },
+   {
     "id": "2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo",
     "url": "episodios/2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo.html",
     "title": "Sánchez calla y Cuba espera a Feijóo",
@@ -1245,6 +1429,20 @@ window.RS_DATA = {
     "sources": 7
    },
    {
+    "id": "investigation.2026-12-29-ciberseguridad-una-semana-despues",
+    "type": "investigation",
+    "name": "La oleada de ciberataques, una semana después",
+    "date": "2026-12-29",
+    "topics": [
+     "Neweekers Podcast",
+     "Ciberseguridad",
+     "España"
+    ],
+    "url": "episodios/2026-12-29-ciberseguridad-una-semana-despues.html",
+    "summary": "El CNI confirma 62 ataques con filtración de datos en tres semanas, la DGT sigue con la ventanilla electrónica cerrada y la AEPD ha recibido 8.800 notificaciones de brechas en 2026. Continuación del episodio del 25 de diciembre, con lo nuevo y con las mismas fuentes.",
+    "sources": 12
+   },
+   {
     "id": "investigation.2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo",
     "type": "investigation",
     "name": "Sánchez calla y Cuba espera a Feijóo",
@@ -1470,6 +1668,54 @@ window.RS_DATA = {
     "page": "episodios/2026-12-28-la-investidura-sin-fecha.html",
     "anchor": "#fuentes",
     "description": "Sección de la investigación «Feijóo tiene los votos; le falta la fecha»."
+   },
+   {
+    "id": "section.2026-12-29-ciberseguridad-una-semana-despues.cambios",
+    "type": "section",
+    "name": "Lo que ha cambiado esta semana",
+    "page": "episodios/2026-12-29-ciberseguridad-una-semana-despues.html",
+    "anchor": "#cambios",
+    "description": "Sección de la investigación «La oleada de ciberataques, una semana después»."
+   },
+   {
+    "id": "section.2026-12-29-ciberseguridad-una-semana-despues.dgt",
+    "type": "section",
+    "name": "El Estado con la ventanilla cerrada",
+    "page": "episodios/2026-12-29-ciberseguridad-una-semana-despues.html",
+    "anchor": "#dgt",
+    "description": "Sección de la investigación «La oleada de ciberataques, una semana después»."
+   },
+   {
+    "id": "section.2026-12-29-ciberseguridad-una-semana-despues.pagos",
+    "type": "section",
+    "name": "Proveedores, interfaces y tarjetas",
+    "page": "episodios/2026-12-29-ciberseguridad-una-semana-despues.html",
+    "anchor": "#pagos",
+    "description": "Sección de la investigación «La oleada de ciberataques, una semana después»."
+   },
+   {
+    "id": "section.2026-12-29-ciberseguridad-una-semana-despues.exposicion",
+    "type": "section",
+    "name": "La exposición que viene",
+    "page": "episodios/2026-12-29-ciberseguridad-una-semana-despues.html",
+    "anchor": "#exposicion",
+    "description": "Sección de la investigación «La oleada de ciberataques, una semana después»."
+   },
+   {
+    "id": "section.2026-12-29-ciberseguridad-una-semana-despues.que-hacer",
+    "type": "section",
+    "name": "Qué hacer y qué vigilar",
+    "page": "episodios/2026-12-29-ciberseguridad-una-semana-despues.html",
+    "anchor": "#que-hacer",
+    "description": "Sección de la investigación «La oleada de ciberataques, una semana después»."
+   },
+   {
+    "id": "section.2026-12-29-ciberseguridad-una-semana-despues.fuentes",
+    "type": "section",
+    "name": "Fuentes y documentos",
+    "page": "episodios/2026-12-29-ciberseguridad-una-semana-despues.html",
+    "anchor": "#fuentes",
+    "description": "Sección de la investigación «La oleada de ciberataques, una semana después»."
    },
    {
     "id": "section.2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo.quien-habla",
