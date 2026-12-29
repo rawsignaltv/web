@@ -1245,7 +1245,9 @@ window.RS_DATA = {
     "dateIso": "2026-12-29",
     "summary": "El Consejo de Seguridad se reunió de emergencia para discutir el bombardeo de La Habana. Guterres lo llamó violación del derecho internacional, Cuba habló de disposición combativa y Estados Unidos volvió a enseñar las fotos. La inteligencia estadounidense, mientras tanto, no ve la capacidad que se atribuye a la isla.",
     "duration": "9 min",
-    "audio": null,
+    "audio": {
+     "url": "https://go.ivoox.com/rf/186040914"
+    },
     "blocks": [
      {
       "t": "p",
