@@ -111,6 +111,20 @@
    "sources": 16
   },
   {
+   "id": "investigation.2026-12-29-la-onu-el-veto-y-la-prueba-que-falta",
+   "type": "investigation",
+   "name": "La ONU, el veto y la prueba que falta",
+   "date": "2026-12-29",
+   "topics": [
+    "Neweekers Podcast",
+    "Cuba",
+    "ONU"
+   ],
+   "url": "../episodios/2026-12-29-la-onu-el-veto-y-la-prueba-que-falta.html",
+   "summary": "El Consejo de Seguridad se reunió de emergencia para discutir el bombardeo de La Habana. Guterres lo llamó violación del derecho internacional, Cuba habló de disposición combativa y Estados Unidos volvió a enseñar las fotos. La inteligencia estadounidense, mientras tanto, no ve la capacidad que se atribuye a la isla.",
+   "sources": 12
+  },
+  {
    "id": "investigation.2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo",
    "type": "investigation",
    "name": "Sánchez calla y Cuba espera a Feijóo",
@@ -440,6 +454,54 @@
    "page": "../episodios/2026-12-29-el-dron-de-163-dolares.html",
    "anchor": "#fuentes",
    "description": "Sección de la investigación «El dron de 163 dólares»."
+  },
+  {
+   "id": "section.2026-12-29-la-onu-el-veto-y-la-prueba-que-falta.sesion",
+   "type": "section",
+   "name": "La sesión: tres horas y una frase",
+   "page": "../episodios/2026-12-29-la-onu-el-veto-y-la-prueba-que-falta.html",
+   "anchor": "#sesion",
+   "description": "Sección de la investigación «La ONU, el veto y la prueba que falta»."
+  },
+  {
+   "id": "section.2026-12-29-la-onu-el-veto-y-la-prueba-que-falta.veto",
+   "type": "section",
+   "name": "El veto y lo que puede hacer el Consejo",
+   "page": "../episodios/2026-12-29-la-onu-el-veto-y-la-prueba-que-falta.html",
+   "anchor": "#veto",
+   "description": "Sección de la investigación «La ONU, el veto y la prueba que falta»."
+  },
+  {
+   "id": "section.2026-12-29-la-onu-el-veto-y-la-prueba-que-falta.prueba",
+   "type": "section",
+   "name": "La prueba que falta",
+   "page": "../episodios/2026-12-29-la-onu-el-veto-y-la-prueba-que-falta.html",
+   "anchor": "#prueba",
+   "description": "Sección de la investigación «La ONU, el veto y la prueba que falta»."
+  },
+  {
+   "id": "section.2026-12-29-la-onu-el-veto-y-la-prueba-que-falta.espana",
+   "type": "section",
+   "name": "Madrid, el mismo día",
+   "page": "../episodios/2026-12-29-la-onu-el-veto-y-la-prueba-que-falta.html",
+   "anchor": "#espana",
+   "description": "Sección de la investigación «La ONU, el veto y la prueba que falta»."
+  },
+  {
+   "id": "section.2026-12-29-la-onu-el-veto-y-la-prueba-que-falta.observar",
+   "type": "section",
+   "name": "Qué observar",
+   "page": "../episodios/2026-12-29-la-onu-el-veto-y-la-prueba-que-falta.html",
+   "anchor": "#observar",
+   "description": "Sección de la investigación «La ONU, el veto y la prueba que falta»."
+  },
+  {
+   "id": "section.2026-12-29-la-onu-el-veto-y-la-prueba-que-falta.fuentes",
+   "type": "section",
+   "name": "Fuentes y documentos",
+   "page": "../episodios/2026-12-29-la-onu-el-veto-y-la-prueba-que-falta.html",
+   "anchor": "#fuentes",
+   "description": "Sección de la investigación «La ONU, el veto y la prueba que falta»."
   },
   {
    "id": "section.2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo.quien-habla",
