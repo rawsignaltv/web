@@ -1233,6 +1233,192 @@ window.RS_DATA = {
     "text": "El dron de 163 dólares\nEl aparato que Estados Unidos mostró como prueba de la amenaza cubana es, según varios especialistas, un ala fija de hobby que se compra por internet y que con su ficha de fábrica no llega a Florida. Qué está confirmado, qué no, y por qué Guantánamo no es Florida.\nDebate generado con inteligencia artificial.\nEl 28 de diciembre Estados Unidos bombardeó el puerto de La Habana y justificó el ataque con un programa cubano de drones y misiles que, según la Casa Blanca, amenazaba el territorio estadounidense. Las fotos que la administración difundió como prueba muestran, según varios especialistas independientes, un ala fija de hobby que se compra por internet: un Skywalker X8.\nEste episodio separa lo que está confirmado de lo que solo es peritaje. La tesis es correcta en lo esencial, con tres precisiones que la hacen más fuerte: el Gobierno nunca confirmó el modelo, el aparato fotografiado no muestra armamento y «se puede comprar» no significa «sirve para atacar Estados Unidos».\nLo que el Gobierno enseñó y lo que dijo\nLa justificación está en una hoja informativa de la Casa Blanca sobre un programa ofensivo de drones y misiles. Trump, en la comparecencia, habló de sistemas «increíblemente sofisticados» y mencionó torpedos. El artículo del Departamento de Guerra cuenta la operación y recoge sus palabras. En ninguno de los dos documentos aparece un modelo, una especificación, un alcance ni una foto con pie.\nLas imágenes del dron naranja salieron por Truth Social y por X. Las únicas fotos oficiales en una web de Gobierno son las del Departamento de Guerra, con crédito del Comando Sur y sus códigos de identificación. La agencia AP resumió la afirmación central con una palabra que el comunicado no trae: sin pruebas.\nUn ala fija de hobby\nGary Mortimer, fundador de sUAS News, dijo a Newsweek: «Estoy 100% seguro de que es un Skywalker X8. He volado uno y era horrible». sUAS News publicó el análisis técnico: ala fija de 2,12 metros, fuselaje de espuma EPO y en el morro un módulo GPS u-blox NEO-7M «o un clon». The War Zone confirma la identificación y añade que el modelo lleva al menos una década en el mercado, con precios de 300 a 500 dólares según la versión. WIRED recoge la lectura de Wim Zwijnenburg (PAX): «probablemente un dron comercial chino, como el Skywalker X8 o similar», de menos de 200 dólares.\nY la precisión que separa una tesis sólida de un bulo: el Gobierno de Estados Unidos nunca ha confirmado que el aparato sea un X8. La identificación es de especialistas y de prensa. The War Zone añade que no hay prueba de que el aparato fotografiado estuviera armado.\n28 kilómetros y un mapa\nLa ficha del fabricante, Skywalker Technology (Guangdong), da 2.120 milímetros de envergadura, un peso en vuelo de 2,5 a 3 kilos, crucero de 65 a 70 kilómetros por hora, 25 minutos de autonomía máxima, techo de 200 metros y despegue a mano o con catapulta. No publica alcance. Con esos números, 25 minutos a 67 por hora son unos 28 kilómetros de ida, sin reserva y sin carga.\nLa Habana y Cayo Hueso están a unos 145 o 150 kilómetros: con su configuración de fábrica, ese aparato no llega a Florida. Pero Guantánamo está en Cuba. Gil Guerra, del Hudson Institute, dijo en Axios que los sistemas son «bastante toscos», pero que «cualquiera de ellos podría alcanzar fácilmente la bahía de Guantánamo» y, si estuvieran cerca de activos del Golfo, refinerías. Jennifer Kavanagh (Defense Priorities), en Los Angeles Times: los aparatos mostrados tienen «un alcance de menos de 50 millas» y no podrían recorrer las 90 millas hasta Cayo Hueso.\nWim Zwijnenburg (PAX), en WIRED, describe otra cosa: drones de ataque de fabricación propia, con una ojiva vieja de cohete soviético, que por el peso del motor solo pueden viajar «10-20 km». Su frase: «No es más que una granada de mano que vuela». Stacie Pettyjohn (CNAS), a la BBC, considera «dudosas» las afirmaciones de que pudieran alcanzar Estados Unidos, pero señala que sí podrían amenazar Guantánamo. Sarah Kreps (Cornell), en WIRED: que lo mostrado no sea sofisticado no implica que el programa cubano no supusiera ninguna amenaza.\nCuánto cuesta de verdad\nHobbyKing vendía el X-8 por 275,37 dólares y hoy figura como descatalogado. En AliExpress hay listados activos: uno a 317,69 euros, antes 453,84. Los kits de célula vacía se han visto por 154,75 dólares, y el congresista Ted Lieu citó «163 dólares por el modelo base», recogido por Newsweek. De ahí sale el titular fácil: el dron de 163 dólares.\nLo que se compra por ese precio es una célula. Para volar hace falta motor, variador, servos, hélice, batería, radio y, si se quiere navegación autónoma, piloto automático y GPS. El fabricante y los revendedores lo venden como plataforma de fotografía aérea, topografía, mapeo e inspección de infraestructuras, no como arma. Y hay una trampa que circula: algunos revendedores ofrecen una versión de fibra de vidrio que anuncia «160 km y 150 minutos». Es otro fuselaje y otro precio; usar esa cifra para el aparato de la foto sería un error.\nLo que no está probado\nEl Gobierno dice que tiene más material sin publicar. No sabemos cuántos drones tiene Cuba, ni dónde están, ni cuándo y dónde se tomaron las fotos, ni si el aparato estaba modificado. La ausencia de pruebas públicas no demuestra que no haya nada; lo que demuestra es que lo enseñado no basta para lo que se afirmó.\nEl propio comunicado cubano niega la premisa: «Cuba no ha adquirido ni desarrollado armamento ofensivo para atacar el territorio estadounidense y no lo hará en el futuro», y advierte de que responderá militarmente a cualquier agresión. Elliott Abrams, exenviado especial para Venezuela e Irán, dijo a AP: «No sé si esto es real. Es difícil de creer; se están muriendo de hambre».\nQué observar\nSi la administración publica el resto del material y si incluye especificaciones, no solo fotos. Si el Congreso pide explicaciones. Y si la etiqueta de los 163 dólares sobrevive al escrutinio o se queda en lo que es: una célula de espuma que, montada, cuesta bastante más.\nEpisodios relacionados: El bombardeo de La Habana y La oleada de ciberataques, una semana después.\nFuentes y documentos\nDieciséis referencias comprobadas antes de la publicación. Las citas y los datos del texto remiten a ellas."
    },
    {
+    "id": "2026-12-29-la-onu-el-veto-y-la-prueba-que-falta",
+    "url": "episodios/2026-12-29-la-onu-el-veto-y-la-prueba-que-falta.html",
+    "title": "La ONU, el veto y la prueba que falta",
+    "kicker": [
+     "Neweekers Podcast",
+     "Cuba",
+     "ONU"
+    ],
+    "date": "29 dic 2026",
+    "dateIso": "2026-12-29",
+    "summary": "El Consejo de Seguridad se reunió de emergencia para discutir el bombardeo de La Habana. Guterres lo llamó violación del derecho internacional, Cuba habló de disposición combativa y Estados Unidos volvió a enseñar las fotos. La inteligencia estadounidense, mientras tanto, no ve la capacidad que se atribuye a la isla.",
+    "duration": "9 min",
+    "audio": null,
+    "blocks": [
+     {
+      "t": "p",
+      "v": "Debate generado con inteligencia artificial."
+     },
+     {
+      "t": "p",
+      "v": "El Consejo de Seguridad se reunió este martes en sesión de emergencia, pedida por Rusia y China, para discutir el bombardeo estadounidense de La Habana. El Secretario General, António Guterres, lo condenó como violación del derecho internacional con una frase que resume el día: «La fuerza del derecho debe prevalecer sobre el derecho de la fuerza»."
+     },
+     {
+      "t": "p",
+      "v": "El mismo día, en Madrid, el rey propuso a Feijóo como candidato y el Congreso fijó la investidura para el 12 y el 13 de enero. Este episodio ordena las dos agendas y se queda con la pregunta que atraviesa las dos: qué prueba sostiene una guerra."
+     },
+     {
+      "t": "h2",
+      "v": "La sesión: tres horas y una frase",
+      "id": "sesion"
+     },
+     {
+      "t": "p",
+      "v": "La sesión empezó a las diez de la mañana en Nueva York, las cuatro de la tarde en España. Guterres recordó que la Carta prohíbe la amenaza o el uso de la fuerza contra la integridad territorial de cualquier Estado, pidió contactos directos entre Washington y La Habana y avisó de que una acción militar puede escalar muy rápido. Fue, probablemente, su última intervención ante el Consejo: su mandato termina en días."
+     },
+     {
+      "t": "p",
+      "v": "El embajador cubano, Ernesto Soberón, negó que su país suponga amenaza alguna, calificó la agresión de no provocada y recordó el bloqueo de siete décadas y el asedio energético. Dijo que las Fuerzas Armadas están en «completa disposición combativa» y que están listos para luchar «hasta la victoria o, si es necesario, hasta la muerte». Estados Unidos, por boca de Mike Waltz, defendió el ataque como necesario para «defender la patria y eliminar la amenaza», volvió a exhibir las fotografías de los supuestos drones y dejó claro que «todas las opciones siguen sobre la mesa»."
+     },
+     {
+      "t": "p",
+      "v": "Rusia acusó a Washington de resucitar la doctrina Monroe y de tratar América Latina como su patio trasero. Colombia eligió el marco contrario: su embajador, Mauricio Gaona, dijo que la soberanía no puede ser «un escudo para la tiranía» y que interpretar el ataque como una vulneración de la Carta es ser «cómplice del silencio de miles de cubanos». China y Rusia, que pidieron la reunión, exigieron además el levantamiento del embargo."
+     },
+     {
+      "t": "h2",
+      "v": "El veto y lo que puede hacer el Consejo",
+      "id": "veto"
+     },
+     {
+      "t": "p",
+      "v": "El Consejo tiene quince miembros: cinco permanentes con veto y diez elegidos por turnos. Una condena necesita nueve votos y ningún veto. Con Estados Unidos dentro, la cuenta no sale. Lo que puede producir es una declaración de la presidencia, que no obliga a nadie, o el traslado a la Asamblea General, donde no hay veto pero tampoco decisiones vinculantes."
+     },
+     {
+      "t": "p",
+      "v": "Por eso el valor de la sesión no es jurídico, es político: queda grabado quién dijo qué. En una crisis que va a durar meses, eso se usa en cada capital."
+     },
+     {
+      "t": "h2",
+      "v": "La prueba que falta",
+      "id": "prueba"
+     },
+     {
+      "t": "p",
+      "v": "Reuters publicó este martes que la inteligencia estadounidense, en sus hallazgos de los últimos meses sobre el programa de drones cubano, no indica que Cuba tenga capacidad para lanzar un ataque con drones contra Estados Unidos, y que su tecnología está desactualizada. Lo dicen dos funcionarios: no es un analista externo, es la inteligencia del país que lanzó los aviones."
+     },
+     {
+      "t": "p",
+      "v": "Sobre esa base se mueven los aliados. El ministro de Exteriores británico, Ed Miliband, dijo que el Reino Unido no puede apoyar el ataque porque no ha visto la evidencia que lo justificaría en el derecho internacional, y confirmó que Londres no fue informada antes. Macron calificó el ataque de violación del derecho internacional. Brasil, Canadá y México pidieron respeto a la soberanía cubana."
+     },
+     {
+      "t": "p",
+      "v": "En Washington, el líder de los demócratas en la Cámara, Hakeem Jeffries, confirmó que la semana que viene presentarán una resolución de poderes de guerra para prohibir las hostilidades. Alejandro de la Fuente, de Harvard, dijo a Reuters que «es muy difícil aceptar el argumento de que Cuba supone una amenaza militar» para un país «al borde del colapso» económico. Y la vía diplomática sigue abierta: Rubio hablará con altos cargos cubanos y Washington negocia con La Habana la salida ordenada de su personal."
+     },
+     {
+      "t": "h2",
+      "v": "Madrid, el mismo día",
+      "id": "espana"
+     },
+     {
+      "t": "p",
+      "v": "A mediodía el rey cerró la ronda de consultas y propuso a Feijóo como candidato a la investidura. Por la tarde, la presidenta del Congreso, Cayetana Álvarez de Toledo, convocó el debate para el 12 y el 13 de enero. Feijóo había pedido la semana del 11 al 15; se queda con dos días menos de margen y con la misma aritmética: 186 votos con Vox y UPN, diez por encima de la mayoría absoluta."
+     },
+     {
+      "t": "p",
+      "v": "El mismo día en que la ONU discutía si el ataque se justificaba, el candidato que va a gobernar pidió contención, su socio aplaudió el bombardeo y el Gobierno en funciones siguió sin fijar posición pública. Cuando Feijóo sea presidente tendrá que sostener una posición sobre Cuba con un socio que celebra lo que él pide contener, y con una fecha de investidura ya en el calendario."
+     },
+     {
+      "t": "h2",
+      "v": "Qué observar",
+      "id": "observar"
+     },
+     {
+      "t": "p",
+      "v": "Si el Consejo produce algo más que declaraciones, que es improbable con el veto en la mesa. Si la Casa Blanca publica el material que dice tener y si incluye especificaciones, no únicamente fotos. Si la resolución de poderes de guerra avanza o se queda en el trámite. Y si la negociación con La Habana produce algo visible: la salida del personal diplomático es el primer examen."
+     },
+     {
+      "t": "p",
+      "v": "Episodios relacionados: El dron de 163 dólares, El bombardeo de La Habana y La oleada de ciberataques."
+     },
+     {
+      "t": "h2",
+      "v": "Fuentes y documentos",
+      "id": "fuentes"
+     },
+     {
+      "t": "p",
+      "v": "Doce referencias comprobadas antes de la publicación. Las citas y los datos del texto remiten a ellas."
+     }
+    ],
+    "sources": [
+     {
+      "n": "01",
+      "title": "ONU Noticias",
+      "note": "la sesión de emergencia y las claves del debate",
+      "url": "https://news.un.org/es/story/2026/12/1542340"
+     },
+     {
+      "n": "02",
+      "title": "ONU, cobertura de la sesión",
+      "note": "Consejo de Seguridad, 10314ª sesión (29 dic 2026)",
+      "url": "https://press.un.org/en/blog/sc16560"
+     },
+     {
+      "n": "03",
+      "title": "AP",
+      "note": "Guterres pide contención y reitera que el ataque viola el derecho internacional",
+      "url": "https://apnews.com/article/us-cuba-strikes-trump-weapons-criticism-6abbc8ff56392875063e3f21aeb073dd"
+     },
+     {
+      "n": "04",
+      "title": "Reuters",
+      "note": "la inteligencia de EE. UU. no ve capacidad de ataque con drones",
+      "url": "https://www.reuters.com/3fec1b0a85a0/legal/government/trump-faces-mounting-questions-over-cuba-strikes-us-weighs-next-steps-2026-12-29/"
+     },
+     {
+      "n": "05",
+      "title": "Reuters / StreetInsider",
+      "note": "Reino Unido no puede apoyar el ataque por falta de pruebas",
+      "url": "https://www.streetinsider.com/Reuters/Britain+says+it+cannot+support+US+strike+on+Cuba%2C+citing+lack+of+evidence/27520304.html"
+     },
+     {
+      "n": "06",
+      "title": "El País",
+      "note": "Cuba acusa a EE. UU. en la ONU de otra «guerra sin sentido»",
+      "url": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html"
+     },
+     {
+      "n": "07",
+      "title": "EFE",
+      "note": "la sesión pedida por Rusia y China",
+      "url": "https://efe.com/mundo/2026-12-29/consejo-seguridad-onu-sesion-ataques-eeuu-cuba/"
+     },
+     {
+      "n": "08",
+      "title": "Security Council Report",
+      "note": "qué puede hacer el Consejo ante el ataque",
+      "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php"
+     },
+     {
+      "n": "09",
+      "title": "Congreso de los Diputados",
+      "note": "el rey propone a Feijóo como candidato",
+      "url": "https://www.congreso.es/es/notas-de-prensa?_notasprensa_mvcPath=detalle&_notasprensa_notaId=52913"
+     },
+     {
+      "n": "10",
+      "title": "El País",
+      "note": "el rey designa a Feijóo y el Pleno se convoca para el 12 y 13 de enero",
+      "url": "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html"
+     },
+     {
+      "n": "11",
+      "title": "La Vanguardia",
+      "note": "Álvarez de Toledo fija la investidura para el 12 y 13 de enero",
+      "url": "https://www.lavanguardia.com/politica/20261229/11718969/alvarez-toledo-fija-investidura-feijoo-12-13-enero.html"
+     },
+     {
+      "n": "12",
+      "title": "eldiario.es",
+      "note": "la convocatoria del Pleno y el pulso por las fechas",
+      "url": "https://www.eldiario.es/politica/feijoo-presiona-abascal-pide-alvarez-toledo-investido-semana-11-enero_1_13764142.html"
+     }
+    ],
+    "text": "La ONU, el veto y la prueba que falta\nEl Consejo de Seguridad se reunió de emergencia para discutir el bombardeo de La Habana. Guterres lo llamó violación del derecho internacional, Cuba habló de disposición combativa y Estados Unidos volvió a enseñar las fotos. La inteligencia estadounidense, mientras tanto, no ve la capacidad que se atribuye a la isla.\nDebate generado con inteligencia artificial.\nEl Consejo de Seguridad se reunió este martes en sesión de emergencia, pedida por Rusia y China, para discutir el bombardeo estadounidense de La Habana. El Secretario General, António Guterres, lo condenó como violación del derecho internacional con una frase que resume el día: «La fuerza del derecho debe prevalecer sobre el derecho de la fuerza».\nEl mismo día, en Madrid, el rey propuso a Feijóo como candidato y el Congreso fijó la investidura para el 12 y el 13 de enero. Este episodio ordena las dos agendas y se queda con la pregunta que atraviesa las dos: qué prueba sostiene una guerra.\nLa sesión: tres horas y una frase\nLa sesión empezó a las diez de la mañana en Nueva York, las cuatro de la tarde en España. Guterres recordó que la Carta prohíbe la amenaza o el uso de la fuerza contra la integridad territorial de cualquier Estado, pidió contactos directos entre Washington y La Habana y avisó de que una acción militar puede escalar muy rápido. Fue, probablemente, su última intervención ante el Consejo: su mandato termina en días.\nEl embajador cubano, Ernesto Soberón, negó que su país suponga amenaza alguna, calificó la agresión de no provocada y recordó el bloqueo de siete décadas y el asedio energético. Dijo que las Fuerzas Armadas están en «completa disposición combativa» y que están listos para luchar «hasta la victoria o, si es necesario, hasta la muerte». Estados Unidos, por boca de Mike Waltz, defendió el ataque como necesario para «defender la patria y eliminar la amenaza», volvió a exhibir las fotografías de los supuestos drones y dejó claro que «todas las opciones siguen sobre la mesa».\nRusia acusó a Washington de resucitar la doctrina Monroe y de tratar América Latina como su patio trasero. Colombia eligió el marco contrario: su embajador, Mauricio Gaona, dijo que la soberanía no puede ser «un escudo para la tiranía» y que interpretar el ataque como una vulneración de la Carta es ser «cómplice del silencio de miles de cubanos». China y Rusia, que pidieron la reunión, exigieron además el levantamiento del embargo.\nEl veto y lo que puede hacer el Consejo\nEl Consejo tiene quince miembros: cinco permanentes con veto y diez elegidos por turnos. Una condena necesita nueve votos y ningún veto. Con Estados Unidos dentro, la cuenta no sale. Lo que puede producir es una declaración de la presidencia, que no obliga a nadie, o el traslado a la Asamblea General, donde no hay veto pero tampoco decisiones vinculantes.\nPor eso el valor de la sesión no es jurídico, es político: queda grabado quién dijo qué. En una crisis que va a durar meses, eso se usa en cada capital.\nLa prueba que falta\nReuters publicó este martes que la inteligencia estadounidense, en sus hallazgos de los últimos meses sobre el programa de drones cubano, no indica que Cuba tenga capacidad para lanzar un ataque con drones contra Estados Unidos, y que su tecnología está desactualizada. Lo dicen dos funcionarios: no es un analista externo, es la inteligencia del país que lanzó los aviones.\nSobre esa base se mueven los aliados. El ministro de Exteriores británico, Ed Miliband, dijo que el Reino Unido no puede apoyar el ataque porque no ha visto la evidencia que lo justificaría en el derecho internacional, y confirmó que Londres no fue informada antes. Macron calificó el ataque de violación del derecho internacional. Brasil, Canadá y México pidieron respeto a la soberanía cubana.\nEn Washington, el líder de los demócratas en la Cámara, Hakeem Jeffries, confirmó que la semana que viene presentarán una resolución de poderes de guerra para prohibir las hostilidades. Alejandro de la Fuente, de Harvard, dijo a Reuters que «es muy difícil aceptar el argumento de que Cuba supone una amenaza militar» para un país «al borde del colapso» económico. Y la vía diplomática sigue abierta: Rubio hablará con altos cargos cubanos y Washington negocia con La Habana la salida ordenada de su personal.\nMadrid, el mismo día\nA mediodía el rey cerró la ronda de consultas y propuso a Feijóo como candidato a la investidura. Por la tarde, la presidenta del Congreso, Cayetana Álvarez de Toledo, convocó el debate para el 12 y el 13 de enero. Feijóo había pedido la semana del 11 al 15; se queda con dos días menos de margen y con la misma aritmética: 186 votos con Vox y UPN, diez por encima de la mayoría absoluta.\nEl mismo día en que la ONU discutía si el ataque se justificaba, el candidato que va a gobernar pidió contención, su socio aplaudió el bombardeo y el Gobierno en funciones siguió sin fijar posición pública. Cuando Feijóo sea presidente tendrá que sostener una posición sobre Cuba con un socio que celebra lo que él pide contener, y con una fecha de investidura ya en el calendario.\nQué observar\nSi el Consejo produce algo más que declaraciones, que es improbable con el veto en la mesa. Si la Casa Blanca publica el material que dice tener y si incluye especificaciones, no únicamente fotos. Si la resolución de poderes de guerra avanza o se queda en el trámite. Y si la negociación con La Habana produce algo visible: la salida del personal diplomático es el primer examen.\nEpisodios relacionados: El dron de 163 dólares, El bombardeo de La Habana y La oleada de ciberataques.\nFuentes y documentos\nDoce referencias comprobadas antes de la publicación. Las citas y los datos del texto remiten a ellas."
+   },
+   {
     "id": "2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo",
     "url": "episodios/2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo.html",
     "title": "Sánchez calla y Cuba espera a Feijóo",
@@ -1324,7 +1510,7 @@ window.RS_DATA = {
      },
      {
       "t": "p",
-      "v": "La fecha del debate no la fija el rey, ni el Gobierno, ni el candidato. La fija ella, y la Constitución no le pone plazo. El PP trabaja con el 11 y el 12 de enero y quiere llegar investido al Consejo Europeo del 21, donde se negocia el presupuesto de la UE para 2028-2034. Feijóo pidió el lunes contención ante una crisis que, si las cuentas salen, va a gestionar él."
+      "v": "La fecha del debate no la fija el rey, ni el Gobierno, ni el candidato. La fija ella, y la Constitución no le pone plazo. Ya hay fecha: el debate será el 12 y el 13 de enero. Feijóo quiere llegar investido al Consejo Europeo del 21, donde se negocia el presupuesto de la UE para 2028-2034. Feijóo pidió el lunes contención ante una crisis que, si las cuentas salen, va a gestionar él."
      },
      {
       "t": "h2",
@@ -1333,7 +1519,7 @@ window.RS_DATA = {
      },
      {
       "t": "p",
-      "v": "Si el PP aclara hoy si su socio apoya o no la posición que él defiende. Si el comunicado del rey llega con fecha o sin ella. Y si el primer Gobierno de Feijóo nace con una crisis abierta en el Caribe y una nota europea que no condena. La pregunta de ayer era quién gobierna. La de hoy es quién responde cuando hay que hablar."
+      "v": "Si el PP aclara hoy si su socio apoya o no la posición que él defiende. Si el pacto con Vox llega cerrado al 12 de enero. Y si el primer Gobierno de Feijóo nace con una crisis abierta en el Caribe y una nota europea que no condena. La pregunta de ayer era quién gobierna. La de hoy es quién responde cuando hay que hablar."
      },
      {
       "t": "h2",
@@ -1419,7 +1605,7 @@ window.RS_DATA = {
       "url": "https://efe.com/economia/2026-12-29/plan-recuperacion-cierra-definitivamente-cerca-99-000-millones-recibidos/"
      }
     ],
-    "text": "Sánchez calla y Cuba espera a Feijóo\nEstados Unidos bombardeó el lunes el puerto de La Habana. La UE firmó una nota de 26 países que no condena el ataque. El Gobierno en funciones lo rechaza pero no lo dice en público, y deja que sea Feijóo quien fije la posición de España. Hoy, a mediodía, el rey le encarga la investidura.\nDebate generado con inteligencia artificial.\nLos F-35 despegaron antes del amanecer del lunes y bombardearon el astillero naval y una instalación militar del puerto de La Habana. Donald Trump presentó la operación como un «ataque de precisión» contra un programa de misiles y drones que, dijo, era una amenaza directa para Estados Unidos. La agencia AP lo cuenta con una palabra que el comunicado no trae: sin pruebas. Miguel Díaz-Canel confirmó un herido y daños materiales, calificó el ataque de acto criminal y su Gobierno rompió las relaciones diplomáticas que le quedaban, ordenó salir a los diplomáticos estadounidenses y denunció una violación del derecho internacional. Es la mayor ruptura entre los dos países en décadas.\nTrump añadió después que no ha terminado con Cuba y que puede haber más ataques si sus dirigentes no aceptan sus exigencias. Rusia, China, Brasil y México condenaron la operación. El petróleo subió al abrir la sesión y cerró en baja, porque Cuba no es un productor relevante y porque el mercado mira estos días a Irán. El Brent terminó en 90,15 dólares, un 0,7% menos.\nQuién habla por España\nEl Gobierno español rechaza el ataque. Lo dijo el PSOE en una nota de condena que exigía al PP pronunciarse con claridad a favor de la legalidad internacional. Lo que no hizo Pedro Sánchez fue decirlo él. Fuentes del Ejecutivo citadas por El Español explican la razón: su Gobierno está en funciones y quien debe fijar la posición de España es el Gobierno de Feijóo, que según todas las previsiones estará constituido a mediados de enero.\nMientras tanto, el Ejecutivo activó la diplomacia y los servicios de inteligencia para proteger a los españoles, las aerolíneas y las empresas que siguen en la isla, y llamó al PP para pasarle información. La respuesta política la canalizó por el partido.\nFeijóo habló a las 14.14, por redes sociales, con un mensaje medido. Pidió contención y respeto al derecho internacional, en un aviso a Washington sin citarlo, y lo acompañó de una crítica al régimen cubano: «No tiene fuerza moral para invocarlo quien no garantiza los derechos fundamentales de los cubanos». Defendió una transición pacífica en la isla y dijo que estaba en contacto con el Gobierno para tener la máxima información posible. Mostró preocupación por la población civil y por los españoles residentes en el país.\nAbascal no esperó. Fue uno de los primeros líderes internacionales en respaldar el bombardeo, a primera hora de la tarde: «Debemos apoyar cualquier acción que limite la capacidad ofensiva del régimen contra otras naciones y contra su propio pueblo, y que ayude a devolver a los cubanos la libertad y la prosperidad, poniendo fin a esa dictadura criminal». Feijóo habló casi dos horas después y dijo lo contrario en el tono y en el fondo. El socio de investidura aplaudió lo que el candidato pidió contener.\nEuropa firma sin condenar\nLa UE tardó. Cuando habló, lo hizo con un comunicado de la alta representante Kaja Kallas que suscribieron 26 de los 27 Estados miembro. No había ni una palabra de condena. Había «preocupación por la acción militar contra Cuba», una petición de máxima contención a todas las partes, la exigencia de respetar el derecho internacional y la Carta de las Naciones Unidas, y el recordatorio de siempre sobre los presos políticos cubanos. Eslovaquia no firmó.\nEspaña sí. Ese es el dato que ordena toda la historia: el mismo país que en Bruselas firma una nota pidiendo contención es el que en Madrid no dice en público qué opina. Von der Leyen añadió el equilibrio de la casa, contención y crítica al régimen cubano en la misma frase. António Costa fue más lejos: «Cada vez que se vulnera el derecho internacional, el mundo se convierte en un lugar más peligroso». Kallas puso la duda donde duele: el uso de la fuerza plantea «serias dudas sobre su fundamento jurídico».\nLo llamativo es quién firmó. El País describe el consenso como inusual, porque incluye a la ultraderecha europea, Le Pen entre ellos. Abascal se alineó con Milei y con De la Espriella, no con sus socios de grupo en Bruselas. Vox es el único partido español que aplaudió el bombardeo, y eso lo deja solo también fuera de casa.\nEl precio, las empresas y los 180.000\nEl canal económico de esta crisis no es el barril. Es la gente y son las empresas. En Cuba hay más de 180.000 españoles inscritos en el registro consular, según los datos de Exteriores que cita Europa Press. La embajada y el consulado suspendieron el lunes todos los trámites y citas y los reanudan este martes, con aviso de que quien tenía cita el lunes no acuda sin una nueva.\nDe las empresas queda poco. El Economista calcula que unas 150 compañías españolas mantienen algún tipo de actividad en la isla, después de que las grandes cadenas hoteleras se hayan replegado en los últimos años. Resisten Air Europa, que llegó a volar cuatro veces por semana y proyectaba un vuelo diario desde abril, y que suspendió sus vuelos el lunes y el martes; y Sabadell, la única gran entidad española con presencia, a través de una oficina de representación en Miramar y una sociedad al 50% con el Banco Internacional de Comercio. Para esas dos, el ataque no es geopolítica: es la pregunta de si mañana pueden operar.\nEl encargo de hoy\nA las diez entra Abascal en la Zarzuela. A las once, Francina Armengol, que va como presidenta de la gestora y no como secretaria general. A las doce, Feijóo. Con esa reunión termina la ronda de consultas y el rey recibe a la presidenta del Congreso, Cayetana Álvarez de Toledo, para comunicarle el nombre del candidato. Será Feijóo.\nLa fecha del debate no la fija el rey, ni el Gobierno, ni el candidato. La fija ella, y la Constitución no le pone plazo. El PP trabaja con el 11 y el 12 de enero y quiere llegar investido al Consejo Europeo del 21, donde se negocia el presupuesto de la UE para 2028-2034. Feijóo pidió el lunes contención ante una crisis que, si las cuentas salen, va a gestionar él.\nQué observar\nSi el PP aclara hoy si su socio apoya o no la posición que él defiende. Si el comunicado del rey llega con fecha o sin ella. Y si el primer Gobierno de Feijóo nace con una crisis abierta en el Caribe y una nota europea que no condena. La pregunta de ayer era quién gobierna. La de hoy es quién responde cuando hay que hablar.\nFuentes y documentos\nDoce referencias comprobadas antes de la publicación. Las citas y los datos del texto remiten a ellas."
+    "text": "Sánchez calla y Cuba espera a Feijóo\nEstados Unidos bombardeó el lunes el puerto de La Habana. La UE firmó una nota de 26 países que no condena el ataque. El Gobierno en funciones lo rechaza pero no lo dice en público, y deja que sea Feijóo quien fije la posición de España. Hoy, a mediodía, el rey le encarga la investidura.\nDebate generado con inteligencia artificial.\nLos F-35 despegaron antes del amanecer del lunes y bombardearon el astillero naval y una instalación militar del puerto de La Habana. Donald Trump presentó la operación como un «ataque de precisión» contra un programa de misiles y drones que, dijo, era una amenaza directa para Estados Unidos. La agencia AP lo cuenta con una palabra que el comunicado no trae: sin pruebas. Miguel Díaz-Canel confirmó un herido y daños materiales, calificó el ataque de acto criminal y su Gobierno rompió las relaciones diplomáticas que le quedaban, ordenó salir a los diplomáticos estadounidenses y denunció una violación del derecho internacional. Es la mayor ruptura entre los dos países en décadas.\nTrump añadió después que no ha terminado con Cuba y que puede haber más ataques si sus dirigentes no aceptan sus exigencias. Rusia, China, Brasil y México condenaron la operación. El petróleo subió al abrir la sesión y cerró en baja, porque Cuba no es un productor relevante y porque el mercado mira estos días a Irán. El Brent terminó en 90,15 dólares, un 0,7% menos.\nQuién habla por España\nEl Gobierno español rechaza el ataque. Lo dijo el PSOE en una nota de condena que exigía al PP pronunciarse con claridad a favor de la legalidad internacional. Lo que no hizo Pedro Sánchez fue decirlo él. Fuentes del Ejecutivo citadas por El Español explican la razón: su Gobierno está en funciones y quien debe fijar la posición de España es el Gobierno de Feijóo, que según todas las previsiones estará constituido a mediados de enero.\nMientras tanto, el Ejecutivo activó la diplomacia y los servicios de inteligencia para proteger a los españoles, las aerolíneas y las empresas que siguen en la isla, y llamó al PP para pasarle información. La respuesta política la canalizó por el partido.\nFeijóo habló a las 14.14, por redes sociales, con un mensaje medido. Pidió contención y respeto al derecho internacional, en un aviso a Washington sin citarlo, y lo acompañó de una crítica al régimen cubano: «No tiene fuerza moral para invocarlo quien no garantiza los derechos fundamentales de los cubanos». Defendió una transición pacífica en la isla y dijo que estaba en contacto con el Gobierno para tener la máxima información posible. Mostró preocupación por la población civil y por los españoles residentes en el país.\nAbascal no esperó. Fue uno de los primeros líderes internacionales en respaldar el bombardeo, a primera hora de la tarde: «Debemos apoyar cualquier acción que limite la capacidad ofensiva del régimen contra otras naciones y contra su propio pueblo, y que ayude a devolver a los cubanos la libertad y la prosperidad, poniendo fin a esa dictadura criminal». Feijóo habló casi dos horas después y dijo lo contrario en el tono y en el fondo. El socio de investidura aplaudió lo que el candidato pidió contener.\nEuropa firma sin condenar\nLa UE tardó. Cuando habló, lo hizo con un comunicado de la alta representante Kaja Kallas que suscribieron 26 de los 27 Estados miembro. No había ni una palabra de condena. Había «preocupación por la acción militar contra Cuba», una petición de máxima contención a todas las partes, la exigencia de respetar el derecho internacional y la Carta de las Naciones Unidas, y el recordatorio de siempre sobre los presos políticos cubanos. Eslovaquia no firmó.\nEspaña sí. Ese es el dato que ordena toda la historia: el mismo país que en Bruselas firma una nota pidiendo contención es el que en Madrid no dice en público qué opina. Von der Leyen añadió el equilibrio de la casa, contención y crítica al régimen cubano en la misma frase. António Costa fue más lejos: «Cada vez que se vulnera el derecho internacional, el mundo se convierte en un lugar más peligroso». Kallas puso la duda donde duele: el uso de la fuerza plantea «serias dudas sobre su fundamento jurídico».\nLo llamativo es quién firmó. El País describe el consenso como inusual, porque incluye a la ultraderecha europea, Le Pen entre ellos. Abascal se alineó con Milei y con De la Espriella, no con sus socios de grupo en Bruselas. Vox es el único partido español que aplaudió el bombardeo, y eso lo deja solo también fuera de casa.\nEl precio, las empresas y los 180.000\nEl canal económico de esta crisis no es el barril. Es la gente y son las empresas. En Cuba hay más de 180.000 españoles inscritos en el registro consular, según los datos de Exteriores que cita Europa Press. La embajada y el consulado suspendieron el lunes todos los trámites y citas y los reanudan este martes, con aviso de que quien tenía cita el lunes no acuda sin una nueva.\nDe las empresas queda poco. El Economista calcula que unas 150 compañías españolas mantienen algún tipo de actividad en la isla, después de que las grandes cadenas hoteleras se hayan replegado en los últimos años. Resisten Air Europa, que llegó a volar cuatro veces por semana y proyectaba un vuelo diario desde abril, y que suspendió sus vuelos el lunes y el martes; y Sabadell, la única gran entidad española con presencia, a través de una oficina de representación en Miramar y una sociedad al 50% con el Banco Internacional de Comercio. Para esas dos, el ataque no es geopolítica: es la pregunta de si mañana pueden operar.\nEl encargo de hoy\nA las diez entra Abascal en la Zarzuela. A las once, Francina Armengol, que va como presidenta de la gestora y no como secretaria general. A las doce, Feijóo. Con esa reunión termina la ronda de consultas y el rey recibe a la presidenta del Congreso, Cayetana Álvarez de Toledo, para comunicarle el nombre del candidato. Será Feijóo.\nLa fecha del debate no la fija el rey, ni el Gobierno, ni el candidato. La fija ella, y la Constitución no le pone plazo. Ya hay fecha: el debate será el 12 y el 13 de enero. Feijóo quiere llegar investido al Consejo Europeo del 21, donde se negocia el presupuesto de la UE para 2028-2034. Feijóo pidió el lunes contención ante una crisis que, si las cuentas salen, va a gestionar él.\nQué observar\nSi el PP aclara hoy si su socio apoya o no la posición que él defiende. Si el pacto con Vox llega cerrado al 12 de enero. Y si el primer Gobierno de Feijóo nace con una crisis abierta en el Caribe y una nota europea que no condena. La pregunta de ayer era quién gobierna. La de hoy es quién responde cuando hay que hablar.\nFuentes y documentos\nDoce referencias comprobadas antes de la publicación. Las citas y los datos del texto remiten a ellas."
    },
    {
     "id": "ceuta-migracion-arma-geopolitica",
@@ -1676,6 +1862,20 @@ window.RS_DATA = {
     "url": "episodios/2026-12-29-el-dron-de-163-dolares.html",
     "summary": "El aparato que Estados Unidos mostró como prueba de la amenaza cubana es, según varios especialistas, un ala fija de hobby que se compra por internet y que con su ficha de fábrica no llega a Florida. Qué está confirmado, qué no, y por qué Guantánamo no es Florida.",
     "sources": 16
+   },
+   {
+    "id": "investigation.2026-12-29-la-onu-el-veto-y-la-prueba-que-falta",
+    "type": "investigation",
+    "name": "La ONU, el veto y la prueba que falta",
+    "date": "2026-12-29",
+    "topics": [
+     "Neweekers Podcast",
+     "Cuba",
+     "ONU"
+    ],
+    "url": "episodios/2026-12-29-la-onu-el-veto-y-la-prueba-que-falta.html",
+    "summary": "El Consejo de Seguridad se reunió de emergencia para discutir el bombardeo de La Habana. Guterres lo llamó violación del derecho internacional, Cuba habló de disposición combativa y Estados Unidos volvió a enseñar las fotos. La inteligencia estadounidense, mientras tanto, no ve la capacidad que se atribuye a la isla.",
+    "sources": 12
    },
    {
     "id": "investigation.2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo",
@@ -2007,6 +2207,54 @@ window.RS_DATA = {
     "page": "episodios/2026-12-29-el-dron-de-163-dolares.html",
     "anchor": "#fuentes",
     "description": "Sección de la investigación «El dron de 163 dólares»."
+   },
+   {
+    "id": "section.2026-12-29-la-onu-el-veto-y-la-prueba-que-falta.sesion",
+    "type": "section",
+    "name": "La sesión: tres horas y una frase",
+    "page": "episodios/2026-12-29-la-onu-el-veto-y-la-prueba-que-falta.html",
+    "anchor": "#sesion",
+    "description": "Sección de la investigación «La ONU, el veto y la prueba que falta»."
+   },
+   {
+    "id": "section.2026-12-29-la-onu-el-veto-y-la-prueba-que-falta.veto",
+    "type": "section",
+    "name": "El veto y lo que puede hacer el Consejo",
+    "page": "episodios/2026-12-29-la-onu-el-veto-y-la-prueba-que-falta.html",
+    "anchor": "#veto",
+    "description": "Sección de la investigación «La ONU, el veto y la prueba que falta»."
+   },
+   {
+    "id": "section.2026-12-29-la-onu-el-veto-y-la-prueba-que-falta.prueba",
+    "type": "section",
+    "name": "La prueba que falta",
+    "page": "episodios/2026-12-29-la-onu-el-veto-y-la-prueba-que-falta.html",
+    "anchor": "#prueba",
+    "description": "Sección de la investigación «La ONU, el veto y la prueba que falta»."
+   },
+   {
+    "id": "section.2026-12-29-la-onu-el-veto-y-la-prueba-que-falta.espana",
+    "type": "section",
+    "name": "Madrid, el mismo día",
+    "page": "episodios/2026-12-29-la-onu-el-veto-y-la-prueba-que-falta.html",
+    "anchor": "#espana",
+    "description": "Sección de la investigación «La ONU, el veto y la prueba que falta»."
+   },
+   {
+    "id": "section.2026-12-29-la-onu-el-veto-y-la-prueba-que-falta.observar",
+    "type": "section",
+    "name": "Qué observar",
+    "page": "episodios/2026-12-29-la-onu-el-veto-y-la-prueba-que-falta.html",
+    "anchor": "#observar",
+    "description": "Sección de la investigación «La ONU, el veto y la prueba que falta»."
+   },
+   {
+    "id": "section.2026-12-29-la-onu-el-veto-y-la-prueba-que-falta.fuentes",
+    "type": "section",
+    "name": "Fuentes y documentos",
+    "page": "episodios/2026-12-29-la-onu-el-veto-y-la-prueba-que-falta.html",
+    "anchor": "#fuentes",
+    "description": "Sección de la investigación «La ONU, el veto y la prueba que falta»."
    },
    {
     "id": "section.2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo.quien-habla",
