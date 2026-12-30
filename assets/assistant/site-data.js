@@ -1610,6 +1610,109 @@ window.RS_DATA = {
     "text": "Sánchez calla y Cuba espera a Feijóo\nEstados Unidos bombardeó el lunes el puerto de La Habana. La UE firmó una nota de 26 países que no condena el ataque. El Gobierno en funciones lo rechaza pero no lo dice en público, y deja que sea Feijóo quien fije la posición de España. Hoy, a mediodía, el rey le encarga la investidura.\nDebate generado con inteligencia artificial.\nLos F-35 despegaron antes del amanecer del lunes y bombardearon el astillero naval y una instalación militar del puerto de La Habana. Donald Trump presentó la operación como un «ataque de precisión» contra un programa de misiles y drones que, dijo, era una amenaza directa para Estados Unidos. La agencia AP lo cuenta con una palabra que el comunicado no trae: sin pruebas. Miguel Díaz-Canel confirmó un herido y daños materiales, calificó el ataque de acto criminal y su Gobierno rompió las relaciones diplomáticas que le quedaban, ordenó salir a los diplomáticos estadounidenses y denunció una violación del derecho internacional. Es la mayor ruptura entre los dos países en décadas.\nTrump añadió después que no ha terminado con Cuba y que puede haber más ataques si sus dirigentes no aceptan sus exigencias. Rusia, China, Brasil y México condenaron la operación. El petróleo subió al abrir la sesión y cerró en baja, porque Cuba no es un productor relevante y porque el mercado mira estos días a Irán. El Brent terminó en 90,15 dólares, un 0,7% menos.\nQuién habla por España\nEl Gobierno español rechaza el ataque. Lo dijo el PSOE en una nota de condena que exigía al PP pronunciarse con claridad a favor de la legalidad internacional. Lo que no hizo Pedro Sánchez fue decirlo él. Fuentes del Ejecutivo citadas por El Español explican la razón: su Gobierno está en funciones y quien debe fijar la posición de España es el Gobierno de Feijóo, que según todas las previsiones estará constituido a mediados de enero.\nMientras tanto, el Ejecutivo activó la diplomacia y los servicios de inteligencia para proteger a los españoles, las aerolíneas y las empresas que siguen en la isla, y llamó al PP para pasarle información. La respuesta política la canalizó por el partido.\nFeijóo habló a las 14.14, por redes sociales, con un mensaje medido. Pidió contención y respeto al derecho internacional, en un aviso a Washington sin citarlo, y lo acompañó de una crítica al régimen cubano: «No tiene fuerza moral para invocarlo quien no garantiza los derechos fundamentales de los cubanos». Defendió una transición pacífica en la isla y dijo que estaba en contacto con el Gobierno para tener la máxima información posible. Mostró preocupación por la población civil y por los españoles residentes en el país.\nAbascal no esperó. Fue uno de los primeros líderes internacionales en respaldar el bombardeo, a primera hora de la tarde: «Debemos apoyar cualquier acción que limite la capacidad ofensiva del régimen contra otras naciones y contra su propio pueblo, y que ayude a devolver a los cubanos la libertad y la prosperidad, poniendo fin a esa dictadura criminal». Feijóo habló casi dos horas después y dijo lo contrario en el tono y en el fondo. El socio de investidura aplaudió lo que el candidato pidió contener.\nEuropa firma sin condenar\nLa UE tardó. Cuando habló, lo hizo con un comunicado de la alta representante Kaja Kallas que suscribieron 26 de los 27 Estados miembro. No había ni una palabra de condena. Había «preocupación por la acción militar contra Cuba», una petición de máxima contención a todas las partes, la exigencia de respetar el derecho internacional y la Carta de las Naciones Unidas, y el recordatorio de siempre sobre los presos políticos cubanos. Eslovaquia no firmó.\nEspaña sí. Ese es el dato que ordena toda la historia: el mismo país que en Bruselas firma una nota pidiendo contención es el que en Madrid no dice en público qué opina. Von der Leyen añadió el equilibrio de la casa, contención y crítica al régimen cubano en la misma frase. António Costa fue más lejos: «Cada vez que se vulnera el derecho internacional, el mundo se convierte en un lugar más peligroso». Kallas puso la duda donde duele: el uso de la fuerza plantea «serias dudas sobre su fundamento jurídico».\nLo llamativo es quién firmó. El País describe el consenso como inusual, porque incluye a la ultraderecha europea, Le Pen entre ellos. Abascal se alineó con Milei y con De la Espriella, no con sus socios de grupo en Bruselas. Vox es el único partido español que aplaudió el bombardeo, y eso lo deja solo también fuera de casa.\nEl precio, las empresas y los 180.000\nEl canal económico de esta crisis no es el barril. Es la gente y son las empresas. En Cuba hay más de 180.000 españoles inscritos en el registro consular, según los datos de Exteriores que cita Europa Press. La embajada y el consulado suspendieron el lunes todos los trámites y citas y los reanudan este martes, con aviso de que quien tenía cita el lunes no acuda sin una nueva.\nDe las empresas queda poco. El Economista calcula que unas 150 compañías españolas mantienen algún tipo de actividad en la isla, después de que las grandes cadenas hoteleras se hayan replegado en los últimos años. Resisten Air Europa, que llegó a volar cuatro veces por semana y proyectaba un vuelo diario desde abril, y que suspendió sus vuelos el lunes y el martes; y Sabadell, la única gran entidad española con presencia, a través de una oficina de representación en Miramar y una sociedad al 50% con el Banco Internacional de Comercio. Para esas dos, el ataque no es geopolítica: es la pregunta de si mañana pueden operar.\nEl encargo de hoy\nA las diez entra Abascal en la Zarzuela. A las once, Francina Armengol, que va como presidenta de la gestora y no como secretaria general. A las doce, Feijóo. Con esa reunión termina la ronda de consultas y el rey recibe a la presidenta del Congreso, Cayetana Álvarez de Toledo, para comunicarle el nombre del candidato. Será Feijóo.\nLa fecha del debate no la fija el rey, ni el Gobierno, ni el candidato. La fija ella, y la Constitución no le pone plazo. Ya hay fecha: el debate será el 12 y el 13 de enero. Feijóo quiere llegar investido al Consejo Europeo del 21, donde se negocia el presupuesto de la UE para 2028-2034. Feijóo pidió el lunes contención ante una crisis que, si las cuentas salen, va a gestionar él.\nQué observar\nSi el PP aclara hoy si su socio apoya o no la posición que él defiende. Si el pacto con Vox llega cerrado al 12 de enero. Y si el primer Gobierno de Feijóo nace con una crisis abierta en el Caribe y una nota europea que no condena. La pregunta de ayer era quién gobierna. La de hoy es quién responde cuando hay que hablar.\nFuentes y documentos\nDoce referencias comprobadas antes de la publicación. Las citas y los datos del texto remiten a ellas."
    },
    {
+    "id": "2026-12-30-el-si-de-abascal-y-el-precio-del-pacto",
+    "url": "episodios/2026-12-30-el-si-de-abascal-y-el-precio-del-pacto.html",
+    "title": "El sí de Abascal y el precio del pacto",
+    "kicker": [
+     "Neweekers Podcast",
+     "España",
+     "Investidura"
+    ],
+    "date": "30 dic 2026",
+    "dateIso": "2026-12-30",
+    "summary": "Feijóo tiene los votos para ser presidente el 13 de enero y todavía no tiene el acuerdo con Vox. Lo que se negocia estos días: entrar en el Gobierno, sostenerlo desde fuera o negociar ley a ley.",
+    "duration": "9 min",
+    "audio": {
+     "url": "https://go.ivoox.com/rf/186080198"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "v": "Debate generado con inteligencia artificial."
+     },
+     {
+      "t": "p",
+      "v": "La aritmética está cerrada desde el 29 de noviembre. El PP tiene 132 diputados, Vox 52 y UPN dos: 186, diez por encima de la mayoría absoluta. Con esa cuenta, la votación del 13 de enero basta y no hace falta la segunda vuelta del 15. La presidenta del Congreso, Cayetana Álvarez de Toledo, fijó el calendario el martes por la tarde. Feijóo había pedido la semana del 11 al 15 y se queda con dos días menos de margen."
+     },
+     {
+      "t": "p",
+      "v": "El martes, tras la ronda de consultas, Santiago Abascal confirmó el sí de sus 52 diputados con una frase que su partido repite desde entonces: votarán a favor «aunque me lance adoquines a la cabeza el día del debate». El motivo que dio sostiene toda la negociación: España votó para echar a Sánchez de la Moncloa. Lo que no dijo es qué papel quiere para Vox después del 13 de enero."
+     },
+     {
+      "t": "h2",
+      "v": "El Gobierno que falta",
+      "id": "gobierno"
+     },
+     {
+      "t": "p",
+      "v": "Feijóo mantiene que su prioridad es la coalición. «La entrada de Vox en el Gobierno es mi prioridad», dijo el martes, y describió las conversaciones como «progresando adecuadamente». En Vox hablan de contactos discretos durante las Navidades y de ningún obstáculo a la vista. Los dos partidos negocian desde hace un mes y no han firmado nada."
+     },
+     {
+      "t": "p",
+      "v": "Hay tres salidas posibles y ninguna está descartada. Vox entra en el Gobierno, con vicepresidencias y consejerías. Vox no entra y firma un acuerdo programático que sostiene al Ejecutivo desde fuera. O no hay acuerdo y cada ley se negocia por separado durante la legislatura. En el partido de Abascal conviven las dos primeras: un dirigente avisa de que no quieren «ministros arrinconados como los de Sumar» y otro defiende que «se controla mejor desde fuera»."
+     },
+     {
+      "t": "h2",
+      "v": "El precedente de las comunidades",
+      "id": "comunidades"
+     },
+     {
+      "t": "p",
+      "v": "Lo que ya firmaron sirve de borrador. La primera coalición llegó en 2022 en Castilla y León, y después Extremadura, Aragón, la Comunidad Valenciana y Murcia. En 2024 Vox se salió de todos esos gobiernos por el reparto de 347 menores migrantes no acompañados procedentes de Canarias y Ceuta. Dejó al PP al frente de cinco comunidades sin mayoría; en Extremadura y Aragón hubo elecciones anticipadas y, después, nuevas coaliciones."
+     },
+     {
+      "t": "p",
+      "v": "Los cuatro documentos programáticos coinciden en el rechazo a un nuevo reparto de menores, en el principio de «prioridad nacional» (que el gasto público vaya primero a quien tenga arraigo «real, duradero y verificable»), en la prohibición del burka y el nicab en espacios públicos, en el rechazo al Pacto Verde europeo y al acuerdo con Mercosur, y en consejerías de nueva creación, algunas de Desregulación. Es el catálogo del que saldrá lo que se firme en Madrid, con más o menos alcance."
+     },
+     {
+      "t": "h2",
+      "v": "El reloj de enero",
+      "id": "enero"
+     },
+     {
+      "t": "p",
+      "v": "Feijóo quiere llegar al Consejo Europeo del 21 de enero investido, con el Consejo de Ministros nombrado y con el acuerdo cerrado. Ese día se aprueba el marco presupuestario de la Unión para los próximos siete años, el que reparte fondos de agricultura, cohesión e inversión. Llegar sin Gobierno y sin pacto significa negociar ese dinero con un socio que puede condicionar cada voto en el Congreso. Gobernar con 186 justos tiene ese precio: cada ley y cada presupuesto pasan por los 52 de Vox."
+     },
+     {
+      "t": "h2",
+      "v": "La grieta que ya se ve",
+      "id": "grieta"
+     },
+     {
+      "t": "p",
+      "v": "La primera discrepancia pública no ha sido económica. Abascal celebró el ataque de Estados Unidos a Cuba con el argumento de que cualquier cosa que acerque a la «tiranía» cubana a su final es una buena noticia. Feijóo pidió respeto al derecho internacional y una transición democrática, y añadió que no cree en acciones unilaterales que no se hablen antes con la comunidad internacional, aunque la situación de Cuba «no aguanta más». Fuentes de Vox reconocen una comunicación entre ambos el lunes para hablar del asunto."
+     },
+     {
+      "t": "p",
+      "v": "Abascal añadió una condición que suena a programa: convendría que una mayoría parlamentaria compartiera una política internacional, y quiere «garantías» de que habrá «un solo Gobierno y no dos». Feijóo respondió que no hay contradicción y que no cambiará de opinión porque Vox haya dado el sí. La pregunta que queda es qué significa estabilidad cuando el socio vota sí y discute la política exterior la misma semana."
+     },
+     {
+      "t": "h2",
+      "v": "Qué observar",
+      "id": "observar"
+     },
+     {
+      "t": "p",
+      "v": "Si antes del 12 de enero hay un documento firmado y si lleva números, no solo principios. Si Vox entra con vicepresidencias y con qué consejerías. Quién se sienta en el Consejo de Ministros que Feijóo quiere tener antes del 21 de enero. Y si el PP acepta el principio de prioridad nacional tal cual, porque no es una declaración de intenciones: es un criterio para repartir dinero público."
+     },
+     {
+      "t": "p",
+      "v": "Episodios relacionados: La ONU, el veto y la prueba que falta y Sánchez calla y Cuba espera a Feijóo."
+     },
+     {
+      "t": "h2",
+      "v": "Fuentes y documentos",
+      "id": "fuentes"
+     },
+     {
+      "t": "p",
+      "v": "Once referencias comprobadas antes de la publicación. Las citas y los datos del texto remiten a ellas."
+     }
+    ],
+    "sources": [],
+    "text": "El sí de Abascal y el precio del pacto\nFeijóo tiene los votos para ser presidente el 13 de enero y todavía no tiene el acuerdo con Vox. Lo que se negocia estos días: entrar en el Gobierno, sostenerlo desde fuera o negociar ley a ley.\nDebate generado con inteligencia artificial.\nLa aritmética está cerrada desde el 29 de noviembre. El PP tiene 132 diputados, Vox 52 y UPN dos: 186, diez por encima de la mayoría absoluta. Con esa cuenta, la votación del 13 de enero basta y no hace falta la segunda vuelta del 15. La presidenta del Congreso, Cayetana Álvarez de Toledo, fijó el calendario el martes por la tarde. Feijóo había pedido la semana del 11 al 15 y se queda con dos días menos de margen.\nEl martes, tras la ronda de consultas, Santiago Abascal confirmó el sí de sus 52 diputados con una frase que su partido repite desde entonces: votarán a favor «aunque me lance adoquines a la cabeza el día del debate». El motivo que dio sostiene toda la negociación: España votó para echar a Sánchez de la Moncloa. Lo que no dijo es qué papel quiere para Vox después del 13 de enero.\nEl Gobierno que falta\nFeijóo mantiene que su prioridad es la coalición. «La entrada de Vox en el Gobierno es mi prioridad», dijo el martes, y describió las conversaciones como «progresando adecuadamente». En Vox hablan de contactos discretos durante las Navidades y de ningún obstáculo a la vista. Los dos partidos negocian desde hace un mes y no han firmado nada.\nHay tres salidas posibles y ninguna está descartada. Vox entra en el Gobierno, con vicepresidencias y consejerías. Vox no entra y firma un acuerdo programático que sostiene al Ejecutivo desde fuera. O no hay acuerdo y cada ley se negocia por separado durante la legislatura. En el partido de Abascal conviven las dos primeras: un dirigente avisa de que no quieren «ministros arrinconados como los de Sumar» y otro defiende que «se controla mejor desde fuera».\nEl precedente de las comunidades\nLo que ya firmaron sirve de borrador. La primera coalición llegó en 2022 en Castilla y León, y después Extremadura, Aragón, la Comunidad Valenciana y Murcia. En 2024 Vox se salió de todos esos gobiernos por el reparto de 347 menores migrantes no acompañados procedentes de Canarias y Ceuta. Dejó al PP al frente de cinco comunidades sin mayoría; en Extremadura y Aragón hubo elecciones anticipadas y, después, nuevas coaliciones.\nLos cuatro documentos programáticos coinciden en el rechazo a un nuevo reparto de menores, en el principio de «prioridad nacional» (que el gasto público vaya primero a quien tenga arraigo «real, duradero y verificable»), en la prohibición del burka y el nicab en espacios públicos, en el rechazo al Pacto Verde europeo y al acuerdo con Mercosur, y en consejerías de nueva creación, algunas de Desregulación. Es el catálogo del que saldrá lo que se firme en Madrid, con más o menos alcance.\nEl reloj de enero\nFeijóo quiere llegar al Consejo Europeo del 21 de enero investido, con el Consejo de Ministros nombrado y con el acuerdo cerrado. Ese día se aprueba el marco presupuestario de la Unión para los próximos siete años, el que reparte fondos de agricultura, cohesión e inversión. Llegar sin Gobierno y sin pacto significa negociar ese dinero con un socio que puede condicionar cada voto en el Congreso. Gobernar con 186 justos tiene ese precio: cada ley y cada presupuesto pasan por los 52 de Vox.\nLa grieta que ya se ve\nLa primera discrepancia pública no ha sido económica. Abascal celebró el ataque de Estados Unidos a Cuba con el argumento de que cualquier cosa que acerque a la «tiranía» cubana a su final es una buena noticia. Feijóo pidió respeto al derecho internacional y una transición democrática, y añadió que no cree en acciones unilaterales que no se hablen antes con la comunidad internacional, aunque la situación de Cuba «no aguanta más». Fuentes de Vox reconocen una comunicación entre ambos el lunes para hablar del asunto.\nAbascal añadió una condición que suena a programa: convendría que una mayoría parlamentaria compartiera una política internacional, y quiere «garantías» de que habrá «un solo Gobierno y no dos». Feijóo respondió que no hay contradicción y que no cambiará de opinión porque Vox haya dado el sí. La pregunta que queda es qué significa estabilidad cuando el socio vota sí y discute la política exterior la misma semana.\nQué observar\nSi antes del 12 de enero hay un documento firmado y si lleva números, no solo principios. Si Vox entra con vicepresidencias y con qué consejerías. Quién se sienta en el Consejo de Ministros que Feijóo quiere tener antes del 21 de enero. Y si el PP acepta el principio de prioridad nacional tal cual, porque no es una declaración de intenciones: es un criterio para repartir dinero público.\nEpisodios relacionados: La ONU, el veto y la prueba que falta y Sánchez calla y Cuba espera a Feijóo.\nFuentes y documentos\nOnce referencias comprobadas antes de la publicación. Las citas y los datos del texto remiten a ellas."
+   },
+   {
     "id": "ceuta-migracion-arma-geopolitica",
     "url": "episodios/ceuta-migracion-arma-geopolitica.html",
     "title": "Ceuta: ¿Migración o arma geopolítica?",
@@ -1893,6 +1996,20 @@ window.RS_DATA = {
     "url": "episodios/2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo.html",
     "summary": "Estados Unidos bombardeó el lunes el puerto de La Habana. La UE firmó una nota de 26 países que no condena el ataque. El Gobierno en funciones lo rechaza pero no lo dice en público, y deja que sea Feijóo quien fije la posición de España. Hoy, a mediodía, el rey le encarga la investidura.",
     "sources": 12
+   },
+   {
+    "id": "investigation.2026-12-30-el-si-de-abascal-y-el-precio-del-pacto",
+    "type": "investigation",
+    "name": "El sí de Abascal y el precio del pacto",
+    "date": "2026-12-30",
+    "topics": [
+     "Neweekers Podcast",
+     "España",
+     "Investidura"
+    ],
+    "url": "episodios/2026-12-30-el-si-de-abascal-y-el-precio-del-pacto.html",
+    "summary": "Feijóo tiene los votos para ser presidente el 13 de enero y todavía no tiene el acuerdo con Vox. Lo que se negocia estos días: entrar en el Gobierno, sostenerlo desde fuera o negociar ley a ley.",
+    "sources": 0
    },
    {
     "id": "investigation.ceuta-migracion-arma-geopolitica",
@@ -2305,6 +2422,54 @@ window.RS_DATA = {
     "page": "episodios/2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo.html",
     "anchor": "#fuentes",
     "description": "Sección de la investigación «Sánchez calla y Cuba espera a Feijóo»."
+   },
+   {
+    "id": "section.2026-12-30-el-si-de-abascal-y-el-precio-del-pacto.gobierno",
+    "type": "section",
+    "name": "El Gobierno que falta",
+    "page": "episodios/2026-12-30-el-si-de-abascal-y-el-precio-del-pacto.html",
+    "anchor": "#gobierno",
+    "description": "Sección de la investigación «El sí de Abascal y el precio del pacto»."
+   },
+   {
+    "id": "section.2026-12-30-el-si-de-abascal-y-el-precio-del-pacto.comunidades",
+    "type": "section",
+    "name": "El precedente de las comunidades",
+    "page": "episodios/2026-12-30-el-si-de-abascal-y-el-precio-del-pacto.html",
+    "anchor": "#comunidades",
+    "description": "Sección de la investigación «El sí de Abascal y el precio del pacto»."
+   },
+   {
+    "id": "section.2026-12-30-el-si-de-abascal-y-el-precio-del-pacto.enero",
+    "type": "section",
+    "name": "El reloj de enero",
+    "page": "episodios/2026-12-30-el-si-de-abascal-y-el-precio-del-pacto.html",
+    "anchor": "#enero",
+    "description": "Sección de la investigación «El sí de Abascal y el precio del pacto»."
+   },
+   {
+    "id": "section.2026-12-30-el-si-de-abascal-y-el-precio-del-pacto.grieta",
+    "type": "section",
+    "name": "La grieta que ya se ve",
+    "page": "episodios/2026-12-30-el-si-de-abascal-y-el-precio-del-pacto.html",
+    "anchor": "#grieta",
+    "description": "Sección de la investigación «El sí de Abascal y el precio del pacto»."
+   },
+   {
+    "id": "section.2026-12-30-el-si-de-abascal-y-el-precio-del-pacto.observar",
+    "type": "section",
+    "name": "Qué observar",
+    "page": "episodios/2026-12-30-el-si-de-abascal-y-el-precio-del-pacto.html",
+    "anchor": "#observar",
+    "description": "Sección de la investigación «El sí de Abascal y el precio del pacto»."
+   },
+   {
+    "id": "section.2026-12-30-el-si-de-abascal-y-el-precio-del-pacto.fuentes",
+    "type": "section",
+    "name": "Fuentes y documentos",
+    "page": "episodios/2026-12-30-el-si-de-abascal-y-el-precio-del-pacto.html",
+    "anchor": "#fuentes",
+    "description": "Sección de la investigación «El sí de Abascal y el precio del pacto»."
    },
    {
     "id": "section.ceuta-migracion-arma-geopolitica.contexto",
