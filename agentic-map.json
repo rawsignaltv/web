@@ -140,6 +140,20 @@
    "sources": 12
   },
   {
+   "id": "investigation.2026-12-30-el-si-de-abascal-y-el-precio-del-pacto",
+   "type": "investigation",
+   "name": "El sí de Abascal y el precio del pacto",
+   "date": "2026-12-30",
+   "topics": [
+    "Neweekers Podcast",
+    "España",
+    "Investidura"
+   ],
+   "url": "episodios/2026-12-30-el-si-de-abascal-y-el-precio-del-pacto.html",
+   "summary": "Feijóo tiene los votos para ser presidente el 13 de enero y todavía no tiene el acuerdo con Vox. Lo que se negocia estos días: entrar en el Gobierno, sostenerlo desde fuera o negociar ley a ley.",
+   "sources": 0
+  },
+  {
    "id": "investigation.ceuta-migracion-arma-geopolitica",
    "type": "investigation",
    "name": "Ceuta: ¿Migración o arma geopolítica?",
@@ -550,6 +564,54 @@
    "page": "episodios/2026-12-29-sanchez-calla-y-cuba-espera-a-feijoo.html",
    "anchor": "#fuentes",
    "description": "Sección de la investigación «Sánchez calla y Cuba espera a Feijóo»."
+  },
+  {
+   "id": "section.2026-12-30-el-si-de-abascal-y-el-precio-del-pacto.gobierno",
+   "type": "section",
+   "name": "El Gobierno que falta",
+   "page": "episodios/2026-12-30-el-si-de-abascal-y-el-precio-del-pacto.html",
+   "anchor": "#gobierno",
+   "description": "Sección de la investigación «El sí de Abascal y el precio del pacto»."
+  },
+  {
+   "id": "section.2026-12-30-el-si-de-abascal-y-el-precio-del-pacto.comunidades",
+   "type": "section",
+   "name": "El precedente de las comunidades",
+   "page": "episodios/2026-12-30-el-si-de-abascal-y-el-precio-del-pacto.html",
+   "anchor": "#comunidades",
+   "description": "Sección de la investigación «El sí de Abascal y el precio del pacto»."
+  },
+  {
+   "id": "section.2026-12-30-el-si-de-abascal-y-el-precio-del-pacto.enero",
+   "type": "section",
+   "name": "El reloj de enero",
+   "page": "episodios/2026-12-30-el-si-de-abascal-y-el-precio-del-pacto.html",
+   "anchor": "#enero",
+   "description": "Sección de la investigación «El sí de Abascal y el precio del pacto»."
+  },
+  {
+   "id": "section.2026-12-30-el-si-de-abascal-y-el-precio-del-pacto.grieta",
+   "type": "section",
+   "name": "La grieta que ya se ve",
+   "page": "episodios/2026-12-30-el-si-de-abascal-y-el-precio-del-pacto.html",
+   "anchor": "#grieta",
+   "description": "Sección de la investigación «El sí de Abascal y el precio del pacto»."
+  },
+  {
+   "id": "section.2026-12-30-el-si-de-abascal-y-el-precio-del-pacto.observar",
+   "type": "section",
+   "name": "Qué observar",
+   "page": "episodios/2026-12-30-el-si-de-abascal-y-el-precio-del-pacto.html",
+   "anchor": "#observar",
+   "description": "Sección de la investigación «El sí de Abascal y el precio del pacto»."
+  },
+  {
+   "id": "section.2026-12-30-el-si-de-abascal-y-el-precio-del-pacto.fuentes",
+   "type": "section",
+   "name": "Fuentes y documentos",
+   "page": "episodios/2026-12-30-el-si-de-abascal-y-el-precio-del-pacto.html",
+   "anchor": "#fuentes",
+   "description": "Sección de la investigación «El sí de Abascal y el precio del pacto»."
   },
   {
    "id": "section.ceuta-migracion-arma-geopolitica.contexto",
