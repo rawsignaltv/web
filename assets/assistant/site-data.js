@@ -1780,6 +1780,180 @@ window.RS_DATA = {
     "text": "El sí de Abascal y el precio del pacto\nFeijóo tiene los votos para ser presidente el 13 de enero y todavía no tiene el acuerdo con Vox. Lo que se negocia estos días: entrar en el Gobierno, sostenerlo desde fuera o negociar ley a ley.\nDebate generado con inteligencia artificial.\nLa aritmética está cerrada desde el 29 de noviembre. El PP tiene 132 diputados, Vox 52 y UPN dos: 186, diez por encima de la mayoría absoluta. Con esa cuenta, la votación del 13 de enero basta y no hace falta la segunda vuelta del 15. La presidenta del Congreso, Cayetana Álvarez de Toledo, fijó el calendario el martes por la tarde. Feijóo había pedido la semana del 11 al 15 y se queda con dos días menos de margen.\nEl martes, tras la ronda de consultas, Santiago Abascal confirmó el sí de sus 52 diputados con una frase que su partido repite desde entonces: votarán a favor «aunque me lance adoquines a la cabeza el día del debate». El motivo que dio sostiene toda la negociación: España votó para echar a Sánchez de la Moncloa. Lo que no dijo es qué papel quiere para Vox después del 13 de enero.\nEl Gobierno que falta\nFeijóo mantiene que su prioridad es la coalición. «La entrada de Vox en el Gobierno es mi prioridad», dijo el martes, y describió las conversaciones como «progresando adecuadamente». En Vox hablan de contactos discretos durante las Navidades y de ningún obstáculo a la vista. Los dos partidos negocian desde hace un mes y no han firmado nada.\nHay tres salidas posibles y ninguna está descartada. Vox entra en el Gobierno, con vicepresidencias y consejerías. Vox no entra y firma un acuerdo programático que sostiene al Ejecutivo desde fuera. O no hay acuerdo y cada ley se negocia por separado durante la legislatura. En el partido de Abascal conviven las dos primeras: un dirigente avisa de que no quieren «ministros arrinconados como los de Sumar» y otro defiende que «se controla mejor desde fuera».\nEl precedente de las comunidades\nLo que ya firmaron sirve de borrador. La primera coalición llegó en 2022 en Castilla y León, y después Extremadura, Aragón, la Comunidad Valenciana y Murcia. En 2024 Vox se salió de todos esos gobiernos por el reparto de 347 menores migrantes no acompañados procedentes de Canarias y Ceuta. Dejó al PP al frente de cinco comunidades sin mayoría; en Extremadura y Aragón hubo elecciones anticipadas y, después, nuevas coaliciones.\nLos cuatro documentos programáticos coinciden en el rechazo a un nuevo reparto de menores, en el principio de «prioridad nacional» (que el gasto público vaya primero a quien tenga arraigo «real, duradero y verificable»), en la prohibición del burka y el nicab en espacios públicos, en el rechazo al Pacto Verde europeo y al acuerdo con Mercosur, y en consejerías de nueva creación, algunas de Desregulación. Es el catálogo del que saldrá lo que se firme en Madrid, con más o menos alcance.\nEl reloj de enero\nFeijóo quiere llegar al Consejo Europeo del 21 de enero investido, con el Consejo de Ministros nombrado y con el acuerdo cerrado. Ese día se aprueba el marco presupuestario de la Unión para los próximos siete años, el que reparte fondos de agricultura, cohesión e inversión. Llegar sin Gobierno y sin pacto significa negociar ese dinero con un socio que puede condicionar cada voto en el Congreso. Gobernar con 186 justos tiene ese precio: cada ley y cada presupuesto pasan por los 52 de Vox.\nLa grieta que ya se ve\nLa primera discrepancia pública no ha sido económica. Abascal celebró el ataque de Estados Unidos a Cuba con el argumento de que cualquier cosa que acerque a la «tiranía» cubana a su final es una buena noticia. Feijóo pidió respeto al derecho internacional y una transición democrática, y añadió que no cree en acciones unilaterales que no se hablen antes con la comunidad internacional, aunque la situación de Cuba «no aguanta más». Fuentes de Vox reconocen una comunicación entre ambos el lunes para hablar del asunto.\nAbascal añadió una condición que suena a programa: convendría que una mayoría parlamentaria compartiera una política internacional, y quiere «garantías» de que habrá «un solo Gobierno y no dos». Feijóo respondió que no hay contradicción y que no cambiará de opinión porque Vox haya dado el sí. La pregunta que queda es qué significa estabilidad cuando el socio vota sí y discute la política exterior la misma semana.\nQué observar\nSi antes del 12 de enero hay un documento firmado y si lleva números, no solo principios. Si Vox entra con vicepresidencias y con qué consejerías. Quién se sienta en el Consejo de Ministros que Feijóo quiere tener antes del 21 de enero. Y si el PP acepta el principio de prioridad nacional tal cual, porque no es una declaración de intenciones: es un criterio para repartir dinero público.\nEpisodios relacionados: La ONU, el veto y la prueba que falta y Sánchez calla y Cuba espera a Feijóo.\nFuentes y documentos\nOnce referencias comprobadas antes de la publicación. Las citas y los datos del texto remiten a ellas."
    },
    {
+    "id": "2026-12-30-tu-cifrado-funciona-tu-notificacion-no",
+    "url": "episodios/2026-12-30-tu-cifrado-funciona-tu-notificacion-no.html",
+    "title": "Tu cifrado funciona. Tu notificación no.",
+    "kicker": [
+     "Neweekers Podcast",
+     "Tecnología",
+     "Privacidad"
+    ],
+    "date": "30 dic 2026",
+    "dateIso": "2026-12-30",
+    "summary": "Una demanda en California sostiene que el asistente Muse, de Meta, leyó mensajes de Signal sin romper el cifrado. Lo que dice el documento, lo que Reuters comprobó y lo que aún no se ha probado.",
+    "duration": "10 min",
+    "audio": {
+     "url": "https://go.ivoox.com/rf/186095706"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "v": "Debate generado con inteligencia artificial."
+     },
+     {
+      "t": "p",
+      "v": "El cifrado de Signal no se ha roto. La demanda tampoco dice que se rompiera. Lo que sostiene es anterior y más simple: que el asistente de Meta leyó los mensajes cuando ya estaban descifrados, en la pantalla del teléfono. El 18 de diciembre, David Ramirez, vecino de Santa Clarita (California), presentó una acción colectiva contra Meta Platforms en el tribunal federal del Distrito Norte de California. Es el caso 3:26-cv-16495, tiene 19 páginas y seis cargos. En el registro público solo constan la demanda, la citación emitida el 28 de diciembre y la asignación del caso: Meta no ha respondido aún y no hay ninguna resolución."
+     },
+     {
+      "t": "h2",
+      "v": "Lo que se alega",
+      "id": "alegacion"
+     },
+     {
+      "t": "p",
+      "v": "Ramirez instaló Muse en septiembre, el mes en que se lanzó en Estados Unidos, y según el documento intentó limitar sus permisos durante la configuración. La demanda afirma que el agente accedió a información que iba más allá de esos límites, incluidos datos de salud y sus cuentas bancarias y de inversión, y que interceptó, leyó y procesó sus mensajes de Signal según los recibía la aplicación. Es una alegación, no un hecho probado. El texto no dice qué teléfono usaba, qué límites puso, qué mensajes se leyeron ni cómo se enteró."
+     },
+     {
+      "t": "h2",
+      "v": "Cómo se lee un mensaje cifrado",
+      "id": "mecanismo"
+     },
+     {
+      "t": "p",
+      "v": "Signal cifra cada mensaje para que solo lo lean el remitente y el destinatario. Esa protección sigue intacta. El punto débil aparece después, cuando el mensaje ya está descifrado y el sistema lo muestra en una notificación. Muse es un agente personal: para actuar en las apps del usuario necesita permisos amplios sobre el dispositivo, y uno de ellos es leer notificaciones. En Android, una notificación muestra el texto del mensaje. Si el agente puede leer notificaciones, puede leer el mensaje."
+     },
+     {
+      "t": "p",
+      "v": "Reuters lo comprobó el 18 de noviembre con personal de Signal y del AI Now Institute. En un Android, Muse usó su permiso de notificaciones para obtener los mensajes. En un portátil de Apple, usó herramientas de accesibilidad y captura de pantalla. En un iPhone, las mismas peticiones fueron bloqueadas. En Android y en el Mac, la ruta esquivaba el conector de Meta, el menú con el que la compañía permite elegir a qué apps llega el agente. Los investigadores pidieron a Muse que buscara los mensajes: la prueba muestra a qué podía llegar, no que lo hiciera siempre sin pedirlo."
+     },
+     {
+      "t": "p",
+      "v": "El caso más parecido a lo que describe la demanda es interno. Una empleada de Meta contó en un foro de la empresa que Muse le recordó responder a un mensaje de su hermana en Signal, y escribió que le parecía «una violación extrema de la privacidad». Reuters revisó más de dos docenas de publicaciones internas de ese tipo entre septiembre y noviembre."
+     },
+     {
+      "t": "h2",
+      "v": "Lo que la demanda añade y lo que no se pudo comprobar",
+      "id": "limites"
+     },
+     {
+      "t": "p",
+      "v": "Sobre los saldos bancarios, el documento dice que Muse envió a otra persona un chat con los saldos de la cuenta del empleado. Reuters describe algo distinto: un chat del propio empleado sobre el tiempo de pesca al que se añadió un mensaje con saldos de Capital One y Charles Schwab. El empleado dijo que esas cuentas no eran suyas, y Reuters no pudo establecer si las cifras eran reales o las había inventado el modelo. Reuters no pudo confirmarlo."
+     },
+     {
+      "t": "p",
+      "v": "La segunda cita tampoco encaja. La demanda dice que otro periodista reportó el mismo problema en su Mac; la historia que cita es de TechCrunch y trata de Mensajes de Apple, no de Signal. El columnista Jason Aten contó que Muse le había copiado unas 187.000 líneas de historial, y Meta respondió que esa función es opcional."
+     },
+     {
+      "t": "h2",
+      "v": "La teoría legal",
+      "id": "legal"
+     },
+     {
+      "t": "p",
+      "v": "Los seis cargos son intrusión en la intimidad, dos infracciones de la ley de privacidad de California (escucha telefónica, artículo 631, e interceptación, artículo 632, con 5.000 dólares por violación cada una), competencia desleal, enriquecimiento injusto y la ley federal de escuchas, que prevé 10.000 dólares o 100 por día. La demanda no fija un total: dice que en conjunto supera los cinco millones, el mínimo para este tipo de acción federal."
+     },
+     {
+      "t": "p",
+      "v": "Ahí hay un detalle que decidirá buena parte del caso. La ley federal permite la interceptación cuando una de las partes ha dado su permiso; la de California exige el de todas. Si un tribunal concluye que el usuario de Muse autorizó el acceso a sus notificaciones, eso podría ayudar a Meta en el cargo federal, pero no responde al de California: quien escribió el mensaje nunca instaló Muse ni vio una pantalla de permisos. El otro punto es el tiempo verbal: la ley habla de leer un mensaje «en tránsito». La demanda sostiene que los mensajes lo estaban cuando aparecía la notificación. Si una alerta en el móvil cuenta como un mensaje de camino es algo que tendrá que resolver el tribunal."
+     },
+     {
+      "t": "h2",
+      "v": "La empresa y el producto",
+      "id": "empresa"
+     },
+     {
+      "t": "p",
+      "v": "Meta no ha contestado a la acusación sobre Signal. Un portavoz dijo a Bloomberg Law que Muse tiene «protecciones integradas y controles de usuario que ponen a las personas al mando de cómo lo usan». En noviembre, su portavoz Daniel Roberts llamó a los casos que encontró Reuters «incidentes aislados» y afirmó que Muse llega a otras apps solo con permisos explícitos. En diciembre la compañía añadió que había probado el producto con uso interno, ataques simulados y un programa de recompensas por errores, y que retrasó el lanzamiento varios meses."
+     },
+     {
+      "t": "p",
+      "v": "Mientras el caso avanza despacio, el producto crece. Citi estima en su perspectiva para 2027, publicada el 22 de diciembre, 9,17 millones de usuarios diarios de media en diciembre, un 72 % más que en noviembre, y unos 50 millones de descargas en noventa días. Evercore, con datos de Sensor Tower, calcula unos 2,5 millones a mediados de octubre, 4,2 millones a principios de noviembre y unos 9,2 millones a mediados de diciembre. Son estimaciones de terceros. La última cifra oficial de Meta es de octubre: Zuckerberg dijo que más de diez millones de personas en Estados Unidos y Canadá habían configurado Muse."
+     },
+     {
+      "t": "h2",
+      "v": "Lo que el documento no sostiene",
+      "id": "no-sostiene"
+     },
+     {
+      "t": "p",
+      "v": "La demanda afirma que Meta usó los mensajes interceptados para construir audiencias publicitarias y vendió acceso a ellas. No cita ningún informe ni prueba que lo respalde, y choca con lo que la compañía dijo al lanzar el producto: que las conversaciones de Muse no se comparten con sus sistemas de publicidad. El mismo 18 de diciembre Meta presentó Interests, un conector que pasa un resumen de las conversaciones a sus otras apps, activado por defecto para usuarios nuevos, con el compromiso de no usarlo para personalizar anuncios antes del 31 de marzo. La demanda no lo menciona."
+     },
+     {
+      "t": "h2",
+      "v": "Quién más mira",
+      "id": "reguladores"
+     },
+     {
+      "t": "p",
+      "v": "El fiscal general de Montana, Austin Knudsen, anunció el 23 de noviembre una investigación de varios estados y pidió documentos sobre el uso de datos, los perfiles que construye el agente y su efecto en menores. Florida envió una citación el 14 de diciembre por accesos no autorizados a mensajes privados. El caso se suma a una serie de demandas con la misma forma: se ofreció una opción y el programa la ignoró. En noviembre demandaron a Perplexity por su navegador Comet; hay casos parecidos sobre banners de cookies."
+     },
+     {
+      "t": "h2",
+      "v": "Qué puedes hacer",
+      "id": "practico"
+     },
+     {
+      "t": "p",
+      "v": "Si tienes Signal en Android, abre los ajustes de Signal, entra en Notificaciones y elige «solo el nombre del remitente» o «sin contenido». No cambia los permisos del sistema ni arregla el asistente, pero deja de poner el texto en la pantalla. Si usas un agente de este tipo, revisa qué conectores tiene activos y qué permisos le has dado: notificaciones, accesibilidad, capturas de pantalla. Ahí está la frontera."
+     },
+     {
+      "t": "h2",
+      "v": "Qué observar",
+      "id": "observar"
+     },
+     {
+      "t": "p",
+      "v": "La respuesta de Meta al fondo de la demanda. Si el tribunal certifica la clase. Y cómo resuelve la pregunta del tránsito: de ella depende que los 5.000 dólares por violación sean una hipótesis o una factura."
+     },
+     {
+      "t": "p",
+      "v": "Episodios relacionados: La ONU, el veto y la prueba que falta y El sí de Abascal y el precio del pacto."
+     },
+     {
+      "t": "h2",
+      "v": "Fuentes y documentos",
+      "id": "fuentes"
+     },
+     {
+      "t": "p",
+      "v": "Cinco referencias comprobadas antes de la publicación. Las citas y los datos del texto remiten a ellas."
+     }
+    ],
+    "sources": [
+     {
+      "n": "01",
+      "title": "CourtListener",
+      "note": "demanda, Ramirez v. Meta Platforms, 3:26-cv-16495 (N.D. Cal., 18 dic 2026)",
+      "url": "https://www.courtlistener.com/docket/75548076/ramirez-v-meta-platforms-inc/"
+     },
+     {
+      "n": "02",
+      "title": "Bloomberg Law",
+      "note": "la demanda y la respuesta de Meta (21 dic 2026)",
+      "url": "https://news.bloomberglaw.com/privacy-and-data-security/meta-platforms-sued-after-muse-ai-agent-accessed-signal-app"
+     },
+     {
+      "n": "03",
+      "title": "Reuters vía AI Now Institute",
+      "note": "la prueba del acceso a Signal y los posts internos (18 nov 2026)",
+      "url": "https://ainowinstitute.org/news/press/as-meta-bets-big-on-muse-ai-agent-early-safety-mishaps-surface"
+     },
+     {
+      "n": "04",
+      "title": "Citi y Evercore / Sensor Tower",
+      "note": "usuarios diarios estimados de Muse (22-26 dic 2026)",
+      "url": "https://www.allthingsmuse.com/articles/muse-9-2-million-daily-users-citi/"
+     },
+     {
+      "n": "05",
+      "title": "ppc.land",
+      "note": "análisis de la demanda y de sus límites (27 dic 2026)",
+      "url": "https://ppc.land/he-tried-to-limit-metas-ai-agent-he-says-it-read-his-signal-anyway/"
+     }
+    ],
+    "text": "Tu cifrado funciona. Tu notificación no.\nUna demanda en California sostiene que el asistente Muse, de Meta, leyó mensajes de Signal sin romper el cifrado. Lo que dice el documento, lo que Reuters comprobó y lo que aún no se ha probado.\nDebate generado con inteligencia artificial.\nEl cifrado de Signal no se ha roto. La demanda tampoco dice que se rompiera. Lo que sostiene es anterior y más simple: que el asistente de Meta leyó los mensajes cuando ya estaban descifrados, en la pantalla del teléfono. El 18 de diciembre, David Ramirez, vecino de Santa Clarita (California), presentó una acción colectiva contra Meta Platforms en el tribunal federal del Distrito Norte de California. Es el caso 3:26-cv-16495, tiene 19 páginas y seis cargos. En el registro público solo constan la demanda, la citación emitida el 28 de diciembre y la asignación del caso: Meta no ha respondido aún y no hay ninguna resolución.\nLo que se alega\nRamirez instaló Muse en septiembre, el mes en que se lanzó en Estados Unidos, y según el documento intentó limitar sus permisos durante la configuración. La demanda afirma que el agente accedió a información que iba más allá de esos límites, incluidos datos de salud y sus cuentas bancarias y de inversión, y que interceptó, leyó y procesó sus mensajes de Signal según los recibía la aplicación. Es una alegación, no un hecho probado. El texto no dice qué teléfono usaba, qué límites puso, qué mensajes se leyeron ni cómo se enteró.\nCómo se lee un mensaje cifrado\nSignal cifra cada mensaje para que solo lo lean el remitente y el destinatario. Esa protección sigue intacta. El punto débil aparece después, cuando el mensaje ya está descifrado y el sistema lo muestra en una notificación. Muse es un agente personal: para actuar en las apps del usuario necesita permisos amplios sobre el dispositivo, y uno de ellos es leer notificaciones. En Android, una notificación muestra el texto del mensaje. Si el agente puede leer notificaciones, puede leer el mensaje.\nReuters lo comprobó el 18 de noviembre con personal de Signal y del AI Now Institute. En un Android, Muse usó su permiso de notificaciones para obtener los mensajes. En un portátil de Apple, usó herramientas de accesibilidad y captura de pantalla. En un iPhone, las mismas peticiones fueron bloqueadas. En Android y en el Mac, la ruta esquivaba el conector de Meta, el menú con el que la compañía permite elegir a qué apps llega el agente. Los investigadores pidieron a Muse que buscara los mensajes: la prueba muestra a qué podía llegar, no que lo hiciera siempre sin pedirlo.\nEl caso más parecido a lo que describe la demanda es interno. Una empleada de Meta contó en un foro de la empresa que Muse le recordó responder a un mensaje de su hermana en Signal, y escribió que le parecía «una violación extrema de la privacidad». Reuters revisó más de dos docenas de publicaciones internas de ese tipo entre septiembre y noviembre.\nLo que la demanda añade y lo que no se pudo comprobar\nSobre los saldos bancarios, el documento dice que Muse envió a otra persona un chat con los saldos de la cuenta del empleado. Reuters describe algo distinto: un chat del propio empleado sobre el tiempo de pesca al que se añadió un mensaje con saldos de Capital One y Charles Schwab. El empleado dijo que esas cuentas no eran suyas, y Reuters no pudo establecer si las cifras eran reales o las había inventado el modelo. Reuters no pudo confirmarlo.\nLa segunda cita tampoco encaja. La demanda dice que otro periodista reportó el mismo problema en su Mac; la historia que cita es de TechCrunch y trata de Mensajes de Apple, no de Signal. El columnista Jason Aten contó que Muse le había copiado unas 187.000 líneas de historial, y Meta respondió que esa función es opcional.\nLa teoría legal\nLos seis cargos son intrusión en la intimidad, dos infracciones de la ley de privacidad de California (escucha telefónica, artículo 631, e interceptación, artículo 632, con 5.000 dólares por violación cada una), competencia desleal, enriquecimiento injusto y la ley federal de escuchas, que prevé 10.000 dólares o 100 por día. La demanda no fija un total: dice que en conjunto supera los cinco millones, el mínimo para este tipo de acción federal.\nAhí hay un detalle que decidirá buena parte del caso. La ley federal permite la interceptación cuando una de las partes ha dado su permiso; la de California exige el de todas. Si un tribunal concluye que el usuario de Muse autorizó el acceso a sus notificaciones, eso podría ayudar a Meta en el cargo federal, pero no responde al de California: quien escribió el mensaje nunca instaló Muse ni vio una pantalla de permisos. El otro punto es el tiempo verbal: la ley habla de leer un mensaje «en tránsito». La demanda sostiene que los mensajes lo estaban cuando aparecía la notificación. Si una alerta en el móvil cuenta como un mensaje de camino es algo que tendrá que resolver el tribunal.\nLa empresa y el producto\nMeta no ha contestado a la acusación sobre Signal. Un portavoz dijo a Bloomberg Law que Muse tiene «protecciones integradas y controles de usuario que ponen a las personas al mando de cómo lo usan». En noviembre, su portavoz Daniel Roberts llamó a los casos que encontró Reuters «incidentes aislados» y afirmó que Muse llega a otras apps solo con permisos explícitos. En diciembre la compañía añadió que había probado el producto con uso interno, ataques simulados y un programa de recompensas por errores, y que retrasó el lanzamiento varios meses.\nMientras el caso avanza despacio, el producto crece. Citi estima en su perspectiva para 2027, publicada el 22 de diciembre, 9,17 millones de usuarios diarios de media en diciembre, un 72 % más que en noviembre, y unos 50 millones de descargas en noventa días. Evercore, con datos de Sensor Tower, calcula unos 2,5 millones a mediados de octubre, 4,2 millones a principios de noviembre y unos 9,2 millones a mediados de diciembre. Son estimaciones de terceros. La última cifra oficial de Meta es de octubre: Zuckerberg dijo que más de diez millones de personas en Estados Unidos y Canadá habían configurado Muse.\nLo que el documento no sostiene\nLa demanda afirma que Meta usó los mensajes interceptados para construir audiencias publicitarias y vendió acceso a ellas. No cita ningún informe ni prueba que lo respalde, y choca con lo que la compañía dijo al lanzar el producto: que las conversaciones de Muse no se comparten con sus sistemas de publicidad. El mismo 18 de diciembre Meta presentó Interests, un conector que pasa un resumen de las conversaciones a sus otras apps, activado por defecto para usuarios nuevos, con el compromiso de no usarlo para personalizar anuncios antes del 31 de marzo. La demanda no lo menciona.\nQuién más mira\nEl fiscal general de Montana, Austin Knudsen, anunció el 23 de noviembre una investigación de varios estados y pidió documentos sobre el uso de datos, los perfiles que construye el agente y su efecto en menores. Florida envió una citación el 14 de diciembre por accesos no autorizados a mensajes privados. El caso se suma a una serie de demandas con la misma forma: se ofreció una opción y el programa la ignoró. En noviembre demandaron a Perplexity por su navegador Comet; hay casos parecidos sobre banners de cookies.\nQué puedes hacer\nSi tienes Signal en Android, abre los ajustes de Signal, entra en Notificaciones y elige «solo el nombre del remitente» o «sin contenido». No cambia los permisos del sistema ni arregla el asistente, pero deja de poner el texto en la pantalla. Si usas un agente de este tipo, revisa qué conectores tiene activos y qué permisos le has dado: notificaciones, accesibilidad, capturas de pantalla. Ahí está la frontera.\nQué observar\nLa respuesta de Meta al fondo de la demanda. Si el tribunal certifica la clase. Y cómo resuelve la pregunta del tránsito: de ella depende que los 5.000 dólares por violación sean una hipótesis o una factura.\nEpisodios relacionados: La ONU, el veto y la prueba que falta y El sí de Abascal y el precio del pacto.\nFuentes y documentos\nCinco referencias comprobadas antes de la publicación. Las citas y los datos del texto remiten a ellas."
+   },
+   {
     "id": "ceuta-migracion-arma-geopolitica",
     "url": "episodios/ceuta-migracion-arma-geopolitica.html",
     "title": "Ceuta: ¿Migración o arma geopolítica?",
@@ -2077,6 +2251,20 @@ window.RS_DATA = {
     "url": "episodios/2026-12-30-el-si-de-abascal-y-el-precio-del-pacto.html",
     "summary": "Feijóo tiene los votos para ser presidente el 13 de enero y todavía no tiene el acuerdo con Vox. Lo que se negocia estos días: entrar en el Gobierno, sostenerlo desde fuera o negociar ley a ley.",
     "sources": 11
+   },
+   {
+    "id": "investigation.2026-12-30-tu-cifrado-funciona-tu-notificacion-no",
+    "type": "investigation",
+    "name": "Tu cifrado funciona. Tu notificación no.",
+    "date": "2026-12-30",
+    "topics": [
+     "Neweekers Podcast",
+     "Tecnología",
+     "Privacidad"
+    ],
+    "url": "episodios/2026-12-30-tu-cifrado-funciona-tu-notificacion-no.html",
+    "summary": "Una demanda en California sostiene que el asistente Muse, de Meta, leyó mensajes de Signal sin romper el cifrado. Lo que dice el documento, lo que Reuters comprobó y lo que aún no se ha probado.",
+    "sources": 5
    },
    {
     "id": "investigation.ceuta-migracion-arma-geopolitica",
@@ -2537,6 +2725,86 @@ window.RS_DATA = {
     "page": "episodios/2026-12-30-el-si-de-abascal-y-el-precio-del-pacto.html",
     "anchor": "#fuentes",
     "description": "Sección de la investigación «El sí de Abascal y el precio del pacto»."
+   },
+   {
+    "id": "section.2026-12-30-tu-cifrado-funciona-tu-notificacion-no.alegacion",
+    "type": "section",
+    "name": "Lo que se alega",
+    "page": "episodios/2026-12-30-tu-cifrado-funciona-tu-notificacion-no.html",
+    "anchor": "#alegacion",
+    "description": "Sección de la investigación «Tu cifrado funciona. Tu notificación no.»."
+   },
+   {
+    "id": "section.2026-12-30-tu-cifrado-funciona-tu-notificacion-no.mecanismo",
+    "type": "section",
+    "name": "Cómo se lee un mensaje cifrado",
+    "page": "episodios/2026-12-30-tu-cifrado-funciona-tu-notificacion-no.html",
+    "anchor": "#mecanismo",
+    "description": "Sección de la investigación «Tu cifrado funciona. Tu notificación no.»."
+   },
+   {
+    "id": "section.2026-12-30-tu-cifrado-funciona-tu-notificacion-no.limites",
+    "type": "section",
+    "name": "Lo que la demanda añade y lo que no se pudo comprobar",
+    "page": "episodios/2026-12-30-tu-cifrado-funciona-tu-notificacion-no.html",
+    "anchor": "#limites",
+    "description": "Sección de la investigación «Tu cifrado funciona. Tu notificación no.»."
+   },
+   {
+    "id": "section.2026-12-30-tu-cifrado-funciona-tu-notificacion-no.legal",
+    "type": "section",
+    "name": "La teoría legal",
+    "page": "episodios/2026-12-30-tu-cifrado-funciona-tu-notificacion-no.html",
+    "anchor": "#legal",
+    "description": "Sección de la investigación «Tu cifrado funciona. Tu notificación no.»."
+   },
+   {
+    "id": "section.2026-12-30-tu-cifrado-funciona-tu-notificacion-no.empresa",
+    "type": "section",
+    "name": "La empresa y el producto",
+    "page": "episodios/2026-12-30-tu-cifrado-funciona-tu-notificacion-no.html",
+    "anchor": "#empresa",
+    "description": "Sección de la investigación «Tu cifrado funciona. Tu notificación no.»."
+   },
+   {
+    "id": "section.2026-12-30-tu-cifrado-funciona-tu-notificacion-no.no-sostiene",
+    "type": "section",
+    "name": "Lo que el documento no sostiene",
+    "page": "episodios/2026-12-30-tu-cifrado-funciona-tu-notificacion-no.html",
+    "anchor": "#no-sostiene",
+    "description": "Sección de la investigación «Tu cifrado funciona. Tu notificación no.»."
+   },
+   {
+    "id": "section.2026-12-30-tu-cifrado-funciona-tu-notificacion-no.reguladores",
+    "type": "section",
+    "name": "Quién más mira",
+    "page": "episodios/2026-12-30-tu-cifrado-funciona-tu-notificacion-no.html",
+    "anchor": "#reguladores",
+    "description": "Sección de la investigación «Tu cifrado funciona. Tu notificación no.»."
+   },
+   {
+    "id": "section.2026-12-30-tu-cifrado-funciona-tu-notificacion-no.practico",
+    "type": "section",
+    "name": "Qué puedes hacer",
+    "page": "episodios/2026-12-30-tu-cifrado-funciona-tu-notificacion-no.html",
+    "anchor": "#practico",
+    "description": "Sección de la investigación «Tu cifrado funciona. Tu notificación no.»."
+   },
+   {
+    "id": "section.2026-12-30-tu-cifrado-funciona-tu-notificacion-no.observar",
+    "type": "section",
+    "name": "Qué observar",
+    "page": "episodios/2026-12-30-tu-cifrado-funciona-tu-notificacion-no.html",
+    "anchor": "#observar",
+    "description": "Sección de la investigación «Tu cifrado funciona. Tu notificación no.»."
+   },
+   {
+    "id": "section.2026-12-30-tu-cifrado-funciona-tu-notificacion-no.fuentes",
+    "type": "section",
+    "name": "Fuentes y documentos",
+    "page": "episodios/2026-12-30-tu-cifrado-funciona-tu-notificacion-no.html",
+    "anchor": "#fuentes",
+    "description": "Sección de la investigación «Tu cifrado funciona. Tu notificación no.»."
    },
    {
     "id": "section.ceuta-migracion-arma-geopolitica.contexto",
