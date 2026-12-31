@@ -168,6 +168,20 @@
    "sources": 5
   },
   {
+   "id": "investigation.2026-12-31-cuba-dice-que-no-hay-negociacion",
+   "type": "investigation",
+   "name": "Cuba dice que no hay negociación",
+   "date": "2026-12-31",
+   "topics": [
+    "Neweekers Podcast",
+    "Cuba",
+    "Estados Unidos"
+   ],
+   "url": "../episodios/2026-12-31-cuba-dice-que-no-hay-negociacion.html",
+   "summary": "Trump asegura que Rubio habla con La Habana a diario; el Gobierno cubano lo niega. Entre las dos versiones hay una carta al Congreso, un reloj legal de 60 días y una isla que se prepara para otro ataque.",
+   "sources": 8
+  },
+  {
    "id": "investigation.ceuta-migracion-arma-geopolitica",
    "type": "investigation",
    "name": "Ceuta: ¿Migración o arma geopolítica?",
@@ -706,6 +720,78 @@
    "page": "../episodios/2026-12-30-tu-cifrado-funciona-tu-notificacion-no.html",
    "anchor": "#fuentes",
    "description": "Sección de la investigación «Tu cifrado funciona. Tu notificación no.»."
+  },
+  {
+   "id": "section.2026-12-31-cuba-dice-que-no-hay-negociacion.ocurrido",
+   "type": "section",
+   "name": "Lo que ocurrió",
+   "page": "../episodios/2026-12-31-cuba-dice-que-no-hay-negociacion.html",
+   "anchor": "#ocurrido",
+   "description": "Sección de la investigación «Cuba dice que no hay negociación»."
+  },
+  {
+   "id": "section.2026-12-31-cuba-dice-que-no-hay-negociacion.versiones",
+   "type": "section",
+   "name": "Las dos versiones",
+   "page": "../episodios/2026-12-31-cuba-dice-que-no-hay-negociacion.html",
+   "anchor": "#versiones",
+   "description": "Sección de la investigación «Cuba dice que no hay negociación»."
+  },
+  {
+   "id": "section.2026-12-31-cuba-dice-que-no-hay-negociacion.canal",
+   "type": "section",
+   "name": "El canal que sobrevive",
+   "page": "../episodios/2026-12-31-cuba-dice-que-no-hay-negociacion.html",
+   "anchor": "#canal",
+   "description": "Sección de la investigación «Cuba dice que no hay negociación»."
+  },
+  {
+   "id": "section.2026-12-31-cuba-dice-que-no-hay-negociacion.carta",
+   "type": "section",
+   "name": "La carta y el reloj",
+   "page": "../episodios/2026-12-31-cuba-dice-que-no-hay-negociacion.html",
+   "anchor": "#carta",
+   "description": "Sección de la investigación «Cuba dice que no hay negociación»."
+  },
+  {
+   "id": "section.2026-12-31-cuba-dice-que-no-hay-negociacion.isla",
+   "type": "section",
+   "name": "La isla, entre el miedo y el aeropuerto",
+   "page": "../episodios/2026-12-31-cuba-dice-que-no-hay-negociacion.html",
+   "anchor": "#isla",
+   "description": "Sección de la investigación «Cuba dice que no hay negociación»."
+  },
+  {
+   "id": "section.2026-12-31-cuba-dice-que-no-hay-negociacion.internacional",
+   "type": "section",
+   "name": "El coro internacional",
+   "page": "../episodios/2026-12-31-cuba-dice-que-no-hay-negociacion.html",
+   "anchor": "#internacional",
+   "description": "Sección de la investigación «Cuba dice que no hay negociación»."
+  },
+  {
+   "id": "section.2026-12-31-cuba-dice-que-no-hay-negociacion.economia",
+   "type": "section",
+   "name": "La economía que estaba en la mesa",
+   "page": "../episodios/2026-12-31-cuba-dice-que-no-hay-negociacion.html",
+   "anchor": "#economia",
+   "description": "Sección de la investigación «Cuba dice que no hay negociación»."
+  },
+  {
+   "id": "section.2026-12-31-cuba-dice-que-no-hay-negociacion.observar",
+   "type": "section",
+   "name": "Qué observar",
+   "page": "../episodios/2026-12-31-cuba-dice-que-no-hay-negociacion.html",
+   "anchor": "#observar",
+   "description": "Sección de la investigación «Cuba dice que no hay negociación»."
+  },
+  {
+   "id": "section.2026-12-31-cuba-dice-que-no-hay-negociacion.fuentes",
+   "type": "section",
+   "name": "Fuentes y documentos",
+   "page": "../episodios/2026-12-31-cuba-dice-que-no-hay-negociacion.html",
+   "anchor": "#fuentes",
+   "description": "Sección de la investigación «Cuba dice que no hay negociación»."
   },
   {
    "id": "section.ceuta-migracion-arma-geopolitica.contexto",
