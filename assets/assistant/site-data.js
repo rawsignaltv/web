@@ -1954,6 +1954,177 @@ window.RS_DATA = {
     "text": "Tu cifrado funciona. Tu notificación no.\nUna demanda en California sostiene que el asistente Muse, de Meta, leyó mensajes de Signal sin romper el cifrado. Lo que dice el documento, lo que Reuters comprobó y lo que aún no se ha probado.\nDebate generado con inteligencia artificial.\nEl cifrado de Signal no se ha roto. La demanda tampoco dice que se rompiera. Lo que sostiene es anterior y más simple: que el asistente de Meta leyó los mensajes cuando ya estaban descifrados, en la pantalla del teléfono. El 18 de diciembre, David Ramirez, vecino de Santa Clarita (California), presentó una acción colectiva contra Meta Platforms en el tribunal federal del Distrito Norte de California. Es el caso 3:26-cv-16495, tiene 19 páginas y seis cargos. En el registro público solo constan la demanda, la citación emitida el 28 de diciembre y la asignación del caso: Meta no ha respondido aún y no hay ninguna resolución.\nLo que se alega\nRamirez instaló Muse en septiembre, el mes en que se lanzó en Estados Unidos, y según el documento intentó limitar sus permisos durante la configuración. La demanda afirma que el agente accedió a información que iba más allá de esos límites, incluidos datos de salud y sus cuentas bancarias y de inversión, y que interceptó, leyó y procesó sus mensajes de Signal según los recibía la aplicación. Es una alegación, no un hecho probado. El texto no dice qué teléfono usaba, qué límites puso, qué mensajes se leyeron ni cómo se enteró.\nCómo se lee un mensaje cifrado\nSignal cifra cada mensaje para que solo lo lean el remitente y el destinatario. Esa protección sigue intacta. El punto débil aparece después, cuando el mensaje ya está descifrado y el sistema lo muestra en una notificación. Muse es un agente personal: para actuar en las apps del usuario necesita permisos amplios sobre el dispositivo, y uno de ellos es leer notificaciones. En Android, una notificación muestra el texto del mensaje. Si el agente puede leer notificaciones, puede leer el mensaje.\nReuters lo comprobó el 18 de noviembre con personal de Signal y del AI Now Institute. En un Android, Muse usó su permiso de notificaciones para obtener los mensajes. En un portátil de Apple, usó herramientas de accesibilidad y captura de pantalla. En un iPhone, las mismas peticiones fueron bloqueadas. En Android y en el Mac, la ruta esquivaba el conector de Meta, el menú con el que la compañía permite elegir a qué apps llega el agente. Los investigadores pidieron a Muse que buscara los mensajes: la prueba muestra a qué podía llegar, no que lo hiciera siempre sin pedirlo.\nEl caso más parecido a lo que describe la demanda es interno. Una empleada de Meta contó en un foro de la empresa que Muse le recordó responder a un mensaje de su hermana en Signal, y escribió que le parecía «una violación extrema de la privacidad». Reuters revisó más de dos docenas de publicaciones internas de ese tipo entre septiembre y noviembre.\nLo que la demanda añade y lo que no se pudo comprobar\nSobre los saldos bancarios, el documento dice que Muse envió a otra persona un chat con los saldos de la cuenta del empleado. Reuters describe algo distinto: un chat del propio empleado sobre el tiempo de pesca al que se añadió un mensaje con saldos de Capital One y Charles Schwab. El empleado dijo que esas cuentas no eran suyas, y Reuters no pudo establecer si las cifras eran reales o las había inventado el modelo. Reuters no pudo confirmarlo.\nLa segunda cita tampoco encaja. La demanda dice que otro periodista reportó el mismo problema en su Mac; la historia que cita es de TechCrunch y trata de Mensajes de Apple, no de Signal. El columnista Jason Aten contó que Muse le había copiado unas 187.000 líneas de historial, y Meta respondió que esa función es opcional.\nLa teoría legal\nLos seis cargos son intrusión en la intimidad, dos infracciones de la ley de privacidad de California (escucha telefónica, artículo 631, e interceptación, artículo 632, con 5.000 dólares por violación cada una), competencia desleal, enriquecimiento injusto y la ley federal de escuchas, que prevé 10.000 dólares o 100 por día. La demanda no fija un total: dice que en conjunto supera los cinco millones, el mínimo para este tipo de acción federal.\nAhí hay un detalle que decidirá buena parte del caso. La ley federal permite la interceptación cuando una de las partes ha dado su permiso; la de California exige el de todas. Si un tribunal concluye que el usuario de Muse autorizó el acceso a sus notificaciones, eso podría ayudar a Meta en el cargo federal, pero no responde al de California: quien escribió el mensaje nunca instaló Muse ni vio una pantalla de permisos. El otro punto es el tiempo verbal: la ley habla de leer un mensaje «en tránsito». La demanda sostiene que los mensajes lo estaban cuando aparecía la notificación. Si una alerta en el móvil cuenta como un mensaje de camino es algo que tendrá que resolver el tribunal.\nLa empresa y el producto\nMeta no ha contestado a la acusación sobre Signal. Un portavoz dijo a Bloomberg Law que Muse tiene «protecciones integradas y controles de usuario que ponen a las personas al mando de cómo lo usan». En noviembre, su portavoz Daniel Roberts llamó a los casos que encontró Reuters «incidentes aislados» y afirmó que Muse llega a otras apps solo con permisos explícitos. En diciembre la compañía añadió que había probado el producto con uso interno, ataques simulados y un programa de recompensas por errores, y que retrasó el lanzamiento varios meses.\nMientras el caso avanza despacio, el producto crece. Citi estima en su perspectiva para 2027, publicada el 22 de diciembre, 9,17 millones de usuarios diarios de media en diciembre, un 72 % más que en noviembre, y unos 50 millones de descargas en noventa días. Evercore, con datos de Sensor Tower, calcula unos 2,5 millones a mediados de octubre, 4,2 millones a principios de noviembre y unos 9,2 millones a mediados de diciembre. Son estimaciones de terceros. La última cifra oficial de Meta es de octubre: Zuckerberg dijo que más de diez millones de personas en Estados Unidos y Canadá habían configurado Muse.\nLo que el documento no sostiene\nLa demanda afirma que Meta usó los mensajes interceptados para construir audiencias publicitarias y vendió acceso a ellas. No cita ningún informe ni prueba que lo respalde, y choca con lo que la compañía dijo al lanzar el producto: que las conversaciones de Muse no se comparten con sus sistemas de publicidad. El mismo 18 de diciembre Meta presentó Interests, un conector que pasa un resumen de las conversaciones a sus otras apps, activado por defecto para usuarios nuevos, con el compromiso de no usarlo para personalizar anuncios antes del 31 de marzo. La demanda no lo menciona.\nQuién más mira\nEl fiscal general de Montana, Austin Knudsen, anunció el 23 de noviembre una investigación de varios estados y pidió documentos sobre el uso de datos, los perfiles que construye el agente y su efecto en menores. Florida envió una citación el 14 de diciembre por accesos no autorizados a mensajes privados. El caso se suma a una serie de demandas con la misma forma: se ofreció una opción y el programa la ignoró. En noviembre demandaron a Perplexity por su navegador Comet; hay casos parecidos sobre banners de cookies.\nQué puedes hacer\nSi tienes Signal en Android, abre los ajustes de Signal, entra en Notificaciones y elige «solo el nombre del remitente» o «sin contenido». No cambia los permisos del sistema ni arregla el asistente, pero deja de poner el texto en la pantalla. Si usas un agente de este tipo, revisa qué conectores tiene activos y qué permisos le has dado: notificaciones, accesibilidad, capturas de pantalla. Ahí está la frontera.\nQué observar\nLa respuesta de Meta al fondo de la demanda. Si el tribunal certifica la clase. Y cómo resuelve la pregunta del tránsito: de ella depende que los 5.000 dólares por violación sean una hipótesis o una factura.\nEpisodios relacionados: La ONU, el veto y la prueba que falta y El sí de Abascal y el precio del pacto.\nFuentes y documentos\nCinco referencias comprobadas antes de la publicación. Las citas y los datos del texto remiten a ellas."
    },
    {
+    "id": "2026-12-31-cuba-dice-que-no-hay-negociacion",
+    "url": "episodios/2026-12-31-cuba-dice-que-no-hay-negociacion.html",
+    "title": "Cuba dice que no hay negociación",
+    "kicker": [
+     "Neweekers Podcast",
+     "Cuba",
+     "Estados Unidos"
+    ],
+    "date": "31 dic 2026",
+    "dateIso": "2026-12-31",
+    "summary": "Trump asegura que Rubio habla con La Habana a diario; el Gobierno cubano lo niega. Entre las dos versiones hay una carta al Congreso, un reloj legal de 60 días y una isla que se prepara para otro ataque.",
+    "duration": "10 min",
+    "audio": {
+     "url": "https://go.ivoox.com/rf/186121666"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "v": "Debate generado con inteligencia artificial."
+     },
+     {
+      "t": "p",
+      "v": "Donald Trump dice que Marco Rubio habla con La Habana todos los días, cada hora. El viceministro de Exteriores cubano, Carlos Fernández de Cossío, escribió el miércoles en X que no hay en estos momentos negociación ni proceso de diálogo estructurado entre Cuba y Estados Unidos. Las dos afirmaciones pueden ser ciertas a la vez, y esa distancia es la noticia: no hay mesa, pero hay teléfono."
+     },
+     {
+      "t": "h2",
+      "v": "Lo que ocurrió",
+      "id": "ocurrido"
+     },
+     {
+      "t": "p",
+      "v": "La madrugada del lunes 28, Estados Unidos lanzó ataques aéreos de precisión contra instalaciones militares en la zona del puerto de La Habana, en el barrio de Casablanca, municipio de Regla. Según Washington, allí se desarrollaban y almacenaban los sistemas de armas no tripuladas que atribuye a Cuba. La prensa cubana e internacional identificó el blanco como la Empresa Industrial Militar Granma. Ese mismo lunes, La Habana rompió relaciones diplomáticas. La única persona que se sabe que resultó herida, Armando Iznaga, vecino de Casablanca, fue dada de alta el martes."
+     },
+     {
+      "t": "h2",
+      "v": "Las dos versiones",
+      "id": "versiones"
+     },
+     {
+      "t": "p",
+      "v": "Fernández de Cossío reconoció en el mismo mensaje que «ha existido comunicación entre ambas partes, como ha habido siempre», y añadió que Cuba tiene disposición a resolver las diferencias por la vía del diálogo. Trump, en una cena con representantes del Escudo de las Américas el martes por la noche, dijo que Rubio mantenía «conversaciones extremadamente buenas» con funcionarios cubanos y que habla con ellos «diariamente, cada hora». Prometió una «Cuba libre», avisó de que la paciencia estadounidense «no es ilimitada» y añadió que hará «lo que sea necesario» para defender al país."
+     },
+     {
+      "t": "p",
+      "v": "El miércoles, Miguel Díaz-Canel cerró la puerta por el otro lado. En su pódcast radiofónico Criterio Compartido dijo que no está dispuesto a que se le tilde de cobarde ni a «plegarse y rendirse, arrodillarse ante el imperio», vinculó cualquier concesión con perder las conquistas de la Revolución y llamó «lacayo» al Gobierno de Javier Milei por apoyar la ofensiva."
+     },
+     {
+      "t": "h2",
+      "v": "El canal que sobrevive",
+      "id": "canal"
+     },
+     {
+      "t": "p",
+      "v": "Según El Español, los contactos de Rubio con el entorno de Raúl Castro sobreviven a la ruptura: el interlocutor es Raúl Rodríguez Castro, nieto del expresidente, conocido como «El Cangrejo». No es un cargo del Estado cubano, y por eso sirve: permite hablar sin reconocer que se habla. Antes del ataque, esas conversaciones tenían sobre la mesa reformas económicas, privatizaciones, acceso a internet y la liberación de presos políticos. El bombardeo dejó ese orden del día en suspenso."
+     },
+     {
+      "t": "h2",
+      "v": "La carta y el reloj",
+      "id": "carta"
+     },
+     {
+      "t": "p",
+      "v": "Trump notificó formalmente la operación al Congreso, como exige la ley de poderes de guerra de 1973. La carta, enviada dentro del plazo de 48 horas, va dirigida al senador republicano Chuck Grassley, presidente pro tempore del Senado. En ella el presidente asume la autoría: «El 28 de diciembre de 2026, por orden mía, el ejército de Estados Unidos lanzó ataques de precisión contra instalaciones utilizadas para desarrollar y almacenar los sistemas de armas no tripuladas de Cuba, y las destruyó». Añade que no hubo tropas terrestres, que la acción fue «limitada, medida y planificada» y que responde a su responsabilidad de proteger a los estadounidenses y los intereses del país. No dice cuánto durará el despliegue reforzado ni cuántas operaciones más contempla."
+     },
+     {
+      "t": "p",
+      "v": "La notificación activa el calendario: si el Congreso no autoriza la operación, el presidente debe retirar las fuerzas en sesenta días, con una prórroga de treinta. Y abre la votación que los demócratas quieren forzar. Según Politico, la Cámara apunta al 5 de enero para una resolución conjunta con el Senado, impulsada por el futuro presidente del comité de Exteriores, Gregory Meeks. Con las mayorías actuales es difícil que salga adelante, pero obliga a cada congresista a decir en público si apoya los bombardeos."
+     },
+     {
+      "t": "h2",
+      "v": "La isla, entre el miedo y el aeropuerto",
+      "id": "isla"
+     },
+     {
+      "t": "p",
+      "v": "La embajada de Estados Unidos emitió una nueva alerta de seguridad y recomendó a sus ciudadanos que consideren abandonar Cuba, advirtiendo de que la situación puede cambiar rápidamente. El aeropuerto internacional sigue operativo y algunos vuelos se han reanudado. Air Europa, la única aerolínea española que volaba a La Habana, canceló sus vuelos entre Madrid y Cuba hasta el 4 de enero. Medios oficiales cubanos hablan del temor a otro ataque en vísperas de Año Nuevo."
+     },
+     {
+      "t": "h2",
+      "v": "El coro internacional",
+      "id": "internacional"
+     },
+     {
+      "t": "p",
+      "v": "El papa León XIV pidió el miércoles un diálogo «sincero y constructivo» entre Estados Unidos y Cuba y advirtió de que hay que evitar cualquier iniciativa que agrave aún más las difíciles condiciones del pueblo cubano. La Conferencia de Obispos Católicos de Cuba había hecho el lunes un llamamiento parecido. China exigió a Washington que cese los ataques. Y la alianza que Trump llama Escudo de las Américas respaldó la operación; Cuba acusó a Washington de «comprar» ese respaldo."
+     },
+     {
+      "t": "h2",
+      "v": "La economía que estaba en la mesa",
+      "id": "economia"
+     },
+     {
+      "t": "p",
+      "v": "Cuba llega al ataque con un deterioro profundo: cortes de electricidad, escasez y una parte central del aparato económico en manos de las fuerzas armadas. Las reformas que se negociaban eran una salida gradual, y cualquier apertura toca ese conglomerado. Después de un bombardeo, cada gesto cuesta el doble dentro de la isla."
+     },
+     {
+      "t": "h2",
+      "v": "Qué observar",
+      "id": "observar"
+     },
+     {
+      "t": "p",
+      "v": "Si la resolución de poderes de guerra se vota el 5 de enero y qué dicen los republicanos que hasta ahora callan. Si el canal de Rubio produce algo visible: una salida de presos, un gesto con los vuelos, una visita, inspectores. Si hay un segundo ataque. Y si el reloj de los sesenta días llega a finales de febrero sin autorización del Congreso, porque entonces el Gobierno tendrá que decidir si pide permiso o se queda sin coartada legal."
+     },
+     {
+      "t": "p",
+      "v": "Episodios relacionados: La ONU, el veto y la prueba que falta y Sánchez calla y Cuba espera a Feijóo."
+     },
+     {
+      "t": "h2",
+      "v": "Fuentes y documentos",
+      "id": "fuentes"
+     },
+     {
+      "t": "p",
+      "v": "Ocho referencias comprobadas antes de la publicación. Las citas y los datos del texto remiten a ellas."
+     }
+    ],
+    "sources": [
+     {
+      "n": "01",
+      "title": "DW",
+      "note": "Cuba niega estar negociando con EE. UU. (31 dic 2026)",
+      "url": "https://www.dw.com/es/cuba-asegura-que-en-estos-momentos-no-hay-una-negociaci%C3%B3n-con-eeuu/a-80323516"
+     },
+     {
+      "n": "02",
+      "title": "AP",
+      "note": "Trump notifica formalmente al Congreso y califica la operación (30 dic 2026)",
+      "url": "https://apnews.com/article/trump-cuba-castro-congress-b782ff947a267a61e2a59167f03ff15a"
+     },
+     {
+      "n": "03",
+      "title": "Infobae",
+      "note": "la carta a Grassley y la defensa de Guantánamo (30 dic 2026)",
+      "url": "https://www.infobae.com/cuba/2026/12/31/trump-notifico-formalmente-al-congreso-de-estados-unidos-sobre-la-operacion-militar-en-el-puerto-de-la-habana/"
+     },
+     {
+      "n": "04",
+      "title": "El Español",
+      "note": "Díaz-Canel, el canal con Raúl Rodríguez Castro y la vía muerta (31 dic 2026)",
+      "url": "https://www.elespanol.com/mundo/america/eeuu/20261231/ataque-trump-cuba-deja-via-muerta-negociaciones-castrismo-no-dispuestos-arrodillarnos/1003744511747_0.html"
+     },
+     {
+      "n": "05",
+      "title": "Politico",
+      "note": "los demócratas apuntan al 5 de enero para la resolución (29 dic 2026)",
+      "url": "https://www.politico.com/news/2026/12/29/dems-cuba-trump-war-powers-01229613"
+     },
+     {
+      "n": "06",
+      "title": "Vatican News",
+      "note": "el llamamiento del papa León XIV (30 dic 2026)",
+      "url": "https://www.vaticannews.va/es/papa/news/2026-12/llamado-del-papa-cuba-y-estados-unidos-deben-dialogar.html"
+     },
+     {
+      "n": "07",
+      "title": "TN / The New York Times",
+      "note": "la alerta de la embajada y el herido dado de alta (31 dic 2026)",
+      "url": "https://tn.com.ar/internacional/2026/12/31/el-gobierno-de-cuba-nego-que-haya-negociaciones-con-estados-unidos-tras-el-bombardeo-a-instalaciones-militares-en-la-habana/"
+     },
+     {
+      "n": "08",
+      "title": "EFE",
+      "note": "Air Europa cancela los vuelos hasta el 4 de enero (30 dic 2026)",
+      "url": "https://efe.com/economia/2026-12-30/air-europa-cancela-vuelos-madrid-la-habana-hasta-4-enero/"
+     }
+    ],
+    "text": "Cuba dice que no hay negociación\nTrump asegura que Rubio habla con La Habana a diario; el Gobierno cubano lo niega. Entre las dos versiones hay una carta al Congreso, un reloj legal de 60 días y una isla que se prepara para otro ataque.\nDebate generado con inteligencia artificial.\nDonald Trump dice que Marco Rubio habla con La Habana todos los días, cada hora. El viceministro de Exteriores cubano, Carlos Fernández de Cossío, escribió el miércoles en X que no hay en estos momentos negociación ni proceso de diálogo estructurado entre Cuba y Estados Unidos. Las dos afirmaciones pueden ser ciertas a la vez, y esa distancia es la noticia: no hay mesa, pero hay teléfono.\nLo que ocurrió\nLa madrugada del lunes 28, Estados Unidos lanzó ataques aéreos de precisión contra instalaciones militares en la zona del puerto de La Habana, en el barrio de Casablanca, municipio de Regla. Según Washington, allí se desarrollaban y almacenaban los sistemas de armas no tripuladas que atribuye a Cuba. La prensa cubana e internacional identificó el blanco como la Empresa Industrial Militar Granma. Ese mismo lunes, La Habana rompió relaciones diplomáticas. La única persona que se sabe que resultó herida, Armando Iznaga, vecino de Casablanca, fue dada de alta el martes.\nLas dos versiones\nFernández de Cossío reconoció en el mismo mensaje que «ha existido comunicación entre ambas partes, como ha habido siempre», y añadió que Cuba tiene disposición a resolver las diferencias por la vía del diálogo. Trump, en una cena con representantes del Escudo de las Américas el martes por la noche, dijo que Rubio mantenía «conversaciones extremadamente buenas» con funcionarios cubanos y que habla con ellos «diariamente, cada hora». Prometió una «Cuba libre», avisó de que la paciencia estadounidense «no es ilimitada» y añadió que hará «lo que sea necesario» para defender al país.\nEl miércoles, Miguel Díaz-Canel cerró la puerta por el otro lado. En su pódcast radiofónico Criterio Compartido dijo que no está dispuesto a que se le tilde de cobarde ni a «plegarse y rendirse, arrodillarse ante el imperio», vinculó cualquier concesión con perder las conquistas de la Revolución y llamó «lacayo» al Gobierno de Javier Milei por apoyar la ofensiva.\nEl canal que sobrevive\nSegún El Español, los contactos de Rubio con el entorno de Raúl Castro sobreviven a la ruptura: el interlocutor es Raúl Rodríguez Castro, nieto del expresidente, conocido como «El Cangrejo». No es un cargo del Estado cubano, y por eso sirve: permite hablar sin reconocer que se habla. Antes del ataque, esas conversaciones tenían sobre la mesa reformas económicas, privatizaciones, acceso a internet y la liberación de presos políticos. El bombardeo dejó ese orden del día en suspenso.\nLa carta y el reloj\nTrump notificó formalmente la operación al Congreso, como exige la ley de poderes de guerra de 1973. La carta, enviada dentro del plazo de 48 horas, va dirigida al senador republicano Chuck Grassley, presidente pro tempore del Senado. En ella el presidente asume la autoría: «El 28 de diciembre de 2026, por orden mía, el ejército de Estados Unidos lanzó ataques de precisión contra instalaciones utilizadas para desarrollar y almacenar los sistemas de armas no tripuladas de Cuba, y las destruyó». Añade que no hubo tropas terrestres, que la acción fue «limitada, medida y planificada» y que responde a su responsabilidad de proteger a los estadounidenses y los intereses del país. No dice cuánto durará el despliegue reforzado ni cuántas operaciones más contempla.\nLa notificación activa el calendario: si el Congreso no autoriza la operación, el presidente debe retirar las fuerzas en sesenta días, con una prórroga de treinta. Y abre la votación que los demócratas quieren forzar. Según Politico, la Cámara apunta al 5 de enero para una resolución conjunta con el Senado, impulsada por el futuro presidente del comité de Exteriores, Gregory Meeks. Con las mayorías actuales es difícil que salga adelante, pero obliga a cada congresista a decir en público si apoya los bombardeos.\nLa isla, entre el miedo y el aeropuerto\nLa embajada de Estados Unidos emitió una nueva alerta de seguridad y recomendó a sus ciudadanos que consideren abandonar Cuba, advirtiendo de que la situación puede cambiar rápidamente. El aeropuerto internacional sigue operativo y algunos vuelos se han reanudado. Air Europa, la única aerolínea española que volaba a La Habana, canceló sus vuelos entre Madrid y Cuba hasta el 4 de enero. Medios oficiales cubanos hablan del temor a otro ataque en vísperas de Año Nuevo.\nEl coro internacional\nEl papa León XIV pidió el miércoles un diálogo «sincero y constructivo» entre Estados Unidos y Cuba y advirtió de que hay que evitar cualquier iniciativa que agrave aún más las difíciles condiciones del pueblo cubano. La Conferencia de Obispos Católicos de Cuba había hecho el lunes un llamamiento parecido. China exigió a Washington que cese los ataques. Y la alianza que Trump llama Escudo de las Américas respaldó la operación; Cuba acusó a Washington de «comprar» ese respaldo.\nLa economía que estaba en la mesa\nCuba llega al ataque con un deterioro profundo: cortes de electricidad, escasez y una parte central del aparato económico en manos de las fuerzas armadas. Las reformas que se negociaban eran una salida gradual, y cualquier apertura toca ese conglomerado. Después de un bombardeo, cada gesto cuesta el doble dentro de la isla.\nQué observar\nSi la resolución de poderes de guerra se vota el 5 de enero y qué dicen los republicanos que hasta ahora callan. Si el canal de Rubio produce algo visible: una salida de presos, un gesto con los vuelos, una visita, inspectores. Si hay un segundo ataque. Y si el reloj de los sesenta días llega a finales de febrero sin autorización del Congreso, porque entonces el Gobierno tendrá que decidir si pide permiso o se queda sin coartada legal.\nEpisodios relacionados: La ONU, el veto y la prueba que falta y Sánchez calla y Cuba espera a Feijóo.\nFuentes y documentos\nOcho referencias comprobadas antes de la publicación. Las citas y los datos del texto remiten a ellas."
+   },
+   {
     "id": "ceuta-migracion-arma-geopolitica",
     "url": "episodios/ceuta-migracion-arma-geopolitica.html",
     "title": "Ceuta: ¿Migración o arma geopolítica?",
@@ -2265,6 +2436,20 @@ window.RS_DATA = {
     "url": "episodios/2026-12-30-tu-cifrado-funciona-tu-notificacion-no.html",
     "summary": "Una demanda en California sostiene que el asistente Muse, de Meta, leyó mensajes de Signal sin romper el cifrado. Lo que dice el documento, lo que Reuters comprobó y lo que aún no se ha probado.",
     "sources": 5
+   },
+   {
+    "id": "investigation.2026-12-31-cuba-dice-que-no-hay-negociacion",
+    "type": "investigation",
+    "name": "Cuba dice que no hay negociación",
+    "date": "2026-12-31",
+    "topics": [
+     "Neweekers Podcast",
+     "Cuba",
+     "Estados Unidos"
+    ],
+    "url": "episodios/2026-12-31-cuba-dice-que-no-hay-negociacion.html",
+    "summary": "Trump asegura que Rubio habla con La Habana a diario; el Gobierno cubano lo niega. Entre las dos versiones hay una carta al Congreso, un reloj legal de 60 días y una isla que se prepara para otro ataque.",
+    "sources": 8
    },
    {
     "id": "investigation.ceuta-migracion-arma-geopolitica",
@@ -2805,6 +2990,78 @@ window.RS_DATA = {
     "page": "episodios/2026-12-30-tu-cifrado-funciona-tu-notificacion-no.html",
     "anchor": "#fuentes",
     "description": "Sección de la investigación «Tu cifrado funciona. Tu notificación no.»."
+   },
+   {
+    "id": "section.2026-12-31-cuba-dice-que-no-hay-negociacion.ocurrido",
+    "type": "section",
+    "name": "Lo que ocurrió",
+    "page": "episodios/2026-12-31-cuba-dice-que-no-hay-negociacion.html",
+    "anchor": "#ocurrido",
+    "description": "Sección de la investigación «Cuba dice que no hay negociación»."
+   },
+   {
+    "id": "section.2026-12-31-cuba-dice-que-no-hay-negociacion.versiones",
+    "type": "section",
+    "name": "Las dos versiones",
+    "page": "episodios/2026-12-31-cuba-dice-que-no-hay-negociacion.html",
+    "anchor": "#versiones",
+    "description": "Sección de la investigación «Cuba dice que no hay negociación»."
+   },
+   {
+    "id": "section.2026-12-31-cuba-dice-que-no-hay-negociacion.canal",
+    "type": "section",
+    "name": "El canal que sobrevive",
+    "page": "episodios/2026-12-31-cuba-dice-que-no-hay-negociacion.html",
+    "anchor": "#canal",
+    "description": "Sección de la investigación «Cuba dice que no hay negociación»."
+   },
+   {
+    "id": "section.2026-12-31-cuba-dice-que-no-hay-negociacion.carta",
+    "type": "section",
+    "name": "La carta y el reloj",
+    "page": "episodios/2026-12-31-cuba-dice-que-no-hay-negociacion.html",
+    "anchor": "#carta",
+    "description": "Sección de la investigación «Cuba dice que no hay negociación»."
+   },
+   {
+    "id": "section.2026-12-31-cuba-dice-que-no-hay-negociacion.isla",
+    "type": "section",
+    "name": "La isla, entre el miedo y el aeropuerto",
+    "page": "episodios/2026-12-31-cuba-dice-que-no-hay-negociacion.html",
+    "anchor": "#isla",
+    "description": "Sección de la investigación «Cuba dice que no hay negociación»."
+   },
+   {
+    "id": "section.2026-12-31-cuba-dice-que-no-hay-negociacion.internacional",
+    "type": "section",
+    "name": "El coro internacional",
+    "page": "episodios/2026-12-31-cuba-dice-que-no-hay-negociacion.html",
+    "anchor": "#internacional",
+    "description": "Sección de la investigación «Cuba dice que no hay negociación»."
+   },
+   {
+    "id": "section.2026-12-31-cuba-dice-que-no-hay-negociacion.economia",
+    "type": "section",
+    "name": "La economía que estaba en la mesa",
+    "page": "episodios/2026-12-31-cuba-dice-que-no-hay-negociacion.html",
+    "anchor": "#economia",
+    "description": "Sección de la investigación «Cuba dice que no hay negociación»."
+   },
+   {
+    "id": "section.2026-12-31-cuba-dice-que-no-hay-negociacion.observar",
+    "type": "section",
+    "name": "Qué observar",
+    "page": "episodios/2026-12-31-cuba-dice-que-no-hay-negociacion.html",
+    "anchor": "#observar",
+    "description": "Sección de la investigación «Cuba dice que no hay negociación»."
+   },
+   {
+    "id": "section.2026-12-31-cuba-dice-que-no-hay-negociacion.fuentes",
+    "type": "section",
+    "name": "Fuentes y documentos",
+    "page": "episodios/2026-12-31-cuba-dice-que-no-hay-negociacion.html",
+    "anchor": "#fuentes",
+    "description": "Sección de la investigación «Cuba dice que no hay negociación»."
    },
    {
     "id": "section.ceuta-migracion-arma-geopolitica.contexto",
