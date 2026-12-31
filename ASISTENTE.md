@@ -22,6 +22,12 @@ El script lo añade, pero cada página necesita dos líneas (con `../` delante e
 <script type="module" src="assets/assistant/assistant.bundle.js"></script>  <!-- antes de </body> -->
 ```
 
+## Cómo navega el asistente (sin ventanas nuevas)
+
+- Los destinos del propio sitio se abren **en la misma ventana**: el asistente ejecuta la acción AHP declarada en la página (`agentic-action` + `href`); si no existe ese elemento, navega en la pestaña actual. Las rutas relativas se resuelven desde la raíz del sitio, también en las páginas de `episodios/`.
+- «Leer aquí» sigue trayendo la investigación al lector del asistente, sin salir de la página.
+- Los enlaces externos (iVoox, fuentes) mantienen la política de AHP: pestaña nueva y `noopener`, solo tras el clic del visitante.
+
 ## Qué no se toca
 
 - `assets/assistant/assistant.bundle.js` y `assistant.css`: son el widget. Solo cambian si cambia el asistente; se regeneran con `node scripts/bundle.mjs` (requiere `npm install`).
