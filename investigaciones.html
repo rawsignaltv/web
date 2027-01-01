@@ -6,6 +6,8 @@
   <meta name="description" content="Archivo de investigaciones y episodios de RAW SIGNAL.">
   <link rel="icon" href="assets/logo-short-negative.png"><link rel="stylesheet" href="styles.css">
   <style>
+    .archive-card-decreto .art::before { content: "DECRETO"; }
+    .archive-card-decreto .art::after { content: "01.01.27"; }
     .archive-card-cuba31 .art::before { content: "CUBA"; }
     .archive-card-cuba31 .art::after { content: "31.12.26"; }
     .archive-card-muse .art::before { content: "MUSE"; }
@@ -32,7 +34,7 @@
     .archive-card-cuba .art::after { content: "28.12.26"; }
     @media (max-width: 420px) { .page-hero h1 { font-size: clamp(30px, 9.5vw, 40px); } }
   </style>
-  <link rel="stylesheet" href="assets/assistant/assistant.css?v=ec674e6449">
+  <link rel="stylesheet" href="assets/assistant/assistant.css?v=bab50e61e0">
 </head>
 <body>
 <header class="site-header"><div class="container nav">
@@ -46,6 +48,15 @@
   <p class="lead">Episodios, contexto y referencias. Un archivo en crecimiento para ir más allá del titular.</p>
 </div></section>
 <section class="section" agentic-role="section" agentic-purpose="site-content"><div class="container archive-grid">
+  <a class="archive-card archive-card-decreto" href="episodios/2027-01-01-el-ano-empieza-por-decreto.html" agentic-action="open-investigation" agentic-policy="public" agentic-entity="investigation.2027-01-01-el-ano-empieza-por-decreto">
+    <div class="art" aria-hidden="true"></div>
+    <div class="body">
+      <div class="meta"><span class="tag">Neweekers Podcast</span><span class="tag">Economía</span><span class="tag">España</span><span class="tag">1 ene 2027</span></div>
+      <h3>El año empieza por decreto</h3>
+      <p>El SMI sube a 1.286 euros y las pensiones un 3,5%, pero llegan por decreto ley y con los Presupuestos de 2023 prorrogados. Investidura el 12 y un presupuesto que no existe.</p>
+      <div class="arrow">Ver investigación →</div>
+    </div>
+  </a>
   <a class="archive-card archive-card-cuba31" href="episodios/2026-12-31-cuba-dice-que-no-hay-negociacion.html" agentic-action="open-investigation" agentic-policy="public" agentic-entity="investigation.2026-12-31-cuba-dice-que-no-hay-negociacion">
     <div class="art" aria-hidden="true"></div>
     <div class="body">
@@ -167,6 +178,6 @@
 </main>
 <footer class="footer"><div class="container footer-inner"><div class="footer-logo"><img src="assets/logo-negative-horizontal.png" alt="RAW SIGNAL"><p>LESS NOISE. MORE SIGNAL.</p></div><div class="footer-links"><a href="index.html" agentic-action="navigate" agentic-policy="public" agentic-entity="page.inicio">Inicio</a><a href="https://go.ivoox.com/sq/3216935" target="_blank" rel="noopener" agentic-action="listen-external" agentic-policy="requires-human-confirmation" agentic-context="episode-audio">iVoox</a></div></div></footer>
 <script src="script.js" defer></script>
-  <script src="assets/assistant/site-data.js?v=ec674e6449"></script>
-  <script type="module" src="assets/assistant/assistant.bundle.js?v=ec674e6449"></script>
+  <script src="assets/assistant/site-data.js?v=bab50e61e0"></script>
+  <script type="module" src="assets/assistant/assistant.bundle.js?v=bab50e61e0"></script>
 </body></html>
