@@ -182,6 +182,20 @@
    "sources": 8
   },
   {
+   "id": "investigation.2027-01-01-el-ano-empieza-por-decreto",
+   "type": "investigation",
+   "name": "El año empieza por decreto",
+   "date": "2027-01-01",
+   "topics": [
+    "Neweekers Podcast",
+    "Economía",
+    "España"
+   ],
+   "url": "episodios/2027-01-01-el-ano-empieza-por-decreto.html",
+   "summary": "El salario mínimo sube a 1.286 euros y las pensiones un 3,5% desde hoy, por real decreto ley y con los Presupuestos de 2023 prorrogados. Investidura el 12 de enero y un presupuesto que todavía no existe.",
+   "sources": 8
+  },
+  {
    "id": "investigation.ceuta-migracion-arma-geopolitica",
    "type": "investigation",
    "name": "Ceuta: ¿Migración o arma geopolítica?",
@@ -792,6 +806,54 @@
    "page": "episodios/2026-12-31-cuba-dice-que-no-hay-negociacion.html",
    "anchor": "#fuentes",
    "description": "Sección de la investigación «Cuba dice que no hay negociación»."
+  },
+  {
+   "id": "section.2027-01-01-el-ano-empieza-por-decreto.el-vehiculo-un-decreto-y-una-prorroga",
+   "type": "section",
+   "name": "El vehículo: un decreto y una prórroga",
+   "page": "episodios/2027-01-01-el-ano-empieza-por-decreto.html",
+   "anchor": "#el-vehiculo-un-decreto-y-una-prorroga",
+   "description": "Sección de la investigación «El año empieza por decreto»."
+  },
+  {
+   "id": "section.2027-01-01-el-ano-empieza-por-decreto.quien-paga-la-subida",
+   "type": "section",
+   "name": "Quién paga la subida",
+   "page": "episodios/2027-01-01-el-ano-empieza-por-decreto.html",
+   "anchor": "#quien-paga-la-subida",
+   "description": "Sección de la investigación «El año empieza por decreto»."
+  },
+  {
+   "id": "section.2027-01-01-el-ano-empieza-por-decreto.precios-e-hipotecas",
+   "type": "section",
+   "name": "Precios e hipotecas",
+   "page": "episodios/2027-01-01-el-ano-empieza-por-decreto.html",
+   "anchor": "#precios-e-hipotecas",
+   "description": "Sección de la investigación «El año empieza por decreto»."
+  },
+  {
+   "id": "section.2027-01-01-el-ano-empieza-por-decreto.el-calendario-que-decide-el-resto",
+   "type": "section",
+   "name": "El calendario que decide el resto",
+   "page": "episodios/2027-01-01-el-ano-empieza-por-decreto.html",
+   "anchor": "#el-calendario-que-decide-el-resto",
+   "description": "Sección de la investigación «El año empieza por decreto»."
+  },
+  {
+   "id": "section.2027-01-01-el-ano-empieza-por-decreto.que-observar",
+   "type": "section",
+   "name": "Qué observar",
+   "page": "episodios/2027-01-01-el-ano-empieza-por-decreto.html",
+   "anchor": "#que-observar",
+   "description": "Sección de la investigación «El año empieza por decreto»."
+  },
+  {
+   "id": "section.2027-01-01-el-ano-empieza-por-decreto.fuentes",
+   "type": "section",
+   "name": "Fuentes y documentos",
+   "page": "episodios/2027-01-01-el-ano-empieza-por-decreto.html",
+   "anchor": "#fuentes",
+   "description": "Sección de la investigación «El año empieza por decreto»."
   },
   {
    "id": "section.ceuta-migracion-arma-geopolitica.contexto",
